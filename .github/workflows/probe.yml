@@ -10,8 +10,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: python3 probe.py
+      - name: Collect Skywall evidence
+        run: python3 sync_skywall.py
+        continue-on-error: true
+      - name: Probe approved sources
+        run: python3 probe.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: iptv-report
-          path: reports/latest.json
+          path: reports/*.json
