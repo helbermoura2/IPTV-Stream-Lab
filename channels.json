@@ -1,0 +1,62 @@
+[
+  {
+    "name": "TN",
+    "country": "AR",
+    "official": "https://www.youtube.com/c/todonoticias/live",
+    "sources": []
+  },
+  {
+    "name": "C5N",
+    "country": "AR",
+    "official": "https://www.youtube.com/c/c5n/live",
+    "sources": []
+  },
+  {
+    "name": "A24",
+    "country": "AR",
+    "official": "https://www.youtube.com/c/A24com/live",
+    "sources": []
+  },
+  {
+    "name": "LN+",
+    "country": "AR",
+    "official": "https://www.youtube.com/c/LaNacionMas/live",
+    "sources": []
+  },
+  {
+    "name": "Crónica TV",
+    "country": "AR",
+    "official": "https://www.youtube.com/c/cronicatv/live",
+    "sources": []
+  },
+  {
+    "name": "24 Horas TVN",
+    "country": "CL",
+    "official": "https://www.24horas.cl/",
+    "sources": []
+  },
+  {
+    "name": "CNN Chile",
+    "country": "CL",
+    "official": "https://www.cnnchile.com/",
+    "sources": []
+  },
+  {
+    "name": "T13",
+    "country": "CL",
+    "official": "https://www.t13.cl/",
+    "sources": []
+  },
+  {
+    "name": "CHV Noticias",
+    "country": "CL",
+    "official": "https://www.chvnoticias.cl/",
+    "sources": []
+  },
+  {
+    "name": "Meganoticias Ahora",
+    "country": "CL",
+    "official": "https://www.meganoticias.cl/senal-en-vivo/meganoticias",
+    "sources": []
+  }
+]
