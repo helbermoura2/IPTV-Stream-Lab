@@ -8,7 +8,9 @@
         "url": "https://live-01-01-tn.vodgc.net/TN24/index_TN24_1080.m3u8",
         "authorized": false,
         "review": "pending",
-        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
+        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
@@ -49,7 +51,9 @@
         "url": "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
         "authorized": false,
         "review": "pending",
-        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
+        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
@@ -90,7 +94,9 @@
         "url": "https://g5.vxral-slo.transport.edge-access.net/a09/ngrp:cronicatv_video1-100044_all/Playlist.m3u8?sense=true",
         "authorized": false,
         "review": "pending",
-        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
+        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "fallback": {
@@ -131,13 +137,17 @@
         "url": "https://redirector.rudo.video/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8?DVR",
         "authorized": false,
         "review": "pending",
-        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       },
       {
         "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/cnn/cnn.smil/playlist.m3u8",
         "authorized": false,
         "review": "pending",
-        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
@@ -158,7 +168,9 @@
         "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
         "authorized": false,
         "review": "pending",
-        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
@@ -179,7 +191,9 @@
         "url": "https://mdstrm.com/live-stream-playlist/6491ced935a5833c47dd7f41.m3u8",
         "authorized": false,
         "review": "pending",
-        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
