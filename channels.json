@@ -20,6 +20,21 @@
       "region": "US",
       "observed_percent_lower_bound": 100,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/c/todonoticias/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -40,6 +55,21 @@
       "region": "US",
       "observed_percent_lower_bound": 99,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/c/c5n/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -63,6 +93,21 @@
       "region": "US",
       "observed_percent_lower_bound": 95,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/c/A24com/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -83,6 +128,21 @@
       "region": "US",
       "observed_percent_lower_bound": null,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/c/LaNacionMas/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -112,6 +172,21 @@
       "region": "US",
       "observed_percent_lower_bound": 95,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/c/cronicatv/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -132,6 +207,21 @@
       "date": "2026-12-07",
       "status": "blocked",
       "region": "unknown"
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ/live",
+      "channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -163,6 +253,21 @@
       "region": "US",
       "observed_percent_lower_bound": null,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
+      "channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -204,6 +309,21 @@
       "region": "US",
       "observed_percent_lower_bound": null,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
+      "channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -233,6 +353,21 @@
       "date": "2026-12-07",
       "status": "blocked",
       "region": "unknown"
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
+      "channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
+      "identity_verified": false,
+      "embed_verified": false
     }
   },
   {
@@ -247,6 +382,21 @@
       "region": "US",
       "observed_percent_lower_bound": null,
       "br_playback_verified": false
+    },
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
+      "channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
+      "identity_verified": false,
+      "embed_verified": false
     }
   }
 ]
