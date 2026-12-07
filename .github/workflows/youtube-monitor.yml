@@ -1,0 +1,39 @@
+name: YouTube daily monitoring
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: youtube-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    if: vars.YOUTUBE_MONITOR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore previous history
+        uses: actions/cache/restore@v4
+        with:
+          path: reports/youtube-history.json
+          key: youtube-history-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: youtube-history-
+      - name: Validate and aggregate
+        run: |
+          test -n "$YOUTUBE_API_KEY" || { echo "Missing API secret"; exit 1; }
+          python3 validate_youtube.py
+          python3 monitor_history.py
+      - uses: actions/cache/save@v4
+        with:
+          path: reports/youtube-history.json
+          key: youtube-history-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: youtube-monitor
+          path: reports/youtube-*.json
+          retention-days: 14
