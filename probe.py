@@ -4,21 +4,35 @@ from urllib.parse import urlparse
 def run(args, timeout):
     return subprocess.run(args, capture_output=True, text=True, timeout=timeout)
 
+def diagnostic(stderr):
+    t = stderr.lower()
+    for pattern, label in [
+        ("403", "http_403"), ("404", "http_404"), ("451", "http_451"),
+        ("401", "http_401"), ("429", "http_429"), ("503", "http_503"),
+        ("failed to resolve", "dns"), ("name or service not known", "dns"),
+        ("timed out", "timeout"), ("certificate", "tls"),
+        ("invalid data", "invalid_media"), ("connection refused", "connection_refused")]:
+        if pattern in t:
+            return label
+    return "unknown"
+
 def probe(url):
     if urlparse(url).scheme != "https":
         return {"status": "unsupported"}
     try:
         p = run(["ffprobe","-v","error","-rw_timeout","10000000","-show_streams","-show_format","-of","json",url], 30)
         if p.returncode:
-            return {"status":"probe_failed"}
+            return {"status":"probe_failed","diagnostic":diagnostic(p.stderr)}
         data = json.loads(p.stdout)
         video = next((s for s in data.get("streams",[]) if s["codec_type"]=="video"), None)
         audio = next((s for s in data.get("streams",[]) if s["codec_type"]=="audio"), None)
         if not video or not audio:
             return {"status":"missing_av"}
         d = run(["ffmpeg","-v","error","-xerror","-rw_timeout","10000000","-i",url,"-map","0:v:0","-map","0:a:0","-t","5","-f","null","-"],45)
-        return {"status":"passed" if d.returncode==0 else "decode_failed","width":video.get("width"),"height":video.get("height"),"codec":video.get("codec_name"),"fps":video.get("avg_frame_rate"),"bitrate":video.get("bit_rate"),"audio":audio.get("codec_name")}
-    except (subprocess.TimeoutExpired, ValueError, OSError):
+        return {"status":"passed" if d.returncode==0 else "decode_failed","diagnostic":diagnostic(d.stderr) if d.returncode else None,"width":video.get("width"),"height":video.get("height"),"codec":video.get("codec_name"),"fps":video.get("avg_frame_rate"),"bitrate":video.get("bit_rate"),"audio":audio.get("codec_name")}
+    except subprocess.TimeoutExpired:
+        return {"status":"inconclusive","diagnostic":"timeout"}
+    except (ValueError, OSError):
         return {"status":"inconclusive"}
 
 def main():
