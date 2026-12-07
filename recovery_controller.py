@@ -1,5 +1,19 @@
 """Backend controller for a player adapter. No API keys in clients."""
 from threading import RLock
+import json
+from pathlib import Path
+from datetime import datetime, timezone
+
+def skywall_candidates(path='reports/skywall.json'):
+    try:
+        data = json.loads(Path(path).read_text())
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(data['retrieved_at'])).total_seconds()
+        if not 0 <= age <= 86400:
+            return ()
+        return tuple(data.get('candidate_video_ids', []))[:50]
+    except (OSError, ValueError, KeyError, TypeError):
+        return ()
+
 from youtube_cache import LiveCache
 from playback_policy import select_playback
 
@@ -10,8 +24,10 @@ class RecoveryController:
         self.lock = RLock()
 
     def instruction(self, country, name, *, ended_video=None,
-                    candidate_ids=(), validated_urls=()):
+                    candidate_ids=None, validated_urls=()):
         channel = self.channels[(country, name)]
+        if candidate_ids is None:
+            candidate_ids = skywall_candidates()
         with self.lock:
             resolution = self.cache.refresh(channel, ended_video=ended_video,
                                             candidate_ids=candidate_ids)
