@@ -10,7 +10,15 @@
         "review": "pending",
         "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
       }
-    ]
+    ],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": 100,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "C5N",
@@ -22,6 +30,14 @@
       "url": "https://www.youtube.com/c/c5n/live",
       "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
       "playback_verified": false
+    },
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": 99,
+      "br_playback_verified": false
     }
   },
   {
@@ -35,7 +51,15 @@
         "review": "pending",
         "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
       }
-    ]
+    ],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": 95,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "LN+",
@@ -47,6 +71,14 @@
       "url": "https://www.youtube.com/c/LaNacionMas/live",
       "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
       "playback_verified": false
+    },
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": null,
+      "br_playback_verified": false
     }
   },
   {
@@ -66,13 +98,29 @@
       "url": "https://www.youtube.com/c/cronicatv/live",
       "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
       "playback_verified": false
+    },
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": 95,
+      "br_playback_verified": false
     }
   },
   {
     "name": "24 Horas TVN",
     "country": "CL",
     "official": "https://www.24horas.cl/",
-    "sources": []
+    "sources": [],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": null,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "CNN Chile",
@@ -91,7 +139,15 @@
         "review": "pending",
         "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
       }
-    ]
+    ],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": null,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "T13",
@@ -104,7 +160,15 @@
         "review": "pending",
         "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
       }
-    ]
+    ],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": null,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "CHV Noticias",
@@ -117,12 +181,28 @@
         "review": "pending",
         "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
       }
-    ]
+    ],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": 95,
+      "br_playback_verified": false
+    }
   },
   {
     "name": "Meganoticias Ahora",
     "country": "CL",
     "official": "https://www.meganoticias.cl/senal-en-vivo/meganoticias",
-    "sources": []
+    "sources": [],
+    "skywall": {
+      "reference": "https://getskywall.app/es/data/live-on-youtube/",
+      "snapshot_end": "2026-12-02",
+      "license": "CC BY 4.0",
+      "region": "US",
+      "observed_percent_lower_bound": null,
+      "br_playback_verified": false
+    }
   }
 ]
