@@ -226,8 +226,11 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ/live",
       "channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
-      "identity_verified": false,
-      "embed_verified": false
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ",
+      "handle": "24Horas_TVNChile",
+      "live_observed_date": "2026-12-07"
     }
   },
   {
@@ -403,9 +406,12 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
-      "identity_verified": false,
+      "identity_verified": true,
       "embed_verified": false,
-      "programming_reference": "https://www.youtube.com/watch?v=CGWWwKIqjpM"
+      "programming_reference": "https://www.youtube.com/watch?v=CGWWwKIqjpM",
+      "identity_reference": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q",
+      "handle": "Meganoticiasoficial",
+      "live_observed_date": "2026-12-07"
     }
   }
 ]
