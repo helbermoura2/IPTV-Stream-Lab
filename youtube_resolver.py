@@ -42,19 +42,22 @@ def choose(videos, channel):
     # Avoid choosing an unrelated event when several streams are active.
     return candidates[0]["id"] if len(candidates) == 1 else None
 
-def resolve(channel, previous=None):
+def resolve(channel, previous=None, candidate_ids=(), excluded_ids=()):
     """Return a player instruction; caller handles retries and player errors."""
     y = channel["youtube"]
     if not y.get("identity_verified") or not y.get("channel_id"):
         return {"state": "identity_pending"}
     try:
-        if previous and any(eligible(v, y["channel_id"]) for v in inspect([previous])):
+        if previous and previous not in excluded_ids and any(eligible(v, y["channel_id"]) for v in inspect([previous])):
             return {"state": "playing", "video_id": previous}
+        hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
+        if hinted:
+            return {"state": "switch", "video_id": hinted, "source": "validated_hint"}
         found = api("search", part="snippet", channelId=y["channel_id"],
                     eventType="live", type="video", videoEmbeddable="true",
                     regionCode="BR", maxResults=50)
         ids = [i.get("id", {}).get("videoId") for i in found.get("items", [])]
-        replacement = choose(inspect(ids), channel)
+        replacement = choose(inspect([i for i in ids if i not in excluded_ids]), channel)
         if replacement:
             return {"state": "switch" if previous != replacement else "playing",
                     "video_id": replacement}
