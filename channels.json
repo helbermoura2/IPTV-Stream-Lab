@@ -36,6 +36,13 @@
       "identity_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.youtube.com/c/todonoticias/live",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -72,6 +79,13 @@
       "identity_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.youtube.com/c/c5n/live",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -112,6 +126,13 @@
       "embed_verified": false,
       "official_live_reference": "https://www.a24.com/trends/donde-ver-a24-vivo-gratis-como-ver-el-canal-noticias-las-24-horas-argentina-y-el-resto-del-mundo-n1447812",
       "identity_reference": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.youtube.com/c/A24com/live",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -148,6 +169,13 @@
       "identity_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.youtube.com/c/LaNacionMas/live",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -193,6 +221,13 @@
       "identity_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.youtube.com/c/cronicatv/live",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -231,6 +266,13 @@
       "identity_reference": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ",
       "handle": "24Horas_TVNChile",
       "live_observed_date": "2026-12-07"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.24horas.cl/envivo/",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -278,6 +320,13 @@
       "identity_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.cnnchile.com/",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -339,6 +388,13 @@
       "handle": "T13_cl",
       "identity_checked_date": "2026-12-07",
       "preferred_live_title": "EN VIVO: Noticias de Chile y el mundo"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.t13.cl/",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -386,6 +442,13 @@
       "identity_reference": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg",
       "handle": "CHVNoticiasTV",
       "identity_checked_date": "2026-12-07"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.chvnoticias.cl/",
+      "format": null,
+      "redistribution_approved": false
     }
   },
   {
@@ -419,6 +482,13 @@
       "identity_reference": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q",
       "handle": "Meganoticiasoficial",
       "live_observed_date": "2026-12-07"
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://www.meganoticias.cl/senal-en-vivo/meganoticias",
+      "format": null,
+      "redistribution_approved": false
     }
   }
 ]
