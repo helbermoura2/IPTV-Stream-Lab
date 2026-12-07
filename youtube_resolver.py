@@ -58,6 +58,6 @@ def resolve(channel, previous=None):
         if replacement:
             return {"state": "switch" if previous != replacement else "playing",
                     "video_id": replacement}
-        return {"state": "waiting", "retry_seconds": 900}
+        return {"state": "waiting", "retry_seconds": 3600}
     except (OSError, ValueError, KeyError):
-        return {"state": "unknown", "video_id": previous, "retry_seconds": 900}
+        return {"state": "unknown", "video_id": previous, "retry_seconds": 3600}
