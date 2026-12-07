@@ -1,0 +1,37 @@
+name: Export reviewed YouTube live snapshot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore shared resolver cache
+        uses: actions/cache/restore@v4
+        with:
+          path: reports/youtube-cache.json
+          key: youtube-live-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: youtube-live-cache-
+      - name: Run offline publication safety tests
+        run: python3 -m unittest -v test_live_status test_youtube_cache_timestamps
+      - name: Generate verified snapshot
+        run: python3 export_live_status.py
+      - name: Reject invalid or unreviewed output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          snapshot=json.loads(Path('reports/youtube-live-status.json').read_text())
+          assert snapshot['schema_version'] == 1
+          assert isinstance(snapshot['lives'], list)
+          print('Reviewed live entries:', len(snapshot['lives']))
+          PY
+      - name: Upload review artifact (not public release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-live-status-review
+          path: reports/youtube-live-status.json
+          retention-days: 7
