@@ -30,13 +30,21 @@ class LiveCache:
             old = {"state": "waiting", "ended_video": current, "next_check": 0}
             self.data["channels"][key] = old
             self.save()
+        # Live playback snapshots expire after one hour. Revalidate active
+        # streams before claiming they are still live, even with a 24h search
+        # interval configured for discovery.
+        active = old.get("state") in ("playing", "switch")
+        verified = old.get("verified_at", 0)
+        if active and (not isinstance(verified, (int, float))
+                       or now - verified >= 3600):
+            old["next_check"] = 0
         if now < old.get("next_check", 0):
             return old
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
         if self.data["day"] != day:
             self.data.update(day=day, attempts=0)
         if self.data["attempts"] >= self.limit:
-            return {"state": "quota_wait", "video_id": old.get("video_id")}
+            return {"state": "quota_wait"}
         # Reserve one potential search before calling the API.
         self.data["attempts"] += 1
         self.save()
@@ -44,7 +52,13 @@ class LiveCache:
                          excluded_ids=[old["ended_video"]] if old.get("ended_video") else [])
         if old.get("ended_video") and result["state"] not in ("playing", "switch"):
             result["ended_video"] = old["ended_video"]
-        result["next_check"] = now + (self.interval if result["state"] in ("playing", "switch") else result.get("retry_seconds", 3600))
+        if result["state"] in ("playing", "switch") and result.get("video_id"):
+            result["verified_at"] = now
+        else:
+            result.pop("verified_at", None)
+        result["next_check"] = now + (min(self.interval, 3600)
+                if result["state"] in ("playing", "switch")
+                else result.get("retry_seconds", 3600))
         self.data["channels"][key] = result
         self.save()
         return result
