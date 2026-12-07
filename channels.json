@@ -141,10 +141,11 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/c/LaNacionMas/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "embed_verified": false
+      "channel_url": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA/live",
+      "channel_id": "UCba3hpU7EFBSk817y9qZkiA",
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA"
     }
   },
   {
