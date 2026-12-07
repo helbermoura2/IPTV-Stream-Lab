@@ -117,7 +117,7 @@
   {
     "name": "24 Horas TVN",
     "country": "CL",
-    "official": "https://www.24horas.cl/",
+    "official": "https://www.24horas.cl/envivo/",
     "sources": [],
     "skywall": {
       "reference": "https://getskywall.app/es/data/live-on-youtube/",
@@ -126,6 +126,12 @@
       "region": "US",
       "observed_percent_lower_bound": null,
       "br_playback_verified": false
+    },
+    "external_monitor": {
+      "reference": "https://free-tv.github.io/IPTV/",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "region": "unknown"
     }
   },
   {
@@ -171,6 +177,24 @@
         "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b",
         "technical_status": "not_tested",
         "distribution_status": "not_approved"
+      },
+      {
+        "url": "https://redirector.dps.live/hls/t13/playlist.m3u8",
+        "advertised_height": 1080,
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/cl.m3u",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
+      },
+      {
+        "url": "https://jireh-2-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+        "advertised_height": 720,
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/cl.m3u",
+        "technical_status": "not_tested",
+        "distribution_status": "not_approved"
       }
     ],
     "skywall": {
@@ -203,6 +227,12 @@
       "region": "US",
       "observed_percent_lower_bound": 95,
       "br_playback_verified": false
+    },
+    "external_monitor": {
+      "reference": "https://free-tv.github.io/IPTV/",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "region": "unknown"
     }
   },
   {
