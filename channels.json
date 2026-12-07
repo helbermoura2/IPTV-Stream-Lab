@@ -438,6 +438,8 @@
       "channel_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg",
       "handle": "CHVNoticiasTV",

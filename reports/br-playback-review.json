@@ -1,0 +1,40 @@
+[
+  {
+    "country": "CL",
+    "channel": "CHV Noticias",
+    "api_state": "switch",
+    "youtube_title": "CHV Noticias",
+    "identity_review_required": true,
+    "candidate_video_id": "uYkIREpKUUs",
+    "official_embed_url": "https://www.youtube.com/embed/uYkIREpKUUs",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "CL",
+    "channel": "T13",
+    "api_state": "switch",
+    "youtube_title": "Teletrece",
+    "identity_review_required": true,
+    "candidate_video_id": "-SJPdWj49Bk",
+    "official_embed_url": "https://www.youtube.com/embed/-SJPdWj49Bk",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": false,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": false
+  }
+]
