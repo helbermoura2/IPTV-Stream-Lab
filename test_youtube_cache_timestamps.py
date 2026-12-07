@@ -50,5 +50,33 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertNotIn("verified_at", self.cache.data["channels"][key])
         resolver.assert_not_called()
 
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve", return_value={"state": "playing", "video_id": "abcdefghijk", "searches_used": 0})
+    def test_revalidation_does_not_consume_search_budget(self, resolver, clock):
+        key = CHANNEL["youtube"]["channel_id"]
+        self.cache.data["channels"][key] = {
+            "state": "playing", "video_id": "abcdefghijk",
+            "verified_at": 200000, "next_check": 0}
+        result = self.cache.refresh(CHANNEL)
+        resolver.assert_called_once()
+        self.assertEqual(self.cache.data["attempts"], 0)
+        self.assertEqual(result["verified_at"], 204000)
+        self.assertNotIn("searches_used", self.cache.data["channels"][key])
+
+    @patch("youtube_cache.time.time", return_value=200000)
+    @patch("youtube_cache.resolve", return_value={"state": "switch", "video_id": "abcdefghijk", "searches_used": 1})
+    def test_search_consumes_budget(self, resolver, clock):
+        self.cache.refresh(CHANNEL)
+        self.assertEqual(self.cache.data["attempts"], 1)
+
+    @patch("youtube_resolver.api")
+    def test_resolve_skips_search_when_not_allowed(self, api):
+        from youtube_resolver import resolve
+        channel = {"youtube": {"channel_id": "official", "identity_verified": True}}
+        result = resolve(channel, allow_search=False)
+        api.assert_not_called()
+        self.assertEqual(result["state"], "waiting")
+        self.assertEqual(result.get("searches_used"), 0)
+
 if __name__ == "__main__":
     unittest.main()

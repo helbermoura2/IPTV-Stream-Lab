@@ -50,11 +50,20 @@ class LiveCache:
             self.data["channels"][key] = result
             self.save()
             return result
-        # Reserve one potential search before calling the API.
-        self.data["attempts"] += 1
-        self.save()
+        # Only YouTube Data API search calls consume the daily budget
+        # (100 quota units each). Revalidating a known live video uses
+        # videos.list (1 unit) and must not exhaust the budget, otherwise
+        # an hourly publish schedule would wipe the cache every day once
+        # the old per-refresh counter hit the limit. resolve() reports
+        # searches_used; allow_search=False makes it skip the search
+        # branch instead of spending quota it may not have.
         result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
-                         excluded_ids=[old["ended_video"]] if old.get("ended_video") else [])
+                         excluded_ids=[old["ended_video"]] if old.get("ended_video") else [],
+                         allow_search=self.data["attempts"] < self.limit)
+        searches_used = result.pop("searches_used", 0)
+        if searches_used:
+            self.data["attempts"] += searches_used
+            self.save()
         if old.get("ended_video") and result["state"] not in ("playing", "switch"):
             result["ended_video"] = old["ended_video"]
         if result["state"] in ("playing", "switch") and result.get("video_id"):

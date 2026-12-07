@@ -42,8 +42,15 @@ def choose(videos, channel):
     # Avoid choosing an unrelated event when several streams are active.
     return candidates[0]["id"] if len(candidates) == 1 else None
 
-def resolve(channel, previous=None, candidate_ids=(), excluded_ids=()):
-    """Return a player instruction; caller handles retries and player errors."""
+def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_search=True):
+    """Return a player instruction; caller handles retries and player errors.
+
+    Only the search branch spends daily search budget. The result reports
+    searches_used (1 when a search call ran, 0 otherwise) so the cache can
+    count searches instead of every refresh. With allow_search=False the
+    search branch is skipped and the channel waits instead of spending
+    quota it may not have.
+    """
     y = channel["youtube"]
     if not y.get("identity_verified") or not y.get("channel_id"):
         return {"state": "identity_pending"}
@@ -53,6 +60,8 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=()):
         hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
         if hinted:
             return {"state": "switch", "video_id": hinted, "source": "validated_hint"}
+        if not allow_search:
+            return {"state": "waiting", "retry_seconds": 3600, "searches_used": 0}
         found = api("search", part="snippet", channelId=y["channel_id"],
                     eventType="live", type="video", videoEmbeddable="true",
                     regionCode="BR", maxResults=50)
@@ -60,7 +69,7 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=()):
         replacement = choose(inspect([i for i in ids if i not in excluded_ids]), channel)
         if replacement:
             return {"state": "switch" if previous != replacement else "playing",
-                    "video_id": replacement}
-        return {"state": "waiting", "retry_seconds": 3600}
+                    "video_id": replacement, "searches_used": 1}
+        return {"state": "waiting", "retry_seconds": 3600, "searches_used": 1}
     except (OSError, ValueError, KeyError):
         return {"state": "unknown", "video_id": previous, "retry_seconds": 3600}
