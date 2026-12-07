@@ -36,5 +36,119 @@
       "observed_at": "2026-12-07"
     },
     "br_playback_verified": false
+  },
+  {
+    "country": "AR",
+    "channel": "TN",
+    "api_state": "switch",
+    "youtube_title": "Todo Noticias",
+    "identity_review_required": true,
+    "candidate_video_id": "cb12KmMMDJA",
+    "official_embed_url": "https://www.youtube.com/embed/cb12KmMMDJA",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "AR",
+    "channel": "A24",
+    "api_state": "switch",
+    "youtube_title": "A24com",
+    "identity_review_required": true,
+    "candidate_video_id": "ArKbAx1K-2U",
+    "official_embed_url": "https://www.youtube.com/embed/ArKbAx1K-2U",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "AR",
+    "channel": "LN+",
+    "api_state": "switch",
+    "youtube_title": "LA NACION",
+    "identity_review_required": true,
+    "candidate_video_id": "FEWZjXJ7M0c",
+    "official_embed_url": "https://www.youtube.com/embed/FEWZjXJ7M0c",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "AR",
+    "channel": "Crónica TV",
+    "api_state": "switch",
+    "youtube_title": "Crónica TV",
+    "identity_review_required": true,
+    "candidate_video_id": "hw4uHyct4vg",
+    "official_embed_url": "https://www.youtube.com/embed/hw4uHyct4vg",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "CL",
+    "channel": "24 Horas TVN",
+    "api_state": "switch",
+    "youtube_title": "24 Horas - TVN Chile",
+    "identity_review_required": true,
+    "candidate_video_id": "Le72IKRy5aE",
+    "official_embed_url": "https://www.youtube.com/embed/Le72IKRy5aE",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
+  },
+  {
+    "country": "CL",
+    "channel": "Meganoticias Ahora",
+    "api_state": "switch",
+    "youtube_title": "Meganoticias",
+    "identity_review_required": true,
+    "candidate_video_id": "kIcP2vaVptc",
+    "official_embed_url": "https://www.youtube.com/embed/kIcP2vaVptc",
+    "review": {
+      "physical_country": "BR",
+      "without_vpn": null,
+      "without_login": null,
+      "embedded_playback": null,
+      "live_confirmed": true,
+      "observed_resolution": null,
+      "observed_at": "2026-12-07"
+    },
+    "br_playback_verified": true
   }
 ]
