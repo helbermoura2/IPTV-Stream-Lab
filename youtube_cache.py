@@ -18,7 +18,7 @@ class LiveCache:
         tmp.write_text(json.dumps(self.data, indent=2))
         os.replace(tmp, self.path)
 
-    def refresh(self, channel, ended_video=None):
+    def refresh(self, channel, ended_video=None, candidate_ids=()):
         now = time.time()
         key = channel["youtube"]["channel_id"]
         if not key:
@@ -40,7 +40,10 @@ class LiveCache:
         # Reserve one potential search before calling the API.
         self.data["attempts"] += 1
         self.save()
-        result = resolve(channel, old.get("video_id"))
+        result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
+                         excluded_ids=[old["ended_video"]] if old.get("ended_video") else [])
+        if old.get("ended_video") and result["state"] not in ("playing", "switch"):
+            result["ended_video"] = old["ended_video"]
         result["next_check"] = now + (self.interval if result["state"] in ("playing", "switch") else result.get("retry_seconds", 3600))
         self.data["channels"][key] = result
         self.save()
