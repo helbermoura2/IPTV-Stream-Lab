@@ -60,5 +60,22 @@ class ControllerTests(unittest.TestCase):
         controller=RecoveryController([{**CHANNEL,"country":"AR","name":"News"}],cache)
         self.assertEqual(controller.on_ended("AR","News",OLD)["type"],"waiting")
 
+class SkywallTests(unittest.TestCase):
+    def test_extract_links(self):
+        from skywall_hints import extract
+        html = '<a href="https://www.youtube.com/watch?v=aaaaaaaaaaa">live</a><iframe src="https://youtu.be/bbbbbbbbbbb"></iframe><a href="https://evil.example/watch?v=ccccccccccc">fake</a>'
+        self.assertEqual(extract(html), [OLD, NEW])
+
+    def test_expiry(self):
+        import tempfile, json
+        from pathlib import Path
+        from datetime import datetime, timezone, timedelta
+        from recovery_controller import skywall_candidates
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)/"skywall.json"
+            for hours, expected in [(1,(NEW,)),(25,())]:
+                path.write_text(json.dumps({"retrieved_at":(datetime.now(timezone.utc)-timedelta(hours=hours)).isoformat(),"candidate_video_ids":[NEW]}))
+                self.assertEqual(skywall_candidates(path),expected)
+
 if __name__=="__main__":
     unittest.main()
