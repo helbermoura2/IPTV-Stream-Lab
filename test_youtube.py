@@ -77,5 +77,26 @@ class SkywallTests(unittest.TestCase):
                 path.write_text(json.dumps({"retrieved_at":(datetime.now(timezone.utc)-timedelta(hours=hours)).isoformat(),"candidate_video_ids":[NEW]}))
                 self.assertEqual(skywall_candidates(path),expected)
 
+class MonitorTests(unittest.TestCase):
+    def test_history_window_and_changes(self):
+        import tempfile, json
+        from pathlib import Path
+        from datetime import datetime, timezone, timedelta
+        from monitor_history import main
+        now=datetime.now(timezone.utc)
+        def row(state, vid=None):
+            return {"country":"AR","channel":"News","resolution":{"state":state,"video_id":vid}}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            history=[{"at":(now-timedelta(hours=h)).isoformat(),"channels":[row(s,v)]} for h,s,v in [(80,"playing",NEW),(48,"playing",OLD),(24,"unknown",None),(1,"waiting",None)]]
+            (root/"youtube-history.json").write_text(json.dumps(history))
+            (root/"youtube-validation.json").write_text(json.dumps([row("switch",NEW)]))
+            with patch("monitor_history.Path",return_value=root):
+                main()
+            report=json.loads((root/"youtube-stability.json").read_text())
+            self.assertEqual(report["samples"],4)
+            self.assertFalse(report["continuous_playback_verified"])
+            self.assertEqual(report["channels"]["AR/News"],{"available":2,"waiting":1,"unknown":1,"changes":1,"last_video":NEW})
+
 if __name__=="__main__":
     unittest.main()
