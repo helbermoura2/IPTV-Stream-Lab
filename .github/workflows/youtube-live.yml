@@ -18,8 +18,12 @@ jobs:
             exit 1
           fi
       - name: Validate official channels and live metadata
-        run: python3 validate_youtube.py
+        run: |
+          python3 validate_youtube.py
+          python3 br_playback_review.py
       - uses: actions/upload-artifact@v4
         with:
           name: youtube-validation
-          path: reports/youtube-validation.json
+          path: |
+            reports/youtube-validation.json
+            reports/br-playback-review.json
