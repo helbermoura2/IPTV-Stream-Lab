@@ -28,6 +28,7 @@ jobs:
           test -n "$YOUTUBE_API_KEY" || { echo "Missing API secret"; exit 1; }
           python3 validate_youtube.py
           python3 monitor_history.py
+          python3 br_playback_review.py
       - uses: actions/cache/save@v4
         with:
           path: reports/youtube-history.json
@@ -35,5 +36,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: youtube-monitor
-          path: reports/youtube-*.json
+          path: |
+            reports/youtube-*.json
+            reports/br-playback-review.json
           retention-days: 14
