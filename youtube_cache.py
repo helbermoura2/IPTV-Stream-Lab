@@ -44,7 +44,12 @@ class LiveCache:
         if self.data["day"] != day:
             self.data.update(day=day, attempts=0)
         if self.data["attempts"] >= self.limit:
-            return {"state": "quota_wait"}
+            # Preserve a waiting state in the shared cache, not a stale
+            # "playing" record that a snapshot exporter could publish.
+            result = {"state": "quota_wait", "next_check": now + 3600}
+            self.data["channels"][key] = result
+            self.save()
+            return result
         # Reserve one potential search before calling the API.
         self.data["attempts"] += 1
         self.save()
