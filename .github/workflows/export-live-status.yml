@@ -17,6 +17,12 @@ jobs:
           restore-keys: youtube-live-cache-
       - name: Run offline publication safety tests
         run: python3 -m unittest -v test_live_status test_youtube_cache_timestamps
+      - name: Refresh approved official live videos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          test -n "$YOUTUBE_API_KEY" || { echo "Missing YOUTUBE_API_KEY secret"; exit 1; }
+          python3 refresh_approved_lives.py
       - name: Generate verified snapshot
         run: python3 export_live_status.py
       - name: Reject invalid or unreviewed output
