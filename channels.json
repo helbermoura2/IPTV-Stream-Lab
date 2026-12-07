@@ -66,10 +66,11 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/c/c5n/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "embed_verified": false
+      "channel_url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/live",
+      "channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w"
     }
   },
   {
@@ -183,10 +184,11 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/c/cronicatv/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "embed_verified": false
+      "channel_url": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g/live",
+      "channel_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g"
     }
   },
   {
