@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T00:00:00Z",
+  "channels": [
+    {
+      "id": "AR:TN",
+      "name": "TN",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:C5N",
+      "name": "C5N",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:A24",
+      "name": "A24",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:LN+",
+      "name": "LN+",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:Crónica TV",
+      "name": "Crónica TV",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:24 Horas TVN",
+      "name": "24 Horas TVN",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:CNN Chile",
+      "name": "CNN Chile",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:T13",
+      "name": "T13",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:CHV Noticias",
+      "name": "CHV Noticias",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:Meganoticias Ahora",
+      "name": "Meganoticias Ahora",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    }
+  ]
+}
