@@ -9,4 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run offline recovery tests
-        run: python3 -m unittest -v test_youtube test_catalog_contract
+        run: python3 -m unittest -v test_youtube test_catalog_contract test_live_status test_youtube_cache_timestamps
