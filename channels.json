@@ -332,9 +332,13 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
       "channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
-      "identity_verified": false,
+      "identity_verified": true,
       "embed_verified": false,
-      "official_live_reference": "https://www.t13.cl/noticia/nacional/t13-en-vivo-senal-online-transmision-03-02-2023"
+      "official_live_reference": "https://www.t13.cl/noticia/nacional/t13-en-vivo-senal-online-transmision-03-02-2023",
+      "identity_reference": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg",
+      "handle": "T13_cl",
+      "identity_checked_date": "2026-12-07",
+      "preferred_live_title": "EN VIVO: Noticias de Chile y el mundo"
     }
   },
   {
@@ -377,8 +381,11 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
-      "identity_verified": false,
-      "embed_verified": false
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg",
+      "handle": "CHVNoticiasTV",
+      "identity_checked_date": "2026-12-07"
     }
   },
   {
