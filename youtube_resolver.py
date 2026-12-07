@@ -1,5 +1,14 @@
 """YouTube Data API live discovery. Run with YOUTUBE_API_KEY.
 Search is quota-expensive; cache results and only search on recovery.
+
+Embeddability: a channel may flag youtube.nocookie_embed=true when its lives
+report embeddable=false in the API but still play through the
+privacy-enhanced embed host (youtube-nocookie.com) inside a page. Verified
+for T13's 24/7 signal (h5efji0_wtQ) on Skywall on 2026-12-07: the standard
+embed errors (153) while the nocookie iframe plays. For flagged channels the
+search does not filter by embeddability and eligible() skips the embeddable
+requirement; every other check still applies, and the app must load the
+player from the nocookie host for those channels.
 """
 import json
 import os
@@ -13,7 +22,7 @@ def api(resource, **params):
     with urllib.request.urlopen(url, timeout=15) as response:
         return json.load(response)
 
-def eligible(video, channel_id, country="BR"):
+def eligible(video, channel_id, country="BR", *, require_embeddable=True):
     snippet = video.get("snippet", {})
     status = video.get("status", {})
     details = video.get("liveStreamingDetails", {})
@@ -22,7 +31,7 @@ def eligible(video, channel_id, country="BR"):
             and snippet.get("liveBroadcastContent") == "live"
             and bool(details.get("actualStartTime"))
             and not details.get("actualEndTime")
-            and status.get("embeddable") is True
+            and (status.get("embeddable") is True or not require_embeddable)
             and status.get("privacyStatus") == "public"
             and country not in region.get("blocked", [])
             and ("allowed" not in region or country in region["allowed"]))
@@ -38,7 +47,12 @@ def _start_time(video):
 
 def choose(videos, channel):
     y = channel["youtube"]
-    candidates = [v for v in videos if eligible(v, y["channel_id"])]
+    # Only channels flagged nocookie_embed skip the embeddable requirement
+    # (see module docstring); every other channel keeps the strict check.
+    require_embeddable = not y.get("nocookie_embed")
+    candidates = [v for v in videos
+                  if eligible(v, y["channel_id"],
+                              require_embeddable=require_embeddable)]
     preferred = y.get("preferred_live_title", "").casefold()
     if preferred:
         matched = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]
@@ -63,16 +77,21 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_sea
     y = channel["youtube"]
     if not y.get("identity_verified") or not y.get("channel_id"):
         return {"state": "identity_pending"}
+    require_embeddable = not y.get("nocookie_embed")
     try:
-        if previous and previous not in excluded_ids and any(eligible(v, y["channel_id"]) for v in inspect([previous])):
+        if previous and previous not in excluded_ids and any(eligible(v, y["channel_id"], require_embeddable=require_embeddable) for v in inspect([previous])):
             return {"state": "playing", "video_id": previous}
         hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
         if hinted:
             return {"state": "switch", "video_id": hinted, "source": "validated_hint"}
         if not allow_search:
             return {"state": "waiting", "retry_seconds": 3600, "searches_used": 0}
+        # A nocookie channel's lives report embeddable=false, so the search
+        # must not filter them out either; choose() applies the relaxed
+        # eligibility only to the flagged channel.
         found = api("search", part="snippet", channelId=y["channel_id"],
-                    eventType="live", type="video", videoEmbeddable="true",
+                    eventType="live", type="video",
+                    videoEmbeddable="true" if require_embeddable else "any",
                     regionCode="BR", maxResults=50)
         ids = [i.get("id", {}).get("videoId") for i in found.get("items", [])]
         replacement = choose(inspect([i for i in ids if i not in excluded_ids]), channel)
