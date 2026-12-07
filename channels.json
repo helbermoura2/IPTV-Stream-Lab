@@ -31,10 +31,11 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/c/todonoticias/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "embed_verified": false
+      "channel_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
+      "channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw"
     }
   },
   {
@@ -398,7 +399,8 @@
       "channel_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "identity_verified": false,
-      "embed_verified": false
+      "embed_verified": false,
+      "programming_reference": "https://www.youtube.com/watch?v=CGWWwKIqjpM"
     }
   }
 ]
