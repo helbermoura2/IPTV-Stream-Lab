@@ -106,11 +106,12 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/@A24com/live",
-      "channel_id": null,
-      "identity_verified": false,
+      "channel_url": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ/live",
+      "channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
+      "identity_verified": true,
       "embed_verified": false,
-      "official_live_reference": "https://www.a24.com/trends/donde-ver-a24-vivo-gratis-como-ver-el-canal-noticias-las-24-horas-argentina-y-el-resto-del-mundo-n1447812"
+      "official_live_reference": "https://www.a24.com/trends/donde-ver-a24-vivo-gratis-como-ver-el-canal-noticias-las-24-horas-argentina-y-el-resto-del-mundo-n1447812",
+      "identity_reference": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ"
     }
   },
   {
