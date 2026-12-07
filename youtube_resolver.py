@@ -1,0 +1,63 @@
+"""YouTube Data API live discovery. Run with YOUTUBE_API_KEY.
+Search is quota-expensive; cache results and only search on recovery.
+"""
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+
+def api(resource, **params):
+    params["key"] = os.environ["YOUTUBE_API_KEY"]
+    url = "https://www.googleapis.com/youtube/v3/" + resource + "?" + urllib.parse.urlencode(params)
+    with urllib.request.urlopen(url, timeout=15) as response:
+        return json.load(response)
+
+def eligible(video, channel_id, country="BR"):
+    snippet = video.get("snippet", {})
+    status = video.get("status", {})
+    details = video.get("liveStreamingDetails", {})
+    region = video.get("contentDetails", {}).get("regionRestriction", {})
+    return (snippet.get("channelId") == channel_id
+            and snippet.get("liveBroadcastContent") == "live"
+            and bool(details.get("actualStartTime"))
+            and not details.get("actualEndTime")
+            and status.get("embeddable") is True
+            and status.get("privacyStatus") == "public"
+            and country not in region.get("blocked", [])
+            and ("allowed" not in region or country in region["allowed"]))
+
+def inspect(ids):
+    ids = [i for i in ids if re.fullmatch(r"[A-Za-z0-9_-]{11}", i or "")]
+    if not ids:
+        return []
+    return api("videos", part="snippet,status,liveStreamingDetails,contentDetails", id=",".join(ids)).get("items", [])
+
+def choose(videos, channel):
+    y = channel["youtube"]
+    candidates = [v for v in videos if eligible(v, y["channel_id"])]
+    preferred = y.get("preferred_live_title", "").casefold()
+    if preferred:
+        candidates = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]
+    # Avoid choosing an unrelated event when several streams are active.
+    return candidates[0]["id"] if len(candidates) == 1 else None
+
+def resolve(channel, previous=None):
+    """Return a player instruction; caller handles retries and player errors."""
+    y = channel["youtube"]
+    if not y.get("identity_verified") or not y.get("channel_id"):
+        return {"state": "identity_pending"}
+    try:
+        if previous and any(eligible(v, y["channel_id"]) for v in inspect([previous])):
+            return {"state": "playing", "video_id": previous}
+        found = api("search", part="snippet", channelId=y["channel_id"],
+                    eventType="live", type="video", videoEmbeddable="true",
+                    regionCode="BR", maxResults=50)
+        ids = [i.get("id", {}).get("videoId") for i in found.get("items", [])]
+        replacement = choose(inspect(ids), channel)
+        if replacement:
+            return {"state": "switch" if previous != replacement else "playing",
+                    "video_id": replacement}
+        return {"state": "waiting", "retry_seconds": 900}
+    except (OSError, ValueError, KeyError):
+        return {"state": "unknown", "video_id": previous, "retry_seconds": 900}
