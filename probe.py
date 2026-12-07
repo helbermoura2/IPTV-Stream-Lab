@@ -24,10 +24,10 @@ def probe(url):
 def main():
     results=[]
     for channel in json.loads(pathlib.Path("channels.json").read_text()):
-        sources=[s for s in channel["sources"] if s.get("authorized") is True]
-        checks = [{"url":s["url"],**probe(s["url"])} for s in sources]
+        sources=[s for s in channel["sources"] if s.get("authorized") is True or (s.get("review")=="pending" and s.get("reference") and urlparse(s["url"]).scheme=="https")]
+        checks = [{"url":s["url"],"distribution_approved":s.get("authorized") is True,**probe(s["url"])} for s in sources]
         pending = sum(s.get("authorized") is not True for s in channel["sources"])
-        results.append({"channel":channel["name"],"country":channel["country"],"status":"passed" if any(s["status"]=="passed" for s in checks) else "no_pass" if checks else "pending_review" if pending else "missing_source","pending_candidates":pending,"tested_count":len(checks),"sources":checks})
+        results.append({"channel":channel["name"],"country":channel["country"],"status":"technical_pass" if any(s["status"]=="passed" for s in checks) else "no_pass" if checks else "pending_review" if pending else "missing_source","pending_candidates":pending,"tested_count":len(checks),"approved_pass_count":sum(s["distribution_approved"] and s["status"]=="passed" for s in checks),"sources":checks})
     pathlib.Path("reports").mkdir(exist_ok=True)
     pathlib.Path("reports/latest.json").write_text(json.dumps({"timestamp":datetime.datetime.now(datetime.timezone.utc).isoformat(),"results":results},indent=2,ensure_ascii=False))
 if __name__=="__main__":
