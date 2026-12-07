@@ -39,4 +39,5 @@ jobs:
           path: |
             reports/youtube-*.json
             reports/br-playback-review.json
+            reports/logo-candidates.json
           retention-days: 14
