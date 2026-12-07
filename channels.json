@@ -39,19 +39,46 @@
     "name": "CNN Chile",
     "country": "CL",
     "official": "https://www.cnnchile.com/",
-    "sources": []
+    "sources": [
+      {
+        "url": "https://redirector.rudo.video/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8?DVR",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+      },
+      {
+        "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/cnn/cnn.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+      }
+    ]
   },
   {
     "name": "T13",
     "country": "CL",
     "official": "https://www.t13.cl/",
-    "sources": []
+    "sources": [
+      {
+        "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+      }
+    ]
   },
   {
     "name": "CHV Noticias",
     "country": "CL",
     "official": "https://www.chvnoticias.cl/",
-    "sources": []
+    "sources": [
+      {
+        "url": "https://mdstrm.com/live-stream-playlist/6491ced935a5833c47dd7f41.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://gist.github.com/Sk2025365/0256d73f95fa221c52d9e2fc823a156b"
+      }
+    ]
   },
   {
     "name": "Meganoticias Ahora",
