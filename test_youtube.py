@@ -33,5 +33,32 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(select_playback(channel,{"state":"waiting"},[url])["type"],"iptv")
         self.assertEqual(select_playback(channel,{"state":"waiting"})["type"],"waiting")
 
+class ControllerTests(unittest.TestCase):
+    def test_recovery_and_shared_cache(self):
+        import tempfile
+        from pathlib import Path
+        from youtube_cache import LiveCache
+        from recovery_controller import RecoveryController
+        channel={**CHANNEL,"country":"AR","name":"News"}
+        with tempfile.TemporaryDirectory() as directory:
+            cache=LiveCache(Path(directory)/"cache.json")
+            controller=RecoveryController([channel],cache)
+            with patch("youtube_cache.resolve") as resolver:
+                resolver.side_effect=[{"state":"switch","video_id":OLD},{"state":"switch","video_id":NEW}]
+                self.assertEqual(controller.instruction("AR","News")["video_id"],OLD)
+                self.assertEqual(controller.on_ended("AR","News",OLD)["video_id"],NEW)
+                self.assertEqual(controller.on_ended("AR","News",OLD)["video_id"],NEW)
+                self.assertEqual(resolver.call_count,2)
+                self.assertEqual(resolver.call_args.kwargs["excluded_ids"],[OLD])
+            self.assertEqual(LiveCache(cache.path).data["channels"]["official"]["video_id"],NEW)
+
+    def test_waiting_without_source(self):
+        from recovery_controller import RecoveryController
+        from unittest.mock import Mock
+        cache=Mock()
+        cache.refresh.return_value={"state":"waiting","retry_seconds":3600}
+        controller=RecoveryController([{**CHANNEL,"country":"AR","name":"News"}],cache)
+        self.assertEqual(controller.on_ended("AR","News",OLD)["type"],"waiting")
+
 if __name__=="__main__":
     unittest.main()
