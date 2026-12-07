@@ -33,14 +33,23 @@ def inspect(ids):
         return []
     return api("videos", part="snippet,status,liveStreamingDetails,contentDetails", id=",".join(ids)).get("items", [])
 
+def _start_time(video):
+    return video.get("liveStreamingDetails", {}).get("actualStartTime", "")
+
 def choose(videos, channel):
     y = channel["youtube"]
     candidates = [v for v in videos if eligible(v, y["channel_id"])]
     preferred = y.get("preferred_live_title", "").casefold()
     if preferred:
-        candidates = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]
-    # Avoid choosing an unrelated event when several streams are active.
-    return candidates[0]["id"] if len(candidates) == 1 else None
+        matched = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]
+        if matched:
+            candidates = matched
+    if not candidates:
+        return None
+    # With several streams active, pick the one on air longest: the 24/7
+    # signal always wins over a newscast or event, and the choice stays
+    # stable across runs.
+    return min(candidates, key=_start_time)["id"]
 
 def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_search=True):
     """Return a player instruction; caller handles retries and player errors.
