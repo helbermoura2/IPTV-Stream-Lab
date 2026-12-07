@@ -1,0 +1,3 @@
+# Official channel logos
+
+EPG is out of scope. Each channel has a logo record independent of its live video ID. Use official broadcaster brand assets or official channel artwork only after verifying ownership and usage terms. Prefer SVG or transparent PNG. Do not redistribute assets without permission; approved remote references may be used subject to their terms. Pending records must render a neutral channel-name placeholder. Never infer approval from a URL or a YouTube avatar alone. Store source page, format, URL and review status; update the remote catalog without requiring an APK update once remote catalog support is implemented. No logos are approved yet.
