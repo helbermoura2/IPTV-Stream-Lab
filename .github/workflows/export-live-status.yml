@@ -23,6 +23,11 @@ jobs:
         run: |
           test -n "$YOUTUBE_API_KEY" || { echo "Missing YOUTUBE_API_KEY secret"; exit 1; }
           python3 refresh_approved_lives.py
+      - name: Save refreshed central cache
+        uses: actions/cache/save@v4
+        with:
+          path: reports/youtube-cache.json
+          key: youtube-live-cache-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Generate verified snapshot
         run: python3 export_live_status.py
       - name: Reject invalid or unreviewed output
