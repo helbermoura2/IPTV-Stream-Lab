@@ -19,6 +19,8 @@ class LiveStatusTests(unittest.TestCase):
         result = build([channel()], cache, NOW)
         self.assertEqual(result["lives"][0]["id"], "AR:Teste")
         self.assertEqual(result["lives"][0]["video_id"], "abcdefghijk")
+        self.assertEqual(result["lives"][0]["youtube_live_url"],
+                         "https://www.youtube.com/channel/" + IDENTITY + "/live")
 
     def test_rejects_stale_or_unapproved(self):
         cache = {"channels": {IDENTITY: {

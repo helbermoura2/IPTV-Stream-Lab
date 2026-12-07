@@ -2,6 +2,10 @@
 
 The Android client must never receive a YouTube Data API key. This snapshot
 contains IDs only; it does not assert that an unverified channel is playable.
+
+Each live entry also carries youtube_live_url, the channel's /live page.
+The client uses it as the recovery fallback when the cached video ends
+and no replacement video is known yet (see docs/recovery-wiring.md).
 """
 import json
 import re
@@ -34,6 +38,7 @@ def build(channels, cache, now=None):
             continue
         output.append({"id": channel["country"] + ":" + channel["name"],
                        "youtube_channel_id": identity,
+                       "youtube_live_url": "https://www.youtube.com/channel/" + identity + "/live",
                        "video_id": video,
                        "verified_at": datetime.fromtimestamp(checked, timezone.utc).isoformat()})
     return {"schema_version": 1, "generated_at": now.isoformat(), "lives": output}
