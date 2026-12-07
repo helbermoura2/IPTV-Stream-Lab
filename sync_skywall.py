@@ -5,6 +5,7 @@ import pathlib
 import re
 import urllib.request
 from html.parser import HTMLParser
+from skywall_hints import extract
 
 URL = "https://getskywall.app/es/data/live-on-youtube/"
 
@@ -21,7 +22,9 @@ def main():
     if len(raw) > 4_000_000:
         raise ValueError("Unexpected page size")
     page = Page()
-    page.feed(raw.decode("utf-8"))
+    html = raw.decode("utf-8")
+    page.feed(html)
+    hints = extract(html)
     text = " ".join(page.parts)
     if "Skywall" not in text or "163" not in text and "capturas" not in text:
         raise ValueError("Unexpected source format")
@@ -39,7 +42,7 @@ def main():
         "source":URL,"attribution":"Skywall","license":"CC BY 4.0",
         "published_update":date.group(1) if date else None,
         "retrieved_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "results":results},ensure_ascii=False,indent=2))
+        "candidate_video_ids":hints,"results":results},ensure_ascii=False,indent=2))
 
 if __name__ == "__main__":
     main()
