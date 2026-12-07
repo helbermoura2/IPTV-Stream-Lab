@@ -17,10 +17,22 @@ class CatalogContractTest(unittest.TestCase):
         self.assertEqual(published["channels"], expected["channels"])
 
     def test_unreviewed_sources_are_not_published(self):
-        for entry in build(self.channels)["channels"]:
-            self.assertEqual(entry["fallbacks"], [])
-            self.assertIsNone(entry["logo_url"])
-            self.assertIsNone(entry["youtube_channel_id"])
+        for source, entry in zip(self.channels, build(self.channels)["channels"]):
+            logo = source.get("logo", {})
+            if entry["logo_url"] is not None:
+                self.assertEqual(logo.get("status"), "approved")
+                self.assertIs(logo.get("redistribution_approved"), True)
+            youtube = source.get("youtube", {})
+            if entry["youtube_channel_id"] is not None:
+                self.assertEqual(youtube.get("official_review_status"), "approved")
+                self.assertIs(youtube.get("br_playback_verified"), True)
+            approved = {
+                item["url"] for item in source.get("sources", [])
+                if item.get("authorized") is True
+                and item.get("distribution_status") == "approved"
+                and item.get("br_playback_verified") is True
+            }
+            self.assertTrue(set(entry["fallbacks"]).issubset(approved))
             self.assertTrue(entry["live_only"])
 
     def test_ids_are_stable_and_unique(self):
