@@ -1,0 +1,47 @@
+"""Single-writer central cache; run on a backend, never ship API keys in APK."""
+import json
+import time
+import os
+from pathlib import Path
+from youtube_resolver import resolve
+
+class LiveCache:
+    def __init__(self, path="reports/youtube-cache.json", interval=86400, daily_search_limit=70):
+        self.path = Path(path)
+        self.interval = interval
+        self.limit = daily_search_limit
+        self.data = json.loads(self.path.read_text()) if self.path.exists() else {"channels": {}, "day": "", "attempts": 0}
+
+    def save(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(self.data, indent=2))
+        os.replace(tmp, self.path)
+
+    def refresh(self, channel, ended_video=None):
+        now = time.time()
+        key = channel["youtube"]["channel_id"]
+        if not key:
+            return {"state": "identity_pending"}
+        old = self.data["channels"].get(key, {})
+        current = old.get("video_id")
+        ended = bool(ended_video and ended_video == current)
+        if ended and old.get("state") in ("playing", "switch"):
+            old = {"state": "waiting", "ended_video": current, "next_check": 0}
+            self.data["channels"][key] = old
+            self.save()
+        if now < old.get("next_check", 0):
+            return old
+        day = time.strftime("%Y-%m-%d", time.gmtime(now))
+        if self.data["day"] != day:
+            self.data.update(day=day, attempts=0)
+        if self.data["attempts"] >= self.limit:
+            return {"state": "quota_wait", "video_id": old.get("video_id")}
+        # Reserve one potential search before calling the API.
+        self.data["attempts"] += 1
+        self.save()
+        result = resolve(channel, old.get("video_id"))
+        result["next_check"] = now + (self.interval if result["state"] in ("playing", "switch") else result.get("retry_seconds", 3600))
+        self.data["channels"][key] = result
+        self.save()
+        return result
