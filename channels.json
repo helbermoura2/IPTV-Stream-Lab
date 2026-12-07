@@ -16,7 +16,13 @@
     "name": "C5N",
     "country": "AR",
     "official": "https://www.youtube.com/c/c5n/live",
-    "sources": []
+    "sources": [],
+    "fallback": {
+      "type": "youtube",
+      "url": "https://www.youtube.com/c/c5n/live",
+      "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
+      "playback_verified": false
+    }
   },
   {
     "name": "A24",
@@ -35,13 +41,32 @@
     "name": "LN+",
     "country": "AR",
     "official": "https://www.youtube.com/c/LaNacionMas/live",
-    "sources": []
+    "sources": [],
+    "fallback": {
+      "type": "youtube",
+      "url": "https://www.youtube.com/c/LaNacionMas/live",
+      "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
+      "playback_verified": false
+    }
   },
   {
     "name": "Crónica TV",
     "country": "AR",
     "official": "https://www.youtube.com/c/cronicatv/live",
-    "sources": []
+    "sources": [
+      {
+        "url": "https://g5.vxral-slo.transport.edge-access.net/a09/ngrp:cronicatv_video1-100044_all/Playlist.m3u8?sense=true",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/luimont/tv-arg/blob/main/lista.m3u"
+      }
+    ],
+    "fallback": {
+      "type": "youtube",
+      "url": "https://www.youtube.com/c/cronicatv/live",
+      "reference": "https://github.com/Free-TV/IPTV/blob/master/lists/argentina.md",
+      "playback_verified": false
+    }
   },
   {
     "name": "24 Horas TVN",
