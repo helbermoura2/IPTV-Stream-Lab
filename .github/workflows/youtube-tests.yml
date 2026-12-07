@@ -1,0 +1,12 @@
+name: YouTube recovery tests
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run offline recovery tests
+        run: python3 -m unittest -v test_youtube
