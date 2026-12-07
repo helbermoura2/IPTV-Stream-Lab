@@ -106,10 +106,11 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/c/A24com/live",
+      "channel_url": "https://www.youtube.com/@A24com/live",
       "channel_id": null,
       "identity_verified": false,
-      "embed_verified": false
+      "embed_verified": false,
+      "official_live_reference": "https://www.a24.com/trends/donde-ver-a24-vivo-gratis-como-ver-el-canal-noticias-las-24-horas-argentina-y-el-resto-del-mundo-n1447812"
     }
   },
   {
@@ -270,8 +271,9 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
-      "identity_verified": false,
-      "embed_verified": false
+      "identity_verified": true,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ"
     }
   },
   {
@@ -327,7 +329,8 @@
       "channel_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
       "channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
       "identity_verified": false,
-      "embed_verified": false
+      "embed_verified": false,
+      "official_live_reference": "https://www.t13.cl/noticia/nacional/t13-en-vivo-senal-online-transmision-03-02-2023"
     }
   },
   {
