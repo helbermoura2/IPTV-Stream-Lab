@@ -36,5 +36,19 @@ class LiveCacheTimestampTests(unittest.TestCase):
         resolver.assert_called_once()
         self.assertNotIn("verified_at", result)
 
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve")
+    def test_quota_exhaustion_invalidates_old_live(self, resolver, clock):
+        key = CHANNEL["youtube"]["channel_id"]
+        self.cache.data.update(day="1970-01-03", attempts=self.cache.limit)
+        self.cache.data["channels"][key] = {
+            "state": "playing", "video_id": "abcdefghijk",
+            "verified_at": 200000, "next_check": 286400}
+        result = self.cache.refresh(CHANNEL)
+        self.assertEqual(result["state"], "quota_wait")
+        self.assertNotIn("video_id", self.cache.data["channels"][key])
+        self.assertNotIn("verified_at", self.cache.data["channels"][key])
+        resolver.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()
