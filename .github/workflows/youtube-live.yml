@@ -1,0 +1,25 @@
+name: YouTube live validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check API configuration
+        run: |
+          if [ -z "$YOUTUBE_API_KEY" ]; then
+            echo "::error::Configure repository secret YOUTUBE_API_KEY before running."
+            exit 1
+          fi
+      - name: Validate official channels and live metadata
+        run: python3 validate_youtube.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: youtube-validation
+          path: reports/youtube-validation.json
