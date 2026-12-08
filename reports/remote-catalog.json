@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T00:00:00Z",
+  "generated_at": "2026-12-08T02:09:22.177987+00:00",
   "channels": [
     {
       "id": "AR:TN",
       "name": "TN",
       "country": "AR",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "fallbacks": [],
       "live_only": true
     },
@@ -25,7 +25,7 @@
       "name": "A24",
       "country": "AR",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
       "fallbacks": [],
       "live_only": true
     },
@@ -34,7 +34,7 @@
       "name": "LN+",
       "country": "AR",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCba3hpU7EFBSk817y9qZkiA",
       "fallbacks": [],
       "live_only": true
     },
@@ -43,7 +43,7 @@
       "name": "Crónica TV",
       "country": "AR",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
       "fallbacks": [],
       "live_only": true
     },
@@ -52,7 +52,7 @@
       "name": "24 Horas TVN",
       "country": "CL",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
       "fallbacks": [],
       "live_only": true
     },
@@ -79,7 +79,7 @@
       "name": "CHV Noticias",
       "country": "CL",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "fallbacks": [],
       "live_only": true
     },
@@ -88,7 +88,7 @@
       "name": "Meganoticias Ahora",
       "country": "CL",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "fallbacks": [],
       "live_only": true
     }
