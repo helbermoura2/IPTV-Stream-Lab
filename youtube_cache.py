@@ -30,13 +30,17 @@ class LiveCache:
             old = {"state": "waiting", "ended_video": current, "next_check": 0}
             self.data["channels"][key] = old
             self.save()
-        # Live playback snapshots expire after one hour. Revalidate active
-        # streams before claiming they are still live, even with a 24h search
-        # interval configured for discovery.
+        # Live playback snapshots expire after one hour, and the exporter
+        # and the TV app each enforce that same one-hour window from the
+        # verification time. Revalidate an active stream once its
+        # verification is 30 minutes old, so a published snapshot still
+        # leaves room for publishing and for the TV to fetch it in time.
+        # Revalidation of a known live uses videos.list (1 quota unit),
+        # not search, so an hourly publish stays cheap.
         active = old.get("state") in ("playing", "switch")
         verified = old.get("verified_at", 0)
         if active and (not isinstance(verified, (int, float))
-                       or now - verified >= 3600):
+                       or now - verified >= 1800):
             old["next_check"] = 0
         if now < old.get("next_check", 0):
             return old
