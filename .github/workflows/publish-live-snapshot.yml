@@ -1,0 +1,62 @@
+name: Publish reviewed YouTube live snapshot
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-live-snapshot
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore shared resolver cache
+        uses: actions/cache/restore@v4
+        with:
+          path: reports/youtube-cache.json
+          key: youtube-live-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: youtube-live-cache-
+      - name: Run offline publication safety tests
+        run: python3 -m unittest -v test_live_status test_youtube_cache_timestamps
+      - name: Refresh approved official live videos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          test -n "$YOUTUBE_API_KEY" || { echo "Missing YOUTUBE_API_KEY secret"; exit 1; }
+          python3 refresh_approved_lives.py
+      - name: Save refreshed central cache
+        uses: actions/cache/save@v4
+        with:
+          path: reports/youtube-cache.json
+          key: youtube-live-cache-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Generate verified snapshot and catalog
+        run: |
+          python3 export_live_status.py
+          python3 export_catalog.py
+      - name: Reject invalid or unreviewed output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          snapshot=json.loads(Path('reports/youtube-live-status.json').read_text())
+          assert snapshot['schema_version'] == 1
+          assert isinstance(snapshot['lives'], list)
+          print('Reviewed live entries:', len(snapshot['lives']))
+          if not snapshot['lives']:
+              print('::warning::No reviewed live entries. Check channel approvals and API secret.')
+          PY
+      - name: Commit snapshot when it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/youtube-live-status.json reports/remote-catalog.json
+          if git diff --cached --quiet; then
+            echo "No snapshot change."
+          else
+            git commit -m "Publish reviewed YouTube live snapshot"
+            git push
+          fi
