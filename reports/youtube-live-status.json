@@ -1,55 +1,55 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:29:00.458528+00:00",
+  "generated_at": "2026-12-08T14:12:12.196241+00:00",
   "lives": [
     {
       "id": "AR:TN",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "youtube_live_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
       "video_id": "cb12KmMMDJA",
-      "verified_at": "2026-12-08T10:28:58.757905+00:00"
+      "verified_at": "2026-12-08T14:12:10.586550+00:00"
     },
     {
       "id": "AR:A24",
       "youtube_channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ/live",
       "video_id": "ArKbAx1K-2U",
-      "verified_at": "2026-12-08T10:28:58.828853+00:00"
+      "verified_at": "2026-12-08T14:12:10.666450+00:00"
     },
     {
       "id": "AR:LN+",
       "youtube_channel_id": "UCba3hpU7EFBSk817y9qZkiA",
       "youtube_live_url": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA/live",
       "video_id": "FEWZjXJ7M0c",
-      "verified_at": "2026-12-08T10:28:58.889871+00:00"
+      "verified_at": "2026-12-08T14:12:10.811629+00:00"
     },
     {
       "id": "AR:Crónica TV",
       "youtube_channel_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
       "youtube_live_url": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g/live",
       "video_id": "hw4uHyct4vg",
-      "verified_at": "2026-12-08T10:28:58.945959+00:00"
+      "verified_at": "2026-12-08T14:12:10.871899+00:00"
     },
     {
       "id": "CL:24 Horas TVN",
       "youtube_channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ/live",
       "video_id": "Le72IKRy5aE",
-      "verified_at": "2026-12-08T10:28:58.999308+00:00"
+      "verified_at": "2026-12-08T14:12:10.948017+00:00"
     },
     {
       "id": "CL:CHV Noticias",
       "youtube_channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "youtube_live_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "video_id": "j6RPDSqna58",
-      "verified_at": "2026-12-08T10:28:59.119566+00:00"
+      "verified_at": "2026-12-08T14:12:11.033041+00:00"
     },
     {
       "id": "CL:Meganoticias Ahora",
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "7i5f0-hu9p0",
-      "verified_at": "2026-12-08T10:28:59.183787+00:00"
+      "verified_at": "2026-12-08T14:12:11.093778+00:00"
     }
   ]
 }
