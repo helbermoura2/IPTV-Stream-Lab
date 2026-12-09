@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:07:11.982320+00:00",
+  "generated_at": "2026-12-09T01:10:16.781119+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -16,7 +16,7 @@
       "name": "C5N",
       "country": "AR",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "fallbacks": [],
       "live_only": true
     },
@@ -61,7 +61,7 @@
       "name": "CNN Chile",
       "country": "CL",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "fallbacks": [],
       "live_only": true
     },
@@ -70,7 +70,7 @@
       "name": "T13",
       "country": "CL",
       "logo_url": null,
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
       "fallbacks": [],
       "live_only": true
     },
