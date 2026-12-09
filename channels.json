@@ -79,6 +79,8 @@
       "channel_url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/live",
       "channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w"
     },
@@ -328,6 +330,8 @@
       "channel_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ"
     },
@@ -392,6 +396,8 @@
       "channel_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
       "channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
       "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": true,
       "embed_verified": false,
       "nocookie_embed": true,
       "official_live_reference": "https://www.t13.cl/noticia/nacional/t13-en-vivo-senal-online-transmision-03-02-2023",
