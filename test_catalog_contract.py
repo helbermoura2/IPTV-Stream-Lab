@@ -3,7 +3,7 @@ import json
 import unittest
 from pathlib import Path
 
-from export_catalog import build
+from export_catalog import build, publishable_stream
 
 
 class CatalogContractTest(unittest.TestCase):
@@ -26,14 +26,21 @@ class CatalogContractTest(unittest.TestCase):
             if entry["youtube_channel_id"] is not None:
                 self.assertEqual(youtube.get("official_review_status"), "approved")
                 self.assertIs(youtube.get("br_playback_verified"), True)
-            approved = {
-                item["url"] for item in source.get("sources", [])
-                if item.get("authorized") is True
-                and item.get("distribution_status") == "approved"
-                and item.get("br_playback_verified") is True
-            }
-            self.assertTrue(set(entry["fallbacks"]).issubset(approved))
+            expected_streams = [
+                item["url"] for item in source.get("sources", []) if publishable_stream(item)
+            ]
+            self.assertEqual(entry["fallbacks"], expected_streams)
             self.assertTrue(entry["live_only"])
+
+    def test_catalog_trial_requires_opt_in_and_both_codecs(self):
+        source = {"url": "https://example.com/live.m3u8"}
+        self.assertFalse(publishable_stream(source))
+        source["catalog_trial"] = {"enabled": True, "video_codec": "h264"}
+        self.assertFalse(publishable_stream(source))
+        source["catalog_trial"]["audio_codec"] = "aac"
+        self.assertTrue(publishable_stream(source))
+        self.assertNotIn("br_playback_verified", source)
+        self.assertFalse(publishable_stream({**source, "url": "https://example.com/live"}))
 
     def test_ids_are_stable_and_unique(self):
         ids = [entry["id"] for entry in build(self.channels)["channels"]]

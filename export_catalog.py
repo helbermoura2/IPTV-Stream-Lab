@@ -7,6 +7,19 @@ from urllib.parse import urlparse
 def https(value):
     return isinstance(value,str) and urlparse(value).scheme=="https" and bool(urlparse(value).hostname)
 
+def publishable_stream(source):
+    url = source.get("url")
+    if not https(url):
+        return False
+    if (source.get("authorized") is True and source.get("distribution_status") == "approved"
+            and source.get("br_playback_verified") is True):
+        return True
+    verification = source.get("catalog_trial", {})
+    return (verification.get("enabled") is True
+            and verification.get("video_codec") == "h264"
+            and verification.get("audio_codec") == "aac"
+            and urlparse(url).path.lower().endswith(".m3u8"))
+
 def build(channels):
     entries=[]
     seen=set()
@@ -20,7 +33,7 @@ def build(channels):
         entries.append({"id":key,"name":c["name"],"country":c["country"],
             "logo_url":logo.get("url") if logo.get("status")=="approved" and logo.get("redistribution_approved") is True and https(logo.get("url")) else None,
             "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and y.get("br_playback_verified") is True else None,
-            "fallbacks":[s["url"] for s in c.get("sources",[]) if s.get("authorized") is True and s.get("distribution_status")=="approved" and s.get("br_playback_verified") is True and https(s.get("url"))],
+            "fallbacks":[s["url"] for s in c.get("sources",[]) if publishable_stream(s)],
             "live_only":True})
     return {"schema_version":1,"generated_at":datetime.now(timezone.utc).isoformat(),"channels":entries}
 

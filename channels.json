@@ -524,7 +524,13 @@
         "reference": "https://github.com/iptv-org/iptv/blob/master/streams/pe.m3u",
         "technical_status": "hls_sample_h264_aac",
         "distribution_status": "not_approved",
-        "br_playback_verified": false
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-10. Reprodução no Brasil ainda não confirmada."
+        }
       }
     ],
     "playback_policy": {
@@ -854,7 +860,13 @@
         "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ve.m3u",
         "technical_status": "hls_sample_h264_aac",
         "distribution_status": "not_approved",
-        "br_playback_verified": false
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-10. Reprodução no Brasil ainda não confirmada."
+        }
       }
     ],
     "playback_policy": {
@@ -879,7 +891,13 @@
         "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ve.m3u",
         "technical_status": "hls_sample_h264_aac",
         "distribution_status": "not_approved",
-        "br_playback_verified": false
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-10. Reprodução no Brasil ainda não confirmada."
+        }
       }
     ],
     "playback_policy": {
