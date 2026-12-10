@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:40:11.007489+00:00",
+  "generated_at": "2026-12-10T23:52:50.731071+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -116,7 +116,9 @@
       "country": "PY",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8"
+      ],
       "live_only": true
     },
     {

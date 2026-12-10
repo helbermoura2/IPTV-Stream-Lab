@@ -568,12 +568,13 @@
     "sources": [
       {
         "url": "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8",
-        "authorized": false,
-        "review": "pending",
+        "authorized": true,
+        "review": "approved",
         "reference": "https://www.c9n.com.py/envivo/",
-        "technical_status": "hls_sample_h264_aac",
-        "distribution_status": "not_approved",
-        "br_playback_verified": false
+        "technical_status": "mosaico_playback_confirmed",
+        "distribution_status": "approved",
+        "br_playback_verified": true,
+        "verification_note": "Sinal do player oficial, com reprodução confirmada pelo usuário no Mosaico TV pela lista de teste."
       }
     ],
     "playback_policy": {
