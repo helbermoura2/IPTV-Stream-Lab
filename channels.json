@@ -619,5 +619,285 @@
       "embed_verified": false,
       "identity_reference": "https://trece.com.py/"
     }
+  },
+  {
+    "name": "Bolivia TV",
+    "country": "BO",
+    "official": "https://www.boliviatv.bo/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Unitel",
+    "country": "BO",
+    "official": "https://unitel.bo/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Red Uno",
+    "country": "BO",
+    "official": "https://www.reduno.com.bo/senal-en-vivo",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "NTN24",
+    "country": "CO",
+    "official": "https://www.ntn24.com/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/@ntn24/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.ntn24.com/"
+    }
+  },
+  {
+    "name": "Cablenoticias",
+    "country": "CO",
+    "official": "https://www.cablenoticias.com/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Citytv Bogotá",
+    "country": "CO",
+    "official": "https://citytv.eltiempo.com/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Teleamazonas",
+    "country": "EC",
+    "official": "https://www.teleamazonas.com/teleamazonas-en-vivo/",
+    "sources": [
+      {
+        "url": "https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u",
+        "technical_status": "http_403",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/@TeleamazonasEcuadorOficial/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.teleamazonas.com/teleamazonas-en-vivo/"
+    }
+  },
+  {
+    "name": "Ecuavisa",
+    "country": "EC",
+    "official": "https://www.ecuavisa.com/",
+    "sources": [
+      {
+        "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u",
+        "technical_status": "hls_manifest_responded",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TC Televisión",
+    "country": "EC",
+    "official": "https://tctelevision.com/envivo/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://tctelevision.com/envivo/"
+    }
+  },
+  {
+    "name": "Canal 5",
+    "country": "UY",
+    "official": "https://www.gub.uy/ministerio-educacion-cultura/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Canal 4",
+    "country": "UY",
+    "official": "https://www.canal4.com.uy/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCp6X5jzfmwbOeclRArOi18g/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.canal4.com.uy/"
+    }
+  },
+  {
+    "name": "teleSUR",
+    "country": "VE",
+    "official": "https://www.telesurtv.net/en-vivo/",
+    "sources": [
+      {
+        "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ve.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Globovisión",
+    "country": "VE",
+    "official": "https://www.globovision.com/",
+    "sources": [
+      {
+        "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ve.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/@Globovisi%C3%B3nenVivoTV/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.globovision.com/"
+    }
   }
 ]

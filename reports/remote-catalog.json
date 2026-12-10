@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:30:02.818863+00:00",
+  "generated_at": "2026-12-10T23:40:11.007489+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -123,6 +123,123 @@
       "id": "PY:Trece",
       "name": "Trece",
       "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BO:Bolivia TV",
+      "name": "Bolivia TV",
+      "country": "BO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BO:Unitel",
+      "name": "Unitel",
+      "country": "BO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BO:Red Uno",
+      "name": "Red Uno",
+      "country": "BO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:NTN24",
+      "name": "NTN24",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:Cablenoticias",
+      "name": "Cablenoticias",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:Citytv Bogotá",
+      "name": "Citytv Bogotá",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:Teleamazonas",
+      "name": "Teleamazonas",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:Ecuavisa",
+      "name": "Ecuavisa",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:TC Televisión",
+      "name": "TC Televisión",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:Canal 5",
+      "name": "Canal 5",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:Canal 4",
+      "name": "Canal 4",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:teleSUR",
+      "name": "teleSUR",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:Globovisión",
+      "name": "Globovisión",
+      "country": "VE",
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [],
