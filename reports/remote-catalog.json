@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:10:16.275665+00:00",
+  "generated_at": "2026-12-10T23:30:02.818863+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -89,6 +89,42 @@
       "country": "CL",
       "logo_url": null,
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:Latina",
+      "name": "Latina",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:América Televisión",
+      "name": "América Televisión",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:C9N",
+      "name": "C9N",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:Trece",
+      "name": "Trece",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
       "fallbacks": [],
       "live_only": true
     }

@@ -511,5 +511,113 @@
       "format": null,
       "redistribution_approved": false
     }
+  },
+  {
+    "name": "Latina",
+    "country": "PE",
+    "official": "https://www.latina.pe/",
+    "sources": [
+      {
+        "url": "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/pe.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/@Latina_pe/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.latina.pe/"
+    }
+  },
+  {
+    "name": "América Televisión",
+    "country": "PE",
+    "official": "https://tvgo.americatv.com.pe/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "C9N",
+    "country": "PY",
+    "official": "https://www.c9n.com.py/envivo/",
+    "sources": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://www.c9n.com.py/envivo/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Trece",
+    "country": "PY",
+    "official": "https://trece.com.py/",
+    "sources": [
+      {
+        "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/py.m3u",
+        "technical_status": "hls_sample_h264_audio_not_confirmed",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/@trecepy/live",
+      "channel_id": null,
+      "identity_verified": false,
+      "official_review_status": "pending",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://trece.com.py/"
+    }
   }
 ]
