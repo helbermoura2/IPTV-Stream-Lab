@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:10:18.908125+00:00",
+  "generated_at": "2026-12-11T13:33:58.047238+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -259,6 +259,28 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:CNN Portugal",
+      "name": "CNN Portugal",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/cnnpt.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:SIC Notícias",
+      "name": "SIC Notícias",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://popup.live.impresa.pt/out/v1/3cc2998191024d369a901e9b4f56621b/sicnot_vertical.m3u8"
       ],
       "live_only": true
     }

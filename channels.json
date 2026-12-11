@@ -1185,5 +1185,67 @@
       "license": "Public domain",
       "author": "Globovisión"
     }
+  },
+  {
+    "name": "CNN Portugal",
+    "country": "PT",
+    "official": "https://cnnportugal.iol.pt/direto",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/cnnpt.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/thomraider12/canaistvpt",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Lista pública atualizada por terceiros que aponta para o CDN da IOL. Identidade visual, vídeo e áudio verificados em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "SIC Notícias",
+    "country": "PT",
+    "official": "https://sicnoticias.pt/direto",
+    "sources": [
+      {
+        "url": "https://popup.live.impresa.pt/out/v1/3cc2998191024d369a901e9b4f56621b/sicnot_vertical.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://sicnoticias.pt/direto",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em formato vertical. Identidade visual, vídeo e áudio verificados em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]
