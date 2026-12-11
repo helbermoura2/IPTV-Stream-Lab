@@ -855,7 +855,11 @@
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w"
+      "identity_reference": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
     },
     "logo": {
       "status": "approved",
@@ -888,7 +892,11 @@
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ"
+      "identity_reference": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
     },
     "logo": {
       "status": "approved",
@@ -931,7 +939,11 @@
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw"
+      "identity_reference": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
     },
     "logo": {
       "status": "approved",
@@ -1019,7 +1031,11 @@
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew"
+      "identity_reference": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
     },
     "logo": {
       "status": "approved",
@@ -1052,7 +1068,11 @@
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA"
+      "identity_reference": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
     },
     "logo": {
       "status": "approved",

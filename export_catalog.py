@@ -32,7 +32,7 @@ def build(channels):
         y=c.get("youtube",{})
         entries.append({"id":key,"name":c["name"],"country":c["country"],
             "logo_url":logo.get("url") if logo.get("status")=="approved" and logo.get("redistribution_approved") is True and https(logo.get("url")) else None,
-            "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and y.get("br_playback_verified") is True else None,
+            "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and (y.get("br_playback_verified") is True or y.get("catalog_trial",{}).get("enabled") is True) else None,
             "fallbacks":[s["url"] for s in c.get("sources",[]) if publishable_stream(s)],
             "live_only":True})
     return {"schema_version":1,"generated_at":datetime.now(timezone.utc).isoformat(),"channels":entries}
