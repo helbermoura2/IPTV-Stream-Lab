@@ -682,6 +682,111 @@
     }
   },
   {
+    "name": "NPY",
+    "country": "PY",
+    "official": "https://www.npy.com.py/en-vivo",
+    "sources": [
+      {
+        "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://www.npy.com.py/en-vivo",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS oficial 1080p h264/aac do player oficial (npy.com.py/en-vivo via desdepylabs/desdeparaguay.net), manifesto ao vivo verificado em 2026-12-11. Token k/exp rotativo: a URL estatica sem token cai num VOD placeholder, por isso o catalogo so publica a URL fresca resolvida a cada snapshot (hls_token_resolver.py); se o resolver falhar, o canal fica sem fallback naquele ciclo. Reproducao no Brasil ainda nao confirmada: trial para teste na TV do dono. Apos confirmar, virar br_playback_verified e remover o trial (manter o resolver); se falhar, desativar o trial."
+        },
+        "resolver": {
+          "type": "desdeparaguay_player",
+          "player_url": "https://www.desdepylabs.com/External/tvaccion/npy",
+          "stream_marker": "npy_int_alta",
+          "allowed_host_suffix": ".desdeparaguay.net"
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Telefuturo",
+    "country": "PY",
+    "official": "https://www.telefuturo.com.py/",
+    "sources": [
+      {
+        "url": "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://www.telefuturo.com.py/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS oficial 1080p h264/aac do player oficial (telefuturo.com.py via desdepylabs/desdeparaguay.net), manifesto ao vivo verificado em 2026-12-11. Token k/exp rotativo: a URL estatica sem token cai num VOD placeholder, por isso o catalogo so publica a URL fresca resolvida a cada snapshot (hls_token_resolver.py); se o resolver falhar, o canal fica sem fallback naquele ciclo. Conteudo internacional pode ser cortado por direitos. Reproducao no Brasil ainda nao confirmada: trial para teste na TV do dono. Apos confirmar, virar br_playback_verified e remover o trial (manter o resolver); se falhar, desativar o trial."
+        },
+        "resolver": {
+          "type": "desdeparaguay_player",
+          "player_url": "https://www.desdepylabs.com/External/tvaccion/telefuturo",
+          "stream_marker": "telefuturo_int_alta",
+          "allowed_host_suffix": ".desdeparaguay.net"
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Paraguay TV",
+    "country": "PY",
+    "official": "https://www.paraguaytv.gov.py/",
+    "sources": [
+      {
+        "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://www.paraguaytv.gov.py/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS oficial da estatal paraguaia (stream.paraguaytv.gov.py), 1920x1080 h264/aac verificado com ffprobe em 2026-12-11, sem token na master. Reproducao no Brasil ainda nao confirmada: trial para teste na TV do dono. Apos confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
     "name": "Bolivia TV",
     "country": "BO",
     "official": "https://www.boliviatv.bo/",

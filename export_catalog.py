@@ -20,7 +20,25 @@ def publishable_stream(source):
             and verification.get("audio_codec") == "aac"
             and urlparse(url).path.lower().endswith(".m3u8"))
 
-def build(channels):
+def resolved_key(channel, source):
+    return channel["country"] + ":" + channel["name"] + "|" + source.get("url", "")
+
+def fallbacks(channel, resolved_urls):
+    urls=[]
+    for source in channel.get("sources", []):
+        if not publishable_stream(source):
+            continue
+        if source.get("resolver"):
+            # Tokenized streams are only published with a fresh URL resolved
+            # at snapshot time; the static URL is a VOD placeholder.
+            url=(resolved_urls or {}).get(resolved_key(channel, source))
+            if https(url) and urlparse(url).path.lower().endswith(".m3u8"):
+                urls.append(url)
+        else:
+            urls.append(source["url"])
+    return urls
+
+def build(channels, resolved_urls=None):
     entries=[]
     seen=set()
     for c in channels:
@@ -33,12 +51,23 @@ def build(channels):
         entries.append({"id":key,"name":c["name"],"country":c["country"],
             "logo_url":logo.get("url") if logo.get("status")=="approved" and logo.get("redistribution_approved") is True and https(logo.get("url")) else None,
             "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and (y.get("br_playback_verified") is True or y.get("catalog_trial",{}).get("enabled") is True) else None,
-            "fallbacks":[s["url"] for s in c.get("sources",[]) if publishable_stream(s)],
+            "fallbacks":fallbacks(c, resolved_urls),
             "live_only":True})
     return {"schema_version":1,"generated_at":datetime.now(timezone.utc).isoformat(),"channels":entries}
 
 def main():
-    data=build(json.loads(Path("channels.json").read_text()))
+    channels=json.loads(Path("channels.json").read_text())
+    from hls_token_resolver import resolve_source
+    resolved={}
+    for channel in channels:
+        for source in channel.get("sources", []):
+            if source.get("resolver") and publishable_stream(source):
+                url=resolve_source(source)
+                label=channel["country"]+":"+channel["name"]
+                print("Token resolver", label, "ok" if url else "FAILED (no fallback this cycle)")
+                if url:
+                    resolved[resolved_key(channel, source)]=url
+    data=build(channels, resolved)
     root=Path("reports")
     root.mkdir(exist_ok=True)
     (root/"remote-catalog.json").write_text(json.dumps(data,ensure_ascii=False,indent=2))
