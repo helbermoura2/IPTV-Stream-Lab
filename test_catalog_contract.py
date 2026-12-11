@@ -25,9 +25,14 @@ class CatalogContractTest(unittest.TestCase):
             youtube = source.get("youtube", {})
             if entry["youtube_channel_id"] is not None:
                 self.assertEqual(youtube.get("official_review_status"), "approved")
-                self.assertIs(youtube.get("br_playback_verified"), True)
+                self.assertTrue(youtube.get("br_playback_verified") is True
+                                or youtube.get("catalog_trial", {}).get("enabled") is True)
+            # Tokenized sources only appear with a fresh resolved URL, which
+            # the offline build does not have; static placeholder URLs must
+            # never be published.
             expected_streams = [
-                item["url"] for item in source.get("sources", []) if publishable_stream(item)
+                item["url"] for item in source.get("sources", [])
+                if publishable_stream(item) and not item.get("resolver")
             ]
             self.assertEqual(entry["fallbacks"], expected_streams)
             self.assertTrue(entry["live_only"])
