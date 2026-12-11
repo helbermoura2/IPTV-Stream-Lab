@@ -757,6 +757,15 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
+      "channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w"
     }
   },
   {
@@ -772,6 +781,15 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
+      "channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ"
     }
   },
   {
@@ -799,13 +817,13 @@
       "retry_seconds": 60
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/@TeleamazonasEcuadorOficial/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "official_review_status": "pending",
+      "channel_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
+      "channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
+      "identity_verified": true,
+      "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.teleamazonas.com/teleamazonas-en-vivo/"
+      "identity_reference": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw"
     }
   },
   {
@@ -870,12 +888,12 @@
     },
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
-      "channel_id": null,
-      "identity_verified": false,
-      "official_review_status": "pending",
+      "channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "identity_verified": true,
+      "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://tctelevision.com/envivo/"
+      "identity_reference": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew"
     }
   },
   {
@@ -891,6 +909,15 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
+      "channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA"
     }
   },
   {
