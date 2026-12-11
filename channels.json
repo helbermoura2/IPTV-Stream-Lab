@@ -661,7 +661,23 @@
     "name": "Red Uno",
     "country": "BO",
     "official": "https://www.reduno.com.bo/senal-en-vivo",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/bo.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
     "playback_policy": {
       "priority": [
         "youtube_official",
@@ -676,7 +692,23 @@
     "name": "NTN24",
     "country": "CO",
     "official": "https://www.ntn24.com/",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/co.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
     "playback_policy": {
       "priority": [
         "youtube_official",
@@ -770,9 +802,30 @@
         "authorized": false,
         "review": "pending",
         "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u",
-        "technical_status": "hls_manifest_responded",
+        "technical_status": "hls_sample_h264_aac",
         "distribution_status": "not_approved",
-        "br_playback_verified": false
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      },
+      {
+        "url": "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Trecho ao vivo do HLS público verificado com ffprobe em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
       }
     ],
     "playback_policy": {

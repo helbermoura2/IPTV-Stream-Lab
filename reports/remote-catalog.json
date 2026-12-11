@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:10:17.113019+00:00",
+  "generated_at": "2026-12-11T01:00:39.977581+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -156,7 +156,9 @@
       "country": "BO",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8"
+      ],
       "live_only": true
     },
     {
@@ -165,7 +167,9 @@
       "country": "CO",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://stream1.bitred.cl/ntn24/index.m3u8"
+      ],
       "live_only": true
     },
     {
@@ -201,7 +205,10 @@
       "country": "EC",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+        "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8"
+      ],
       "live_only": true
     },
     {
