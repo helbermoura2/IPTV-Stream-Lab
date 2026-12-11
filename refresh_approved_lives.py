@@ -15,7 +15,8 @@ def main():
     approved = [c for c in channels if
                 c.get("youtube", {}).get("identity_verified") is True
                 and c["youtube"].get("official_review_status") == "approved"
-                and c["youtube"].get("br_playback_verified") is True]
+                and (c["youtube"].get("br_playback_verified") is True
+                     or c["youtube"].get("catalog_trial", {}).get("enabled") is True)]
     for channel in approved:
         result = cache.refresh(channel)
         print(channel["country"], channel["name"], result.get("state", "unknown"))

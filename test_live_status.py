@@ -39,5 +39,17 @@ class LiveStatusTests(unittest.TestCase):
         cache["channels"][IDENTITY]["video_id"] = "not-a-video-id"
         self.assertEqual(build([channel()], cache, NOW)["lives"], [])
 
+    def test_catalog_trial_publishes_before_br_verification(self):
+        trial = channel()
+        trial["youtube"]["br_playback_verified"] = False
+        trial["youtube"]["catalog_trial"] = {"enabled": True}
+        cache = {"channels": {IDENTITY: {
+            "state": "playing", "video_id": "abcdefghijk",
+            "verified_at": NOW.timestamp() - 60}}}
+        self.assertEqual(build([trial], cache, NOW)["lives"][0]["id"], "AR:Teste")
+        # Without the trial flag, unverified BR playback stays unpublished.
+        trial["youtube"]["catalog_trial"] = {"enabled": False}
+        self.assertEqual(build([trial], cache, NOW)["lives"], [])
+
 if __name__ == "__main__":
     unittest.main()

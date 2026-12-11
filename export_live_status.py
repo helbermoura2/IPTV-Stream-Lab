@@ -23,7 +23,8 @@ def build(channels, cache, now=None):
         identity = youtube.get("channel_id")
         if not (youtube.get("identity_verified") is True
                 and youtube.get("official_review_status") == "approved"
-                and youtube.get("br_playback_verified") is True
+                and (youtube.get("br_playback_verified") is True
+                     or youtube.get("catalog_trial", {}).get("enabled") is True)
                 and isinstance(identity, str)):
             continue
         state = cached.get(identity, {})
