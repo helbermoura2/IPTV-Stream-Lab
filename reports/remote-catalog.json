@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T12:10:15.791258+00:00",
+  "generated_at": "2026-12-11T13:04:44.800978+00:00",
   "channels": [
     {
       "id": "AR:TN",
       "name": "TN",
       "country": "AR",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/tn.png",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "fallbacks": [],
       "live_only": true
@@ -15,7 +15,7 @@
       "id": "AR:C5N",
       "name": "C5N",
       "country": "AR",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/c5n.png",
       "youtube_channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "fallbacks": [],
       "live_only": true
@@ -24,7 +24,7 @@
       "id": "AR:A24",
       "name": "A24",
       "country": "AR",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/a24.png",
       "youtube_channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
       "fallbacks": [],
       "live_only": true
@@ -33,7 +33,7 @@
       "id": "AR:LN+",
       "name": "LN+",
       "country": "AR",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/lnmas.png",
       "youtube_channel_id": "UCba3hpU7EFBSk817y9qZkiA",
       "fallbacks": [],
       "live_only": true
@@ -42,7 +42,7 @@
       "id": "AR:Crónica TV",
       "name": "Crónica TV",
       "country": "AR",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/cronica.png",
       "youtube_channel_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
       "fallbacks": [],
       "live_only": true
@@ -51,7 +51,7 @@
       "id": "CL:24 Horas TVN",
       "name": "24 Horas TVN",
       "country": "CL",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/24horas.png",
       "youtube_channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
       "fallbacks": [],
       "live_only": true
@@ -60,7 +60,7 @@
       "id": "CL:CNN Chile",
       "name": "CNN Chile",
       "country": "CL",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/cnn-chile.png",
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "fallbacks": [],
       "live_only": true
@@ -78,7 +78,7 @@
       "id": "CL:CHV Noticias",
       "name": "CHV Noticias",
       "country": "CL",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/chv-noticias.png",
       "youtube_channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "fallbacks": [],
       "live_only": true
@@ -96,7 +96,7 @@
       "id": "PE:Latina",
       "name": "Latina",
       "country": "PE",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/latina.png",
       "youtube_channel_id": null,
       "fallbacks": [
         "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8"
@@ -116,7 +116,7 @@
       "id": "PY:C9N",
       "name": "C9N",
       "country": "PY",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/c9n.png",
       "youtube_channel_id": null,
       "fallbacks": [
         "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8"
@@ -127,7 +127,7 @@
       "id": "PY:Trece",
       "name": "Trece",
       "country": "PY",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/trece.png",
       "youtube_channel_id": null,
       "fallbacks": [],
       "live_only": true
@@ -145,7 +145,7 @@
       "id": "BO:Unitel",
       "name": "Unitel",
       "country": "BO",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/unitel.png",
       "youtube_channel_id": null,
       "fallbacks": [
         "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8"
@@ -156,7 +156,7 @@
       "id": "BO:Red Uno",
       "name": "Red Uno",
       "country": "BO",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/red-uno.png",
       "youtube_channel_id": null,
       "fallbacks": [
         "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8"
@@ -167,7 +167,7 @@
       "id": "CO:NTN24",
       "name": "NTN24",
       "country": "CO",
-      "logo_url": null,
+      "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/ntn24.png",
       "youtube_channel_id": null,
       "fallbacks": [
         "https://stream1.bitred.cl/ntn24/index.m3u8"

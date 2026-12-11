@@ -40,11 +40,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.youtube.com/c/todonoticias/live",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/tn.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TN_todo_noticias_logo.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -85,11 +86,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.youtube.com/c/c5n/live",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/c5n.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:C5N_logo.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -134,11 +136,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.youtube.com/c/A24com/live",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/a24.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A24_%282025%29.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -179,11 +182,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.youtube.com/c/LaNacionMas/live",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/lnmas.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:La_Naci%C3%B3n_%2B.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -233,11 +237,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.youtube.com/c/cronicatv/live",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/cronica.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cr%C3%B3nica_TV_logotipo_%282016%29.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -280,11 +285,12 @@
       "live_observed_date": "2026-12-07"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.24horas.cl/envivo/",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/24horas.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:24_horas_2023_logo.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -336,11 +342,12 @@
       "identity_reference": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.cnnchile.com/",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/cnn-chile.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CNN_Chile_2026_logo.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -463,11 +470,12 @@
       "identity_checked_date": "2026-12-07"
     },
     "logo": {
-      "status": "pending_official_review",
-      "url": null,
-      "source_page": "https://www.chvnoticias.cl/",
-      "format": null,
-      "redistribution_approved": false
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/chv-noticias.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Logotipo_de_Chilevisi%C3%B3n_Noticias.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -550,6 +558,14 @@
       "br_playback_verified": false,
       "embed_verified": false,
       "identity_reference": "https://www.latina.pe/"
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/latina.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Latina_Television_-_2017_logo.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -591,6 +607,14 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/c9n.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:C9N_Paraguay.jpg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "CC0"
     }
   },
   {
@@ -625,6 +649,14 @@
       "br_playback_verified": false,
       "embed_verified": false,
       "identity_reference": "https://trece.com.py/"
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/trece.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Trece_Paraguay_2025.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -671,6 +703,14 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/unitel.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:New_Unitel_logo_HD.jpg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -702,6 +742,14 @@
       "auto_reconnect": true,
       "live_only": true,
       "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/red-uno.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Red_Uno_actual.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
@@ -742,6 +790,14 @@
       "br_playback_verified": false,
       "embed_verified": false,
       "identity_reference": "https://www.ntn24.com/"
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/ntn24.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NTN24_logo_2019.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain"
     }
   },
   {
