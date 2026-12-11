@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:39:56.235866+00:00",
+  "generated_at": "2026-12-11T14:10:18.567769+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -179,7 +179,7 @@
       "name": "Cablenoticias",
       "country": "CO",
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/cablenoticias.png",
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "fallbacks": [],
       "live_only": true
     },
@@ -188,7 +188,7 @@
       "name": "Citytv Bogotá",
       "country": "CO",
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/citytv.png",
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "fallbacks": [],
       "live_only": true
     },
@@ -197,7 +197,7 @@
       "name": "Teleamazonas",
       "country": "EC",
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/teleamazonas.png",
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "fallbacks": [],
       "live_only": true
     },
@@ -218,7 +218,7 @@
       "name": "TC Televisión",
       "country": "EC",
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/tc-tv.png",
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
       "fallbacks": [],
       "live_only": true
     },
@@ -227,7 +227,7 @@
       "name": "Canal 5",
       "country": "UY",
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/canal-5-uy.png",
-      "youtube_channel_id": null,
+      "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "fallbacks": [],
       "live_only": true
     },
@@ -279,7 +279,9 @@
       "country": "PT",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://sicnot.live.impresa.pt/sicnot.m3u8"
+      ],
       "live_only": true
     },
     {
