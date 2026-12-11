@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:34:39.847573+00:00",
+  "generated_at": "2026-12-11T13:39:56.235866+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -280,6 +280,17 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP Notícias",
+      "name": "RTP Notícias",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8"
+      ],
       "live_only": true
     }
   ]

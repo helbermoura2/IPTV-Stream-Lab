@@ -1247,5 +1247,36 @@
       "live_only": true,
       "retry_seconds": 60
     }
+  },
+  {
+    "name": "RTP Notícias",
+    "country": "PT",
+    "official": "https://www.rtp.pt/play/direto/rtpnoticias",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/pt.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal SD da RTP. Identidade visual, imagem horizontal e áudio verificados em 2026-12-11. Disponibilidade pode variar e reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]
