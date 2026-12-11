@@ -646,7 +646,23 @@
     "name": "Unitel",
     "country": "BO",
     "official": "https://unitel.bo/",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/ab97b93068f5a6fac282311e95ff6b14823022e8/streams/bo.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal Unitel Santa Cruz: trecho ao vivo analisado com ffprobe e identidade visual da Unitel observada em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
     "playback_policy": {
       "priority": [
         "youtube_official",

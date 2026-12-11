@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T01:00:39.977581+00:00",
+  "generated_at": "2026-12-11T01:10:10.183059+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -147,7 +147,9 @@
       "country": "BO",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8"
+      ],
       "live_only": true
     },
     {
