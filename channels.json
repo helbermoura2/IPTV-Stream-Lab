@@ -1243,18 +1243,18 @@
     "official": "https://sicnoticias.pt/direto",
     "sources": [
       {
-        "url": "https://popup.live.impresa.pt/out/v1/3cc2998191024d369a901e9b4f56621b/sicnot_vertical.m3u8",
+        "url": "https://sicnot.live.impresa.pt/sicnot.m3u8",
         "authorized": false,
         "review": "pending",
         "reference": "https://sicnoticias.pt/direto",
-        "technical_status": "hls_sample_h264_aac_vertical",
+        "technical_status": "hls_sample_h264_aac",
         "distribution_status": "not_approved",
         "br_playback_verified": false,
         "catalog_trial": {
-          "enabled": false,
+          "enabled": true,
           "video_codec": "h264",
           "audio_codec": "aac",
-          "verification_note": "Sinal oficial em formato vertical. Identidade visual, vídeo e áudio verificados em 2026-12-11. Reprodução no Brasil ainda não confirmada."
+          "verification_note": "HLS oficial da Impresa (domínio sicnot.live.impresa.pt), horizontal 1920x1080 h264/aac verificado com ffprobe em 2026-12-11. Fora de Portugal o CloudFront responde 403 para desktop/celular e 200 para User-Agent de TV (Android TV/SmartTV/Chromecast): o player precisa enviar UA de TV, suporte que catálogo e app ainda não têm. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
         }
       }
     ],
