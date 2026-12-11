@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T14:10:18.567769+00:00",
+  "generated_at": "2026-12-11T15:10:17.914537+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -130,6 +130,39 @@
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/trece.png",
       "youtube_channel_id": null,
       "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:NPY",
+      "name": "NPY",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=a8757073230bf46f0d59346be5c31a1bac21e4012d11674c730ee01ce3cf2825&exp=1797001817"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PY:Telefuturo",
+      "name": "Telefuturo",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=a8757073230bf46f0d59346be5c31a1bac21e4012d11674c730ee01ce3cf2825&exp=1797001817"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PY:Paraguay TV",
+      "name": "Paraguay TV",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8"
+      ],
       "live_only": true
     },
     {
@@ -279,9 +312,7 @@
       "country": "PT",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [
-        "https://sicnot.live.impresa.pt/sicnot.m3u8"
-      ],
+      "fallbacks": [],
       "live_only": true
     },
     {
