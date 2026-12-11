@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:33:58.047238+00:00",
+  "generated_at": "2026-12-11T13:34:39.847573+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -279,9 +279,7 @@
       "country": "PT",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [
-        "https://popup.live.impresa.pt/out/v1/3cc2998191024d369a901e9b4f56621b/sicnot_vertical.m3u8"
-      ],
+      "fallbacks": [],
       "live_only": true
     }
   ]

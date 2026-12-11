@@ -1227,11 +1227,11 @@
         "authorized": false,
         "review": "pending",
         "reference": "https://sicnoticias.pt/direto",
-        "technical_status": "hls_sample_h264_aac",
+        "technical_status": "hls_sample_h264_aac_vertical",
         "distribution_status": "not_approved",
         "br_playback_verified": false,
         "catalog_trial": {
-          "enabled": true,
+          "enabled": false,
           "video_codec": "h264",
           "audio_codec": "aac",
           "verification_note": "Sinal oficial em formato vertical. Identidade visual, vídeo e áudio verificados em 2026-12-11. Reprodução no Brasil ainda não confirmada."
