@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:10:21.834203+00:00",
+  "generated_at": "2026-12-12T13:10:17.442902+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -139,7 +139,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=700ea6b4f1d244bf8d4f99e38840eb84b39467e925999a6189058526ac9d78a1&exp=1797077420"
+        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=c02aaaa15e95de1f39ebb882e6ec3e4c2518ce499a81d5073874fce658173ec2&exp=1797081016"
       ],
       "live_only": true
     },
@@ -150,7 +150,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=6ae8d144d3a17076d2bad5a88586861d43fbf45ab44fe505a9dc2dab2e46c00c&exp=1797077421"
+        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=d84a8a77aa410bf8b38ddb87816845aed7a7a108ab3c251464c7bb98f7018905&exp=1797081017"
       ],
       "live_only": true
     },
@@ -312,7 +312,9 @@
       "country": "PT",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [],
+      "fallbacks": [
+        "https://sicnot.live.impresa.pt/sicnot.m3u8"
+      ],
       "live_only": true
     },
     {
