@@ -1477,6 +1477,7 @@
     "youtube": {
       "channel_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
       "channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
+      "required_live_title": "Gaules 24",
       "identity_verified": true,
       "official_review_status": "approved",
       "br_playback_verified": false,

@@ -53,6 +53,9 @@ def choose(videos, channel):
     candidates = [v for v in videos
                   if eligible(v, y["channel_id"],
                               require_embeddable=require_embeddable)]
+    required = y.get("required_live_title", "").casefold()
+    if required:
+        candidates = [v for v in candidates if required in v["snippet"].get("title", "").casefold()]
     preferred = y.get("preferred_live_title", "").casefold()
     if preferred:
         matched = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]
@@ -79,7 +82,7 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_sea
         return {"state": "identity_pending"}
     require_embeddable = not y.get("nocookie_embed")
     try:
-        if previous and previous not in excluded_ids and any(eligible(v, y["channel_id"], require_embeddable=require_embeddable) for v in inspect([previous])):
+        if previous and previous not in excluded_ids and choose(inspect([previous]), channel):
             return {"state": "playing", "video_id": previous}
         hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
         if hinted:
