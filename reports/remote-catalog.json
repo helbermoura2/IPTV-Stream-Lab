@@ -347,6 +347,15 @@
         "https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8"
       ],
       "live_only": true
+    },
+    {
+      "id": "BR:Gaules",
+      "name": "Gaules",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
+      "fallbacks": [],
+      "live_only": true
     }
   ]
 }

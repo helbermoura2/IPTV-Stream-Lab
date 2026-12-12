@@ -1460,5 +1460,32 @@
       "live_only": true,
       "retry_seconds": 60
     }
+  },
+  {
+    "name": "Gaules",
+    "country": "BR",
+    "official": "https://www.youtube.com/@Gaules",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
+      "channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://playboard.co/en/channel/UC5ZTRH1zclthyc6b_D3m2Pw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Canal oficial do Gaules. Publicar somente IDs de lives ativas e incorporáveis verificados pela API."
+      }
+    }
   }
 ]
