@@ -37,18 +37,19 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertNotIn("verified_at", result)
 
     @patch("youtube_cache.time.time", return_value=204000)
-    @patch("youtube_cache.resolve")
-    def test_quota_exhaustion_invalidates_old_live(self, resolver, clock):
+    @patch("youtube_cache.resolve", return_value={"state": "playing", "video_id": "abcdefghijk", "searches_used": 0})
+    def test_quota_exhaustion_revalidates_old_live_without_search(self, resolver, clock):
         key = CHANNEL["youtube"]["channel_id"]
         self.cache.data.update(day="1970-01-03", attempts=self.cache.limit)
         self.cache.data["channels"][key] = {
             "state": "playing", "video_id": "abcdefghijk",
             "verified_at": 200000, "next_check": 286400}
         result = self.cache.refresh(CHANNEL)
-        self.assertEqual(result["state"], "quota_wait")
-        self.assertNotIn("video_id", self.cache.data["channels"][key])
-        self.assertNotIn("verified_at", self.cache.data["channels"][key])
-        resolver.assert_not_called()
+        self.assertEqual(result["state"], "playing")
+        self.assertEqual(result["video_id"], "abcdefghijk")
+        self.assertEqual(result["verified_at"], 204000)
+        # search budget exhausted -> resolve must not search
+        self.assertFalse(resolver.call_args.kwargs["allow_search"])
 
     @patch("youtube_cache.time.time", return_value=204000)
     @patch("youtube_cache.resolve", return_value={"state": "playing", "video_id": "abcdefghijk", "searches_used": 0})
@@ -77,6 +78,18 @@ class LiveCacheTimestampTests(unittest.TestCase):
         api.assert_not_called()
         self.assertEqual(result["state"], "waiting")
         self.assertEqual(result.get("searches_used"), 0)
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve", return_value={"state": "unknown", "video_id": "abcdefghijk", "retry_seconds": 3600})
+    def test_api_error_preserves_known_live_and_verification(self, resolver, clock):
+        key = CHANNEL["youtube"]["channel_id"]
+        self.cache.data["channels"][key] = {
+            "state": "playing", "video_id": "abcdefghijk",
+            "verified_at": 200000, "next_check": 0}
+        result = self.cache.refresh(CHANNEL)
+        self.assertEqual(result["state"], "playing")
+        self.assertEqual(result["video_id"], "abcdefghijk")
+        self.assertEqual(result["verified_at"], 200000)
 
 if __name__ == "__main__":
     unittest.main()

@@ -47,13 +47,13 @@ class LiveCache:
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
         if self.data["day"] != day:
             self.data.update(day=day, attempts=0)
-        if self.data["attempts"] >= self.limit:
-            # Preserve a waiting state in the shared cache, not a stale
-            # "playing" record that a snapshot exporter could publish.
-            result = {"state": "quota_wait", "next_check": now + 3600}
-            self.data["channels"][key] = result
-            self.save()
-            return result
+        # Search budget exhausted: do NOT wipe a known live. resolve()
+        # below runs with allow_search=False, so it only revalidates the
+        # known video_id via videos.list (1 quota unit). The exporter
+        # already refuses verified_at older than one hour, so keeping
+        # the record cannot publish a stale live; wiping it (the old
+        # quota_wait branch) emptied the whole snapshot for the rest
+        # of the UTC day once 70 searches were spent.
         # Only YouTube Data API search calls consume the daily budget
         # (100 quota units each). Revalidating a known live video uses
         # videos.list (1 unit) and must not exhaust the budget, otherwise
@@ -72,6 +72,14 @@ class LiveCache:
             result["ended_video"] = old["ended_video"]
         if result["state"] in ("playing", "switch") and result.get("video_id"):
             result["verified_at"] = now
+        elif result["state"] == "unknown" and old.get("state") in ("playing", "switch") and old.get("video_id"):
+            # API error (e.g. quota 403): keep the known live and its
+            # original verified_at. Exporter drops it after 1h if it
+            # cannot be revalidated, and recovery needs no search.
+            result = {"state": old["state"], "video_id": old["video_id"],
+                      "verified_at": old.get("verified_at"), "retry_seconds": 900}
+            if result["verified_at"] is None:
+                result.pop("verified_at")
         else:
             result.pop("verified_at", None)
         result["next_check"] = now + (min(self.interval, 3600)
