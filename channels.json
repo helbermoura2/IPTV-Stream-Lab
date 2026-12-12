@@ -1398,5 +1398,67 @@
       "live_only": true,
       "retry_seconds": 60
     }
+  },
+  {
+    "name": "90 Minutos",
+    "country": "CO",
+    "official": "https://90minutos.co/",
+    "sources": [
+      {
+        "url": "https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/co.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal ao vivo, identidade visual, imagem horizontal e áudio verificados na auditoria de 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Red Plus",
+    "country": "CO",
+    "official": "https://redmas.com.co/",
+    "sources": [
+      {
+        "url": "https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/co.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal ao vivo, identidade visual, imagem horizontal e áudio verificados na auditoria de 2026-12-11. Reprodução no Brasil ainda não confirmada."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]
