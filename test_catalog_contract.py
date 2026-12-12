@@ -47,6 +47,18 @@ class CatalogContractTest(unittest.TestCase):
         self.assertNotIn("br_playback_verified", source)
         self.assertFalse(publishable_stream({**source, "url": "https://example.com/live"}))
 
+    def test_br_verified_stream_publishes_without_trial(self):
+        # Regression: SIC Noticias was confirmed on the owner's TV and left
+        # the trial, and its fallback vanished from the catalog because
+        # publishable_stream only accepted authorized/approved or trial.
+        source = {"url": "https://example.com/live.m3u8",
+                  "authorized": False, "distribution_status": "not_approved"}
+        self.assertFalse(publishable_stream(source))
+        source["br_playback_verified"] = True
+        self.assertTrue(publishable_stream(source))
+        self.assertFalse(publishable_stream(
+            {**source, "url": "https://example.com/live"}))
+
     def test_ids_are_stable_and_unique(self):
         ids = [entry["id"] for entry in build(self.channels)["channels"]]
         self.assertEqual(len(ids), len(set(ids)))

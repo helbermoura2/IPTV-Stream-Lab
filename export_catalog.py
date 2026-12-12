@@ -14,6 +14,12 @@ def publishable_stream(source):
     if (source.get("authorized") is True and source.get("distribution_status") == "approved"
             and source.get("br_playback_verified") is True):
         return True
+    # Playback verified on the owner's TV in Brazil supersedes the trial:
+    # confirming a channel removes catalog_trial, and that must not drop
+    # its signal from the catalog (SIC Noticias, 2026-12-11).
+    if (source.get("br_playback_verified") is True
+            and urlparse(url).path.lower().endswith(".m3u8")):
+        return True
     verification = source.get("catalog_trial", {})
     return (verification.get("enabled") is True
             and verification.get("video_codec") == "h264"
