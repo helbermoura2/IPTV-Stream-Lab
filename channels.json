@@ -604,6 +604,68 @@
     }
   },
   {
+    "name": "RPP TV",
+    "country": "PE",
+    "official": "https://rpp.pe/",
+    "sources": [
+      {
+        "url": "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/pe.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS direto com identidade visual, vídeo horizontal e áudio verificados em 2026-12-14. Origem no player oficial e reprodução no Brasil pendentes."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Latina Noticias 24/7",
+    "country": "PE",
+    "official": "https://latinanoticias.pe/",
+    "sources": [
+      {
+        "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://github.com/iptv-org/iptv/blob/master/streams/pe.m3u",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS direto com identidade visual, vídeo horizontal e áudio verificados em 2026-12-14. Origem no player oficial e reprodução no Brasil pendentes."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
     "name": "C9N",
     "country": "PY",
     "official": "https://www.c9n.com.py/envivo/",

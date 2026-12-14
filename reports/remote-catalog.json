@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T13:22:55.107744+00:00",
+  "generated_at": "2026-12-14T13:35:29.103281+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -110,6 +110,28 @@
       "logo_url": "https://raw.githubusercontent.com/helbermoura2/IPTV-Stream-Lab/main/reports/logos/america-tv.png",
       "youtube_channel_id": null,
       "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:RPP TV",
+      "name": "RPP TV",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PE:Latina Noticias 24/7",
+      "name": "Latina Noticias 24/7",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
+      ],
       "live_only": true
     },
     {
