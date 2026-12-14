@@ -1602,5 +1602,65 @@
         "verification_note": "Canal oficial do Gaules. Publicar somente IDs de lives ativas e incorporáveis verificados pela API."
       }
     }
+  },
+  {
+    "name": "Canal TDC",
+    "country": "AR",
+    "official": "https://tdconline.com.ar/",
+    "sources": [
+      {
+        "url": "https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://tdconline.com.ar/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS da página oficial. Imagem horizontal identificada e áudio verificados; teste na TV no Brasil pendente."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Multivision Federal",
+    "country": "AR",
+    "official": "https://multivision.tv/",
+    "sources": [
+      {
+        "url": "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://multivision.tv/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "HLS da página oficial. Imagem horizontal identificada e áudio verificados; teste na TV no Brasil pendente."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]

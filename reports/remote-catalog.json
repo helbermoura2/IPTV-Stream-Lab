@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T18:10:19.126732+00:00",
+  "generated_at": "2026-12-14T19:07:16.382070+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -400,6 +400,28 @@
       "logo_url": null,
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:Canal TDC",
+      "name": "Canal TDC",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AR:Multivision Federal",
+      "name": "Multivision Federal",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
+      ],
       "live_only": true
     }
   ]
