@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:07:16.382070+00:00",
+  "generated_at": "2026-12-14T19:09:41.041382+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -421,6 +421,28 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Cultura",
+      "name": "TV Cultura",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Câmara",
+      "name": "TV Câmara",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream3.camara.gov.br/tv1/manifest.m3u8"
       ],
       "live_only": true
     }
