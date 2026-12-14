@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T16:10:18.405651+00:00",
+  "generated_at": "2026-12-14T16:15:27.504632+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -124,8 +124,8 @@
       "live_only": true
     },
     {
-      "id": "PE:Latina Noticias 24/7",
-      "name": "Latina Noticias 24/7",
+      "id": "PE:Latina Noticias",
+      "name": "Latina Noticias",
       "country": "PE",
       "logo_url": null,
       "youtube_channel_id": null,
@@ -182,7 +182,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=838ee6289a97b7b44be06d97414baf26389220fcbc99b59bbab97b74669c2596&exp=1797264617"
+        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=98e74e40974b21fa8f98fa56d9ba0ec1942c104d64664942256c5ad8f30b628b&exp=1797264926"
       ],
       "live_only": true
     },
@@ -193,7 +193,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=f62578de90d7e6b9751e9328e31f0b74fe3669c4fe2011e09a1be3b67aa9e648&exp=1797264618"
+        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=2237722a2d67a66a286c3ea47129b2e17a2219ab793c22c48ce2655c30e31f17&exp=1797264927"
       ],
       "live_only": true
     },
