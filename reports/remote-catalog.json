@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:10:19.626502+00:00",
+  "generated_at": "2026-12-14T19:14:28.811022+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -443,6 +443,28 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CL:El Centro TV",
+      "name": "El Centro TV",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CO:Señal Colombia",
+      "name": "Señal Colombia",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8"
       ],
       "live_only": true
     }
