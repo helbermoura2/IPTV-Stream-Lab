@@ -3,7 +3,7 @@ import json
 import unittest
 from pathlib import Path
 
-from export_catalog import build, publishable_stream
+from export_catalog import APP_ID_PATTERN, build, publishable_stream
 
 
 class CatalogContractTest(unittest.TestCase):
@@ -58,6 +58,14 @@ class CatalogContractTest(unittest.TestCase):
         self.assertTrue(publishable_stream(source))
         self.assertFalse(publishable_stream(
             {**source, "url": "https://example.com/live"}))
+
+    def test_ids_match_app_parser_pattern(self):
+        # Regression 2026-12-14: "PE:Latina Noticias 24/7" broke the
+        # app parser regex and hid the entire catalog (SIC included).
+        for entry in build(self.channels)["channels"]:
+            self.assertRegex(entry["id"], APP_ID_PATTERN)
+        with self.assertRaises(ValueError):
+            build([{"name": "Latina Noticias 24/7", "country": "PE"}])
 
     def test_ids_are_stable_and_unique(self):
         ids = [entry["id"] for entry in build(self.channels)["channels"]]

@@ -1,5 +1,6 @@
 """Export public catalog without publishing unreviewed streams or artwork."""
 import json
+import re
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urlparse
@@ -44,11 +45,19 @@ def fallbacks(channel, resolved_urls):
             urls.append(source["url"])
     return urls
 
+# Must match the id pattern Mosaico TV's NewsCatalog parser accepts;
+# an id outside it (e.g. "PE:Latina Noticias 24/7", slash) made the app
+# reject the whole catalog and every international channel vanished
+# from the TV (SIC Noticias report, 2026-12-14).
+APP_ID_PATTERN = re.compile(r"^[A-Z]{2}:[A-Za-z0-9À-ÿ .+_-]{1,120}$")
+
 def build(channels, resolved_urls=None):
     entries=[]
     seen=set()
     for c in channels:
         key=c["country"]+":"+c["name"]
+        if not APP_ID_PATTERN.match(key):
+            raise ValueError("Channel id the app cannot parse: "+key)
         if key in seen:
             raise ValueError("Duplicate channel: "+key)
         seen.add(key)
