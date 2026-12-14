@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T13:35:29.103281+00:00",
+  "generated_at": "2026-12-14T13:40:40.186958+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -133,6 +133,16 @@
         "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
       ],
       "live_only": true
+    },
+    {
+      "id": "PE:Panamericana Televisión",
+      "name": "Panamericana Televisión",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true,
+      "dailymotion_video_id": "xa50i1c"
     },
     {
       "id": "PY:C9N",

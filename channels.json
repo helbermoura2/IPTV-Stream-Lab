@@ -666,6 +666,27 @@
     }
   },
   {
+    "name": "Panamericana Televisión",
+    "country": "PE",
+    "official": "https://panamericana.pe/tvenvivo",
+    "sources": [],
+    "dailymotion": {
+      "video_id": "xa50i1c",
+      "catalog_trial": true,
+      "reference": "https://panamericana.pe/tvenvivo",
+      "verification_note": "Player oficial Dailymotion incorporado e reprodução em navegador verificada em 2026-12-14. Android TV no Brasil pendente."
+    },
+    "playback_policy": {
+      "priority": [
+        "dailymotion_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
     "name": "C9N",
     "country": "PY",
     "official": "https://www.c9n.com.py/envivo/",

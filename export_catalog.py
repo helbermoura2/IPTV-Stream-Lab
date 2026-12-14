@@ -59,6 +59,10 @@ def build(channels, resolved_urls=None):
             "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and (y.get("br_playback_verified") is True or y.get("catalog_trial",{}).get("enabled") is True) else None,
             "fallbacks":fallbacks(c, resolved_urls),
             "live_only":True})
+        dailymotion = c.get("dailymotion", {})
+        if (key == "PE:Panamericana Televisión" and dailymotion.get("video_id") == "xa50i1c"
+                and dailymotion.get("catalog_trial") is True):
+            entries[-1]["dailymotion_video_id"] = dailymotion["video_id"]
     return {"schema_version":1,"generated_at":datetime.now(timezone.utc).isoformat(),"channels":entries}
 
 def main():
