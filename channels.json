@@ -1872,5 +1872,65 @@
       "live_only": true,
       "retry_seconds": 60
     }
+  },
+  {
+    "name": "MTV Guyana",
+    "country": "GY",
+    "official": "https://www.mtvgy.com/live",
+    "sources": [
+      {
+        "url": "https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8",
+        "reference": "https://www.mtvgy.com/live",
+        "authorized": false,
+        "review": "pending",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "technical_status": "hls_sample_h264_aac",
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial identificado, imagem horizontal e áudio no teste técnico. Reprodução na TV no Brasil pendente."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TVGE",
+    "country": "GQ",
+    "official": "https://www.tvgelive.gq/live.php",
+    "sources": [
+      {
+        "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
+        "reference": "https://www.tvgelive.gq/live.php",
+        "authorized": false,
+        "review": "pending",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "technical_status": "hls_sample_h264_aac",
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial identificado, imagem horizontal e áudio no teste técnico. Reprodução na TV no Brasil pendente."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]

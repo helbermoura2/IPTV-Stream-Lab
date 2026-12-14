@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:15:49.853589+00:00",
+  "generated_at": "2026-12-14T19:17:27.103886+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -498,6 +498,28 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "GY:MTV Guyana",
+      "name": "MTV Guyana",
+      "country": "GY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "GQ:TVGE",
+      "name": "TVGE",
+      "country": "GQ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8"
       ],
       "live_only": true
     }
