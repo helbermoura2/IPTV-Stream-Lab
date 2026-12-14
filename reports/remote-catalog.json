@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T13:10:18.751881+00:00",
+  "generated_at": "2026-12-14T13:22:55.107744+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -120,6 +120,17 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://ddycmnicl95kp.cloudfront.net/live/qnxsy62odjyb/master.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PY:SNT",
+      "name": "SNT",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/25646ipbno2g/master.m3u8"
       ],
       "live_only": true
     },
