@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T19:14:28.811022+00:00",
+  "generated_at": "2026-12-14T19:15:49.853589+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -465,6 +465,39 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "EC:Ecotel TV",
+      "name": "Ecotel TV",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CR:Norte Informativo TV",
+      "name": "Norte Informativo TV",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://videohd.live:19360/8076/8076.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "SV:TL+ Santa Ana",
+      "name": "TL+ Santa Ana",
+      "country": "SV",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ],
       "live_only": true
     }
