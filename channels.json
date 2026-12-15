@@ -1109,13 +1109,10 @@
       "channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "identity_verified": true,
       "official_review_status": "approved",
-      "br_playback_verified": false,
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ",
-      "catalog_trial": {
-        "enabled": true,
-        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
-      }
+      "verification_note": "Reprodução no Brasil confirmada pelo dono na TV em 2026-12-15: br_playback_verified=true e catalog_trial removido."
     },
     "logo": {
       "status": "approved",
@@ -1156,13 +1153,10 @@
       "channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "identity_verified": true,
       "official_review_status": "approved",
-      "br_playback_verified": false,
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw",
-      "catalog_trial": {
-        "enabled": true,
-        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
-      }
+      "verification_note": "Reprodução no Brasil confirmada pelo dono na TV em 2026-12-15: br_playback_verified=true e catalog_trial removido."
     },
     "logo": {
       "status": "approved",
@@ -1285,13 +1279,10 @@
       "channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "identity_verified": true,
       "official_review_status": "approved",
-      "br_playback_verified": false,
+      "br_playback_verified": true,
       "embed_verified": false,
       "identity_reference": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA",
-      "catalog_trial": {
-        "enabled": true,
-        "verification_note": "Live oficial do YouTube confirmada em 2026-12-11. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
-      }
+      "verification_note": "Reprodução no Brasil confirmada pelo dono na TV em 2026-12-15: br_playback_verified=true e catalog_trial removido."
     },
     "logo": {
       "status": "approved",
@@ -1934,3 +1925,4 @@
     }
   }
 ]
+
