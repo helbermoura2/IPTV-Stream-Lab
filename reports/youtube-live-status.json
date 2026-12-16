@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:53:10.253488+00:00",
+  "generated_at": "2026-12-16T18:10:18.449901+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -78,6 +78,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "R-bwcmeD8yI",
       "verified_at": "2026-12-16T17:53:09.116354+00:00"
+    },
+    {
+      "id": "EC:Teleamazonas",
+      "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
+      "video_id": "AcT7N2JRzME",
+      "verified_at": "2026-12-16T18:10:17.481357+00:00"
     },
     {
       "id": "EC:TC Televisión",
