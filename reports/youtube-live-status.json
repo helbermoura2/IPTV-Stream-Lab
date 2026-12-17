@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T23:56:37.420609+00:00",
+  "generated_at": "2026-12-17T00:10:19.649258+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -71,6 +71,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "R-bwcmeD8yI",
       "verified_at": "2026-12-16T23:56:36.966677+00:00"
+    },
+    {
+      "id": "EC:TC Televisión",
+      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
+      "video_id": "Tsvmdt8Tt-c",
+      "verified_at": "2026-12-17T00:10:18.655333+00:00"
     },
     {
       "id": "BR:Gaules",
