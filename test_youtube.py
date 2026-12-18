@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from youtube_resolver import resolve, eligible
+from youtube_resolver import resolve, eligible, choose
 from playback_policy import select_playback
 
 CHANNEL = {"youtube":{"channel_id":"official","identity_verified":True},"sources":[]}
@@ -32,6 +32,40 @@ class RecoveryTests(unittest.TestCase):
         channel={**CHANNEL,"sources":[{"url":url,"authorized":True,"distribution_status":"approved"}]}
         self.assertEqual(select_playback(channel,{"state":"waiting"},[url])["type"],"iptv")
         self.assertEqual(select_playback(channel,{"state":"waiting"})["type"],"waiting")
+
+class SameChannelTwoLivesTests(unittest.TestCase):
+    # Gaules (live "Gaules 24") and Gaules 1 (the other simultaneous live
+    # of the same official channel) share one channel_id on purpose.
+    def titled(self, vid, title, start):
+        v=video(vid); v["snippet"]["title"]=title
+        v["liveStreamingDetails"]["actualStartTime"]=start
+        return v
+    def test_excluded_title_never_chosen(self):
+        videos=[self.titled(OLD,"Gaules 24","2026-12-18T00:00:00Z"),
+                self.titled(NEW,"LOBBY DO ALASTRO","2026-12-18T12:00:00Z")]
+        gaules1={"youtube":{**CHANNEL["youtube"],"excluded_live_title":"Gaules 24"}}
+        self.assertEqual(choose(videos,gaules1),NEW)
+        gaules={"youtube":{**CHANNEL["youtube"],"required_live_title":"Gaules 24"}}
+        self.assertEqual(choose(videos,gaules),OLD)
+        # Only the sibling live on air: Gaules 1 waits, never mirrors it.
+        self.assertIsNone(choose(videos[:1],gaules1))
+    def test_cache_key_keeps_entries_apart(self):
+        import tempfile
+        from pathlib import Path
+        from youtube_cache import LiveCache
+        base={**CHANNEL,"country":"BR","name":"Gaules"}
+        second={**CHANNEL,"country":"BR","name":"Gaules 1",
+                "youtube":{**CHANNEL["youtube"],"cache_key":"official|Gaules 1"}}
+        with tempfile.TemporaryDirectory() as directory:
+            cache=LiveCache(Path(directory)/"cache.json")
+            with patch("youtube_cache.resolve") as resolver:
+                resolver.side_effect=[{"state":"switch","video_id":OLD},
+                                      {"state":"switch","video_id":NEW}]
+                self.assertEqual(cache.refresh(base)["video_id"],OLD)
+                self.assertEqual(cache.refresh(second)["video_id"],NEW)
+            data=LiveCache(cache.path).data["channels"]
+            self.assertEqual(data["official"]["video_id"],OLD)
+            self.assertEqual(data["official|Gaules 1"]["video_id"],NEW)
 
 class ControllerTests(unittest.TestCase):
     def test_recovery_and_shared_cache(self):
