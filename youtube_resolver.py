@@ -56,6 +56,12 @@ def choose(videos, channel):
     required = y.get("required_live_title", "").casefold()
     if required:
         candidates = [v for v in candidates if required in v["snippet"].get("title", "").casefold()]
+    # A second catalog entry for the same channel (Gaules 1 next to the
+    # Gaules 24 entry) excludes the sibling entry's live by title, so the
+    # two entries never resolve to the same stream.
+    excluded = y.get("excluded_live_title", "").casefold()
+    if excluded:
+        candidates = [v for v in candidates if excluded not in v["snippet"].get("title", "").casefold()]
     preferred = y.get("preferred_live_title", "").casefold()
     if preferred:
         matched = [v for v in candidates if preferred in v["snippet"]["title"].casefold()]

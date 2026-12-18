@@ -1595,6 +1595,35 @@
     }
   },
   {
+    "name": "Gaules 1",
+    "country": "BR",
+    "official": "https://www.youtube.com/@Gaules",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
+      "channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
+      "cache_key": "UC5ZTRH1zclthyc6b_D3m2Pw|Gaules 1",
+      "excluded_live_title": "Gaules 24",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Segunda live simultânea do canal oficial do Gaules (@Gaules, verificado), pedida pelo dono em 2026-12-18 com o nome Gaules 1 para distinguir da entrada Gaules (live Gaules 24). Mesmo channel_id de propósito: cache_key próprio e excluded_live_title separam as duas lives. Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
     "name": "Canal TDC",
     "country": "AR",
     "official": "https://tdconline.com.ar/",

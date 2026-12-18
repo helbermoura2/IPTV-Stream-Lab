@@ -20,7 +20,11 @@ class LiveCache:
 
     def refresh(self, channel, ended_video=None, candidate_ids=()):
         now = time.time()
-        key = channel["youtube"]["channel_id"]
+        # Two catalog entries may share one channel_id (Gaules / Gaules 1,
+        # simultaneous lives of the same official channel); cache_key keeps
+        # their resolutions apart. Entries without it keep the historical
+        # channel_id key, so the shared Actions cache stays valid.
+        key = channel["youtube"].get("cache_key") or channel["youtube"]["channel_id"]
         if not key:
             return {"state": "identity_pending"}
         old = self.data["channels"].get(key, {})

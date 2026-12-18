@@ -51,5 +51,22 @@ class LiveStatusTests(unittest.TestCase):
         trial["youtube"]["catalog_trial"] = {"enabled": False}
         self.assertEqual(build([trial], cache, NOW)["lives"], [])
 
+    def test_second_live_of_same_channel_reads_own_cache_key(self):
+        # Gaules 1 shares the channel_id with Gaules but must publish its
+        # own live, never the sibling entry's video.
+        second = channel()
+        second["name"] = "Gaules 1"
+        second["youtube"]["cache_key"] = IDENTITY + "|Gaules 1"
+        cache = {"channels": {
+            IDENTITY: {"state": "playing", "video_id": "abcdefghijk",
+                       "verified_at": NOW.timestamp() - 60},
+            IDENTITY + "|Gaules 1": {"state": "playing",
+                                     "video_id": "lmnopqrstuv",
+                                     "verified_at": NOW.timestamp() - 60}}}
+        lives = {row["id"]: row["video_id"]
+                 for row in build([channel(), second], cache, NOW)["lives"]}
+        self.assertEqual(lives, {"AR:Teste": "abcdefghijk",
+                                 "AR:Gaules 1": "lmnopqrstuv"})
+
 if __name__ == "__main__":
     unittest.main()

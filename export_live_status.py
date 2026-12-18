@@ -27,7 +27,10 @@ def build(channels, cache, now=None):
                      or youtube.get("catalog_trial", {}).get("enabled") is True)
                 and isinstance(identity, str)):
             continue
-        state = cached.get(identity, {})
+        # Same key rule as youtube_cache.LiveCache.refresh: an entry with
+        # its own cache_key (second live of one channel) reads its own
+        # resolution, never the sibling entry's.
+        state = cached.get(youtube.get("cache_key") or identity, {})
         video = state.get("video_id")
         if (state.get("state") not in ("playing", "switch")
                 or not isinstance(video, str) or not VIDEO_ID.fullmatch(video)):
