@@ -11,7 +11,14 @@ def main():
     if not os.environ.get("YOUTUBE_API_KEY"):
         raise SystemExit("YOUTUBE_API_KEY secret required")
     channels = json.loads(Path("channels.json").read_text(encoding="utf-8"))
-    cache = LiveCache(interval=3600, daily_search_limit=70)
+    # 10-minute cycle: a playing live is revalidated with videos.list
+    # (1 unit; 18 approved channels * 144 cycles = 2592/day worst case,
+    # inside the 10000/day non-search pool). Searches stay capped at
+    # 70/day of the 100/day search bucket, and channels with no known
+    # live stop searching at 40/day so 30 searches remain reserved for
+    # program switches of channels that were playing.
+    cache = LiveCache(interval=600, daily_search_limit=70,
+                      waiting_search_limit=40)
     approved = [c for c in channels if
                 c.get("youtube", {}).get("identity_verified") is True
                 and c["youtube"].get("official_review_status") == "approved"
@@ -24,3 +31,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

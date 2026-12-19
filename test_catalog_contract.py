@@ -3,7 +3,8 @@ import json
 import unittest
 from pathlib import Path
 
-from export_catalog import APP_ID_PATTERN, build, publishable_stream
+from export_catalog import (APP_ID_PATTERN, build, publishable_stream,
+                            resolved_fallback_ok)
 
 
 class CatalogContractTest(unittest.TestCase):
@@ -14,7 +15,59 @@ class CatalogContractTest(unittest.TestCase):
         published = json.loads(Path("reports/remote-catalog.json").read_text(encoding="utf-8"))
         expected = build(self.channels)
         self.assertEqual(published["schema_version"], expected["schema_version"])
-        self.assertEqual(published["channels"], expected["channels"])
+        self.assertEqual(len(published["channels"]), len(expected["channels"]))
+        # Resolver sources (NPY/Telefuturo) publish only the fresh
+        # tokenized URL resolved at snapshot time; the offline build has
+        # none, so its fallbacks are legitimately empty there. A published
+        # fallback may therefore differ from the offline build only by
+        # being a valid resolved URL for a publishable resolver source of
+        # that same channel, at most one per such source. Everything else
+        # must match the exporter exactly, so no channel or signal can be
+        # dropped or smuggled in through the published catalog.
+        normalized = []
+        for channel, entry in zip(self.channels, published["channels"]):
+            resolver_sources = [
+                source for source in channel.get("sources", [])
+                if publishable_stream(source) and source.get("resolver")
+            ]
+            matched = set()
+            remaining = []
+            for url in entry["fallbacks"]:
+                hit = next(
+                    (i for i, source in enumerate(resolver_sources)
+                     if i not in matched and resolved_fallback_ok(source, url)),
+                    None)
+                if hit is None:
+                    remaining.append(url)
+                else:
+                    matched.add(hit)
+            normalized.append({**entry, "fallbacks": remaining})
+        self.assertEqual(normalized, expected["channels"])
+
+    def test_resolved_fallback_requires_tokenized_provider_url(self):
+        source = {
+            "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8",
+            "catalog_trial": {"enabled": True, "video_codec": "h264",
+                              "audio_codec": "aac"},
+            "resolver": {"type": "desdeparaguay_player",
+                         "player_url": "https://www.desdepylabs.com/External/tvaccion/npy",
+                         "stream_marker": "npy_int_alta",
+                         "allowed_host_suffix": ".desdeparaguay.net"},
+        }
+        fresh = source["url"] + "?k=abc123&exp=1797000203"
+        self.assertTrue(resolved_fallback_ok(source, fresh))
+        # Static placeholder, foreign host and missing token never publish.
+        self.assertFalse(resolved_fallback_ok(source, source["url"]))
+        self.assertFalse(resolved_fallback_ok(
+            source, fresh.replace("rds3tf.desdeparaguay.net", "evil.example.net")))
+        self.assertFalse(resolved_fallback_ok(source, source["url"] + "?k=abc123"))
+        channel = {"name": "NPY", "country": "PY", "sources": [source]}
+        key = "PY:NPY|" + source["url"]
+        self.assertEqual(build([channel])["channels"][0]["fallbacks"], [])
+        self.assertEqual(
+            build([channel], {key: fresh})["channels"][0]["fallbacks"], [fresh])
+        self.assertEqual(
+            build([channel], {key: source["url"]})["channels"][0]["fallbacks"], [])
 
     def test_unreviewed_sources_are_not_published(self):
         for source, entry in zip(self.channels, build(self.channels)["channels"]):
