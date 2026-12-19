@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T04:10:18.211963+00:00",
+  "generated_at": "2026-12-19T04:15:06.982973+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -78,6 +78,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
       "video_id": "sY5ktw8JIv4",
       "verified_at": "2026-12-19T04:10:17.428509+00:00"
+    },
+    {
+      "id": "BR:CNN Brasil",
+      "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
+      "video_id": "TfYyPRiYl6M",
+      "verified_at": "2026-12-19T04:15:06.095980+00:00"
     }
   ]
 }
