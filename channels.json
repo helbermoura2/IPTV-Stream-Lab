@@ -1624,6 +1624,33 @@
     }
   },
   {
+    "name": "CNN Brasil",
+    "country": "BR",
+    "official": "https://www.cnnbrasil.com.br/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
+      "channel_id": "UCvdwhh_fDyWccR42-rReZLw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Canal oficial da CNN Brasil no YouTube, com lives por programa ao longo do dia (verificado na pesquisa de expansão e em 2026-12-19). Pedido do dono em 2026-12-19. Reprodução no Brasil ainda não confirmada na TV: trial para teste do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
     "name": "Canal TDC",
     "country": "AR",
     "official": "https://tdconline.com.ar/",
@@ -1954,4 +1981,3 @@
     }
   }
 ]
-
