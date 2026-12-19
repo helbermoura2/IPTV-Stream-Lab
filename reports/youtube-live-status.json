@@ -1,90 +1,90 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:28:15.282644+00:00",
+  "generated_at": "2026-12-19T16:38:15.203448+00:00",
   "lives": [
     {
       "id": "AR:TN",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "youtube_live_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
       "video_id": "cb12KmMMDJA",
-      "verified_at": "2026-12-19T16:18:24.454416+00:00"
+      "verified_at": "2026-12-19T16:38:13.183629+00:00"
     },
     {
       "id": "AR:C5N",
       "youtube_channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "youtube_live_url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/live",
       "video_id": "rZtTUCxpPuI",
-      "verified_at": "2026-12-19T16:18:24.523470+00:00"
+      "verified_at": "2026-12-19T16:38:13.283267+00:00"
     },
     {
       "id": "AR:A24",
       "youtube_channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ/live",
       "video_id": "ArKbAx1K-2U",
-      "verified_at": "2026-12-19T16:18:24.581552+00:00"
+      "verified_at": "2026-12-19T16:38:13.398157+00:00"
     },
     {
       "id": "AR:LN+",
       "youtube_channel_id": "UCba3hpU7EFBSk817y9qZkiA",
       "youtube_live_url": "https://www.youtube.com/channel/UCba3hpU7EFBSk817y9qZkiA/live",
       "video_id": "FEWZjXJ7M0c",
-      "verified_at": "2026-12-19T16:18:24.709629+00:00"
+      "verified_at": "2026-12-19T16:38:13.526085+00:00"
     },
     {
       "id": "AR:Crónica TV",
       "youtube_channel_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
       "youtube_live_url": "https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g/live",
       "video_id": "hw4uHyct4vg",
-      "verified_at": "2026-12-19T16:18:24.770814+00:00"
+      "verified_at": "2026-12-19T16:38:13.651556+00:00"
     },
     {
       "id": "CL:24 Horas TVN",
       "youtube_channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ/live",
       "video_id": "oT6vN91Pf5w",
-      "verified_at": "2026-12-19T16:18:24.827984+00:00"
+      "verified_at": "2026-12-19T16:38:13.750161+00:00"
     },
     {
       "id": "CL:T13",
       "youtube_channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
       "youtube_live_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
       "video_id": "h5efji0_wtQ",
-      "verified_at": "2026-12-19T16:18:24.900530+00:00"
+      "verified_at": "2026-12-19T16:38:13.883980+00:00"
     },
     {
       "id": "CL:CHV Noticias",
       "youtube_channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "youtube_live_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "video_id": "-YkDmOvFZvI",
-      "verified_at": "2026-12-19T16:18:24.955988+00:00"
+      "verified_at": "2026-12-19T16:38:13.979025+00:00"
     },
     {
       "id": "CL:Meganoticias Ahora",
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "15S3dXnyXKQ",
-      "verified_at": "2026-12-19T16:18:25.024779+00:00"
+      "verified_at": "2026-12-19T16:38:14.120440+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
       "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "4goyIJW3Yb0",
-      "verified_at": "2026-12-19T16:18:25.083697+00:00"
+      "verified_at": "2026-12-19T16:38:14.231409+00:00"
     },
     {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
       "video_id": "sY5ktw8JIv4",
-      "verified_at": "2026-12-19T16:18:25.147848+00:00"
+      "verified_at": "2026-12-19T16:38:14.353795+00:00"
     },
     {
       "id": "BR:CNN Brasil",
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "t9Jl0vHKd9g",
-      "verified_at": "2026-12-19T16:18:25.202924+00:00"
+      "verified_at": "2026-12-19T16:38:14.471154+00:00"
     }
   ]
 }
