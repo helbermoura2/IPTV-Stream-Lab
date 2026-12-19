@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T07:48:15.588811+00:00",
+  "generated_at": "2026-12-19T07:58:15.138747+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -70,21 +70,21 @@
       "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "4goyIJW3Yb0",
-      "verified_at": "2026-12-19T07:38:15.119871+00:00"
+      "verified_at": "2026-12-19T07:58:14.240284+00:00"
     },
     {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
       "video_id": "sY5ktw8JIv4",
-      "verified_at": "2026-12-19T07:38:15.678144+00:00"
+      "verified_at": "2026-12-19T07:58:14.354275+00:00"
     },
     {
       "id": "BR:CNN Brasil",
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "TfYyPRiYl6M",
-      "verified_at": "2026-12-19T07:38:16.154996+00:00"
+      "verified_at": "2026-12-19T07:58:14.448944+00:00"
     }
   ]
 }
