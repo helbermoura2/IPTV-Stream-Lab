@@ -6,10 +6,16 @@ from pathlib import Path
 from youtube_resolver import resolve
 
 class LiveCache:
-    def __init__(self, path="reports/youtube-cache.json", interval=86400, daily_search_limit=70):
+    def __init__(self, path="reports/youtube-cache.json", interval=86400,
+                 daily_search_limit=70, waiting_search_limit=None):
         self.path = Path(path)
         self.interval = interval
         self.limit = daily_search_limit
+        # Searches for a channel with no known live stop at this lower cap;
+        # the rest of the daily budget is reserved for a known live that
+        # ended (program switch), which is the search that must not fail.
+        self.waiting_limit = (daily_search_limit if waiting_search_limit is None
+                              else waiting_search_limit)
         self.data = json.loads(self.path.read_text()) if self.path.exists() else {"channels": {}, "day": "", "attempts": 0}
 
     def save(self):
@@ -37,14 +43,17 @@ class LiveCache:
         # Live playback snapshots expire after one hour, and the exporter
         # and the TV app each enforce that same one-hour window from the
         # verification time. Revalidate an active stream once its
-        # verification is 30 minutes old, so a published snapshot still
-        # leaves room for publishing and for the TV to fetch it in time.
+        # verification is one publish interval old (capped at 30 minutes
+        # for slow callers), so a live that ended at a program switch is
+        # detected within one cycle instead of up to an hour later.
         # Revalidation of a known live uses videos.list (1 quota unit),
-        # not search, so an hourly publish stays cheap.
+        # not search, so a 10-minute publish stays cheap: 18 approved
+        # channels revalidated every 10 minutes cost at most
+        # 18 * 144 = 2592 of the 10000 daily units for non-search calls.
         active = old.get("state") in ("playing", "switch")
         verified = old.get("verified_at", 0)
         if active and (not isinstance(verified, (int, float))
-                       or now - verified >= 1800):
+                       or now - verified >= min(self.interval, 1800)):
             old["next_check"] = 0
         if now < old.get("next_check", 0):
             return old
@@ -59,15 +68,25 @@ class LiveCache:
         # quota_wait branch) emptied the whole snapshot for the rest
         # of the UTC day once 70 searches were spent.
         # Only YouTube Data API search calls consume the daily budget
-        # (100 quota units each). Revalidating a known live video uses
-        # videos.list (1 unit) and must not exhaust the budget, otherwise
-        # an hourly publish schedule would wipe the cache every day once
-        # the old per-refresh counter hit the limit. resolve() reports
+        # (search.list has its own bucket of 100 calls/day; the internal
+        # limit of 70 keeps a margin, and the waiting cap above reserves
+        # part of it for program switches). Revalidating a known live
+        # video uses videos.list (1 unit of the separate 10000/day pool)
+        # and must not exhaust the search budget. resolve() reports
         # searches_used; allow_search=False makes it skip the search
         # branch instead of spending quota it may not have.
+        # Reserve: a channel that was playing (or whose live just ended)
+        # may search up to the full daily limit, because that search is
+        # the program-switch recovery. A channel with no known live may
+        # only search while attempts are below the waiting cap, so a set
+        # of permanently-waiting trial channels cannot burn the budget
+        # early in the UTC day and leave a later switch with no search
+        # (the 2026-12-12 empty-snapshot failure mode).
+        priority = active or bool(old.get("ended_video"))
+        search_cap = self.limit if priority else self.waiting_limit
         result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
                          excluded_ids=[old["ended_video"]] if old.get("ended_video") else [],
-                         allow_search=self.data["attempts"] < self.limit)
+                         allow_search=self.data["attempts"] < search_cap)
         searches_used = result.pop("searches_used", 0)
         if searches_used:
             self.data["attempts"] += searches_used
@@ -92,3 +111,4 @@ class LiveCache:
         self.data["channels"][key] = result
         self.save()
         return result
+

@@ -91,5 +91,47 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertEqual(result["video_id"], "abcdefghijk")
         self.assertEqual(result["verified_at"], 200000)
 
+    @patch("youtube_cache.time.time", return_value=200600)
+    @patch("youtube_cache.resolve", return_value={"state": "playing", "video_id": "abcdefghijk", "searches_used": 0})
+    def test_active_live_revalidates_at_publish_interval(self, resolver, clock):
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cache10.json"),
+                          interval=600, daily_search_limit=70,
+                          waiting_search_limit=40)
+        key = CHANNEL["youtube"]["channel_id"]
+        cache.data["channels"][key] = {
+            "state": "playing", "video_id": "abcdefghijk",
+            "verified_at": 200000, "next_check": 999999}
+        result = cache.refresh(CHANNEL)
+        resolver.assert_called_once()
+        self.assertEqual(result["verified_at"], 200600)
+        self.assertEqual(result["next_check"], 201200)
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve", return_value={"state": "waiting", "retry_seconds": 3600, "searches_used": 0})
+    def test_waiting_search_stops_at_waiting_cap(self, resolver, clock):
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachewait.json"),
+                          interval=600, daily_search_limit=70,
+                          waiting_search_limit=40)
+        cache.data.update(day="1970-01-03", attempts=40)
+        cache.refresh(CHANNEL)
+        self.assertFalse(resolver.call_args.kwargs["allow_search"])
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve", return_value={"state": "switch", "video_id": "abcdefghijk", "searches_used": 1})
+    def test_program_switch_uses_reserved_search_budget(self, resolver, clock):
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cacheswitch.json"),
+                          interval=600, daily_search_limit=70,
+                          waiting_search_limit=40)
+        key = CHANNEL["youtube"]["channel_id"]
+        cache.data.update(day="1970-01-03", attempts=40)
+        cache.data["channels"][key] = {
+            "state": "playing", "video_id": "oldvideo123",
+            "verified_at": 200000, "next_check": 0}
+        result = cache.refresh(CHANNEL)
+        self.assertTrue(resolver.call_args.kwargs["allow_search"])
+        self.assertEqual(result["state"], "switch")
+        self.assertEqual(cache.data["attempts"], 41)
+
 if __name__ == "__main__":
     unittest.main()
+

@@ -35,13 +35,20 @@ falta dele, esperar — nunca tocar fonte não aprovada.
 
 - O snapshot passa a incluir `youtube_live_url` por entrada
   (`export_live_status.py`), que é o fallback do passo 2 acima.
-- O cache central (`youtube_cache.py` + `youtube_resolver.py`) passa a
-  contar **só chamadas de busca** (`search`, 100 unidades de cota) no
-  limite diário de 70, e não cada refresh. Revalidar um vídeo conhecido
-  usa `videos.list` (1 unidade). Sem isso, o agendamento horário do
-  snapshot esgotaria o limite e invalidaria os lives (estado
-  `quota_wait`) todos os dias. `resolve(..., allow_search=False)` pula
-  a busca e devolve `waiting` quando o orçamento acabou.
+- O cache central (`youtube_cache.py` + `youtube_resolver.py`) conta
+  **só chamadas de busca** no limite diário interno de 70 (o balde
+  próprio do `search.list` é de 100 chamadas/dia), e não cada refresh.
+  Revalidar um vídeo conhecido usa `videos.list` (1 unidade do balde
+  separado de 10.000/dia). O ciclo de publicação é de **10 minutos**:
+  quem está tocando é revalidado a cada ciclo (18 canais aprovados ×
+  144 ciclos = 2.592 unidades/dia no pior caso), então o fim de um
+  jornal é detectado em até ~10 minutos e a busca da live nova acontece
+  na mesma rodada. Canal sem live conhecida só busca até 40 buscas/dia;
+  as 30 restantes ficam reservadas para troca de programa de canal que
+  estava tocando, para canal em espera permanente não queimar o
+  orçamento cedo e deixar a troca sem busca (falha de 2026-12-12).
+  `resolve(..., allow_search=False)` pula a busca e devolve `waiting`
+  quando o orçamento acabou, sem apagar live conhecida.
 - `refresh_approved_lives.py` continua sendo o único caminho server-side
   que chama `on_ended`-like (`LiveCache.refresh` com `ended_video`) com
   a chave — via workflow agendado, não no app.
@@ -50,10 +57,11 @@ falta dele, esperar — nunca tocar fonte não aprovada.
 
 - Não embutir `YOUTUBE_API_KEY` no APK nem chamar a YouTube Data API
   direto do app: a cota diária (70 buscas) é compartilhada e o snapshot
-  horário já cobre a revalidação.
+  de 10 minutos já cobre a revalidação.
 - Não usar os HLS de `channels.json` como fallback automático: todos
   estão `authorized: false` / `review: pending` e o `playback_policy`
   só aceita fontes aprovadas.
 - Não tratar `youtube_live_url` como prova de live ativo: ele é um
   atalho para a página do canal; a prova continua sendo o `video_id`
   com `verified_at` recente no snapshot.
+
