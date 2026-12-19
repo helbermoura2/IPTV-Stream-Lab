@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime, timezone
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 def https(value):
     return isinstance(value,str) and urlparse(value).scheme=="https" and bool(urlparse(value).hostname)
@@ -30,6 +30,34 @@ def publishable_stream(source):
 def resolved_key(channel, source):
     return channel["country"] + ":" + channel["name"] + "|" + source.get("url", "")
 
+def resolved_fallback_ok(source, url):
+    """True only for a fresh tokenized URL from the configured resolver.
+
+    Mirrors hls_token_resolver.extract_stream_url: provider host suffix,
+    configured stream marker, .m3u8 path and rotating k/exp token. The
+    static URL without a token is a VOD placeholder and never qualifies,
+    so an offline build (no resolved URLs) legitimately exports no
+    fallback for resolver sources while a snapshot-published catalog
+    carries the fresh resolved one (NPY/Telefuturo).
+    """
+    resolver = source.get("resolver") or {}
+    if resolver.get("type") != "desdeparaguay_player":
+        return False
+    if not https(url):
+        return False
+    parsed = urlparse(url)
+    host = parsed.hostname or ""
+    suffix = resolver.get("allowed_host_suffix", ".desdeparaguay.net")
+    marker = resolver.get("stream_marker", "")
+    if host == "sesion.desdeparaguay.net" or not host.endswith(suffix):
+        return False
+    if not marker or marker not in parsed.path:
+        return False
+    if not parsed.path.lower().endswith(".m3u8"):
+        return False
+    query = parse_qs(parsed.query)
+    return bool(query.get("k")) and bool(query.get("exp")) and query["exp"][0].isdigit()
+
 def fallbacks(channel, resolved_urls):
     urls=[]
     for source in channel.get("sources", []):
@@ -39,7 +67,7 @@ def fallbacks(channel, resolved_urls):
             # Tokenized streams are only published with a fresh URL resolved
             # at snapshot time; the static URL is a VOD placeholder.
             url=(resolved_urls or {}).get(resolved_key(channel, source))
-            if https(url) and urlparse(url).path.lower().endswith(".m3u8"):
+            if resolved_fallback_ok(source, url):
                 urls.append(url)
         else:
             urls.append(source["url"])
