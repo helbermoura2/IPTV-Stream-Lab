@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T16:28:14.566318+00:00",
+  "generated_at": "2026-12-20T16:38:13.955171+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -42,49 +42,49 @@
       "youtube_channel_id": "UCTXNz3gjAypWp3EhlIATEJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCTXNz3gjAypWp3EhlIATEJQ/live",
       "video_id": "oT6vN91Pf5w",
-      "verified_at": "2026-12-20T16:18:13.853484+00:00"
+      "verified_at": "2026-12-20T16:38:12.388339+00:00"
     },
     {
       "id": "CL:T13",
       "youtube_channel_id": "UCsRnhjcUCR78Q3Ud6OXCTNg",
       "youtube_live_url": "https://www.youtube.com/channel/UCsRnhjcUCR78Q3Ud6OXCTNg/live",
       "video_id": "h5efji0_wtQ",
-      "verified_at": "2026-12-20T16:18:13.951940+00:00"
+      "verified_at": "2026-12-20T16:38:12.524420+00:00"
     },
     {
       "id": "CL:CHV Noticias",
       "youtube_channel_id": "UCRsUoZYC1ULUspipMRnMhwg",
       "youtube_live_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "video_id": "-YkDmOvFZvI",
-      "verified_at": "2026-12-20T16:18:14.029783+00:00"
+      "verified_at": "2026-12-20T16:38:12.621238+00:00"
     },
     {
       "id": "CL:Meganoticias Ahora",
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "Y08nh3x1kNc",
-      "verified_at": "2026-12-20T16:18:14.119698+00:00"
+      "verified_at": "2026-12-20T16:38:12.709965+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
       "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "4goyIJW3Yb0",
-      "verified_at": "2026-12-20T16:18:14.211907+00:00"
+      "verified_at": "2026-12-20T16:38:12.808000+00:00"
     },
     {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
       "video_id": "sY5ktw8JIv4",
-      "verified_at": "2026-12-20T16:18:14.290587+00:00"
+      "verified_at": "2026-12-20T16:38:12.941460+00:00"
     },
     {
       "id": "BR:CNN Brasil",
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "wZ16NDingDU",
-      "verified_at": "2026-12-20T16:18:14.398598+00:00"
+      "verified_at": "2026-12-20T16:38:13.159753+00:00"
     }
   ]
 }
