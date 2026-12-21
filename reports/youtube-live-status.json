@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:08:37.667141+00:00",
+  "generated_at": "2026-12-21T22:18:36.487334+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -134,6 +134,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ/live",
       "video_id": "MYZi0THS3B0",
       "verified_at": "2026-12-21T22:08:15.335272+00:00"
+    },
+    {
+      "id": "MX:N+",
+      "youtube_channel_id": "UCUsm-fannqOY02PNN67C0KA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA/live",
+      "video_id": "p2AzyIEuFak",
+      "verified_at": "2026-12-21T22:18:32.267920+00:00"
     }
   ]
 }
