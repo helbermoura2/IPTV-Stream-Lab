@@ -37,9 +37,20 @@ def main():
                 and c["youtube"].get("official_review_status") == "approved"
                 and (c["youtube"].get("br_playback_verified") is True
                      or c["youtube"].get("catalog_trial", {}).get("enabled") is True)]
-    for channel, result in zip(approved, cache.refresh_many(approved)):
+    results = cache.refresh_many(approved)
+    for channel, result in zip(approved, results):
         print(channel["country"], channel["name"], result.get("state", "unknown"))
     print("Approved channels checked:", len(approved))
+    # One-line summary so a cycle that discovers nothing is visible
+    # in the workflow log at a glance (2026-12-21: the first cycle
+    # after the /live discovery fix published zero Mundo 2 lives
+    # and only a full snapshot diff showed it).
+    playing = [c for c, r in zip(approved, results)
+               if r.get("state") in ("playing", "switch")]
+    mundo2 = [c for c in playing if c.get("collection") == "mundo-2"]
+    waiting = sum(1 for r in results if r.get("state") == "waiting")
+    print("Live verified:", len(playing), "| Mundo 2 live:", len(mundo2),
+          "| waiting:", waiting)
 
 if __name__ == "__main__":
     main()

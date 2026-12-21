@@ -67,7 +67,22 @@ class LiveCache:
         if active and (not isinstance(verified, (int, float))
                        or now - verified >= min(self.interval, 1800)):
             old["next_check"] = 0
-        if now < old.get("next_check", 0):
+        # A waiting entry with no last_discovery_at was never probed
+        # through the /live page: its next_check is a legacy wait from
+        # the search-only era (retry 3600 after the waiting search cap
+        # was spent). Honoring it would keep the new discovery route
+        # shut for up to an hour after it ships -- exactly what
+        # happened on 2026-12-21, when the first published cycle
+        # after the /live fix still carried zero Mundo 2 lives
+        # because all 89 new channels were gated until their hourly
+        # search-era retry expired. Never-probed waiting channels go
+        # straight to discovery (paced by the cycle budget below);
+        # once probed, last_discovery_at exists and the hourly
+        # waiting pace applies as before.
+        never_probed = (not active and not old.get("video_id")
+                        and not isinstance(old.get("last_discovery_at"),
+                                           (int, float)))
+        if now < old.get("next_check", 0) and not never_probed:
             return old
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
         if self.data["day"] != day:

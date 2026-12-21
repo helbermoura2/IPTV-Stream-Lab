@@ -197,6 +197,82 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertEqual(results[1]["last_discovery_at"], 204000)
         self.assertEqual(results[2]["last_discovery_at"], 204000)
 
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve",
+           return_value={"state": "switch", "video_id": "abcdefghijk",
+                         "source": "live_page", "searches_used": 0})
+    def test_never_probed_waiting_ignores_legacy_next_check(self, resolver, clock):
+        # 2026-12-21 regression: the /live discovery fix merged and
+        # published, but the snapshot still had zero Mundo 2 lives.
+        # Every new channel's cache entry was a search-era wait
+        # (retry 3600, next_check up to an hour ahead, no
+        # last_discovery_at), and refresh() returned it before ever
+        # probing the /live page. A never-probed waiting channel
+        # must discover immediately, legacy gate or not.
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachelegacy.json"),
+                          interval=600, daily_search_limit=85,
+                          waiting_search_limit=60)
+        key = CHANNEL["youtube"]["channel_id"]
+        cache.data["channels"][key] = {
+            "state": "waiting", "retry_seconds": 3600,
+            "next_check": 204000 + 2100}
+        result = cache.refresh(CHANNEL)
+        resolver.assert_called_once()
+        self.assertEqual(result["state"], "switch")
+        self.assertEqual(result["video_id"], "abcdefghijk")
+        self.assertEqual(result["last_discovery_at"], 204000)
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve")
+    def test_probed_waiting_keeps_hourly_pace(self, resolver, clock):
+        # Once a channel has been probed, the waiting pace applies:
+        # a future next_check is honored and no new probe runs.
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachepaced.json"),
+                          interval=600, daily_search_limit=85,
+                          waiting_search_limit=60)
+        key = CHANNEL["youtube"]["channel_id"]
+        cache.data["channels"][key] = {
+            "state": "waiting", "retry_seconds": 3600,
+            "next_check": 204000 + 2100, "last_discovery_at": 203000}
+        result = cache.refresh(CHANNEL)
+        resolver.assert_not_called()
+        self.assertEqual(result["state"], "waiting")
+        self.assertEqual(result["next_check"], 204000 + 2100)
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve",
+           return_value={"state": "waiting", "retry_seconds": 3600,
+                         "searches_used": 0})
+    def test_legacy_backlog_clears_across_cycles(self, resolver, clock):
+        # The whole legacy backlog (89 Mundo 2 channels gated by a
+        # future next_check, none ever probed) must clear through
+        # the per-cycle probe budget instead of waiting out the
+        # hourly gate: budget first, the rest defer one cycle with
+        # no stamp, so they are first in line next cycle.
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachebacklog.json"),
+                          interval=600, daily_search_limit=85,
+                          waiting_search_limit=60, discovery_limit=2)
+        channels = []
+        for i in range(5):
+            cid = "UC" + str(i).rjust(22, "0")
+            channels.append({"youtube": {"channel_id": cid}})
+            cache.data["channels"][cid] = {
+                "state": "waiting", "retry_seconds": 3600,
+                "next_check": 204000 + 2100}
+        cache.refresh_many(channels)
+        self.assertEqual(resolver.call_count, 2)
+        deferred = [c for c in channels
+                    if "last_discovery_at" not in
+                    cache.data["channels"][c["youtube"]["channel_id"]]]
+        self.assertEqual(len(deferred), 3)
+        for channel in deferred:
+            entry = cache.data["channels"][channel["youtube"]["channel_id"]]
+            self.assertEqual(entry["next_check"], 204600)
+        # Next cycle the deferred legacy entries probe despite the
+        # deferral next_check, because they still have no stamp.
+        cache.refresh_many(channels)
+        self.assertEqual(resolver.call_count, 4)
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -59,7 +59,12 @@ aqui que a troca acontece sem o usuário fazer nada.
   verificada" porque o teto de busca já tinha sido gasto pelos
   canais antigos aguardando). Conta vigente refeita nessa data:
   bucket de busca 100/dia, teto interno 85, aguardando 60, reserva
-  de 25 para troca de programa.
+  de 25 para troca de programa. Canal aguardando que nunca foi
+  sondado pela página `/live` (sem `last_discovery_at`) ignora o
+  `next_check` legado da era da busca: em 2026-12-21 a correção da
+  descoberta mergeou e publicou, mas o snapshot veio com zero lives
+  do Mundo 2 porque os 89 canais estavam presos no retry horário
+  antigo e a sondagem nunca rodou naquele ciclo.
 - Alerta de snapshot velho: avisar uma vez por episódio se ficar vazio
   ou velho demais, conferindo direto antes de alertar.
 
