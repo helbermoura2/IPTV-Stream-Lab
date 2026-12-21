@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from youtube_resolver import resolve, eligible, choose, parse_live_page
+from youtube_resolver import resolve, eligible, choose, parse_live_page, parse_innertube_live
 from playback_policy import select_playback
 
 CHANNEL = {"youtube":{"channel_id":"official","identity_verified":True},"sources":[]}
@@ -58,7 +58,7 @@ class RecoveryTests(unittest.TestCase):
             "https://www.youtube.com/channel/official/live",
             '<link rel="canonical" href="undefined">'
             '{"videoId":"' + OLD + '","isLive":true}'))
-    @patch("youtube_resolver.discover_live_id", return_value=NEW)
+    @patch("youtube_resolver.discover_candidates", return_value=([NEW],"mobile_live"))
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
     def test_discovery_avoids_search(self, api, inspect, discover):
@@ -71,7 +71,7 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(result["source"],"live_page")
         self.assertEqual(result["searches_used"],0)
         api.assert_not_called()
-    @patch("youtube_resolver.discover_live_id", return_value=OLD)
+    @patch("youtube_resolver.discover_candidates", return_value=([OLD],"mobile_live"))
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
     def test_ineligible_discovery_falls_back_to_search(self, api, inspect, discover):
@@ -88,7 +88,7 @@ class RecoveryTests(unittest.TestCase):
         v=video(NEW); v["status"]["embeddable"]=False
         self.assertTrue(eligible(v,"official"))
         self.assertEqual(choose([v],CHANNEL),NEW)
-    @patch("youtube_resolver.discover_live_id", return_value=OLD)
+    @patch("youtube_resolver.discover_candidates", return_value=([OLD],"mobile_live"))
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
     def test_region_blocked_page_live_skips_search(self, api, inspect, discover):
@@ -102,15 +102,15 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(result["searches_used"],0)
         self.assertEqual(result["reason"],"page_ineligible:region_blocked")
         api.assert_not_called()
-    @patch("youtube_resolver.discover_live_id", return_value=None)
+    @patch("youtube_resolver.discover_candidates", return_value=([],"page_consent+innertube_none"))
     @patch("youtube_resolver.api")
     def test_page_none_search_unavailable_retries_soon(self, api, discover):
         result=resolve(CHANNEL, allow_search=False)
         self.assertEqual(result["state"],"waiting")
         self.assertEqual(result["retry_seconds"],600)
-        self.assertEqual(result["reason"],"page_none+search_unavailable")
+        self.assertEqual(result["reason"],"page_consent+innertube_none+search_unavailable")
         api.assert_not_called()
-    @patch("youtube_resolver.discover_live_id", return_value=None)
+    @patch("youtube_resolver.discover_candidates", return_value=([],"page_consent+innertube_none"))
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
     def test_search_does_not_filter_embeddable(self, api, inspect, discover):
@@ -145,6 +145,54 @@ class RecoveryTests(unittest.TestCase):
             searched=[r for r in results if r.get("last_search_at")]
             self.assertEqual(len(searched),5)
             self.assertEqual(cache.data["attempts"],5)
+    def test_innertube_live_badge_candidates(self):
+        # Only live-badge lockups count; bare videoIds are VODs or
+        # recommendations. Simultaneous lives all come back so the
+        # batched Data API verification can choose.
+        text=('{"videoId":"'+OLD+'"}'
+              '{"badgeStyle":"THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",'
+              '"animationActivationTargetId":"'+NEW+'"}'
+              '{"badgeStyle":"THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",'
+              '"animationActivationTargetId":"'+NEW+'"}')
+        self.assertEqual(parse_innertube_live(text),[NEW])
+        self.assertEqual(parse_innertube_live('{"videoId":"'+OLD+'"}'),[])
+    @patch("youtube_resolver.discover_candidates")
+    @patch("youtube_resolver.inspect")
+    @patch("youtube_resolver.api")
+    def test_prefetched_candidates_do_not_reprobe(self, api, inspect, discover):
+        inspect.side_effect=lambda ids:[video(i) for i in ids]
+        result=resolve(CHANNEL, prefetched_candidates=[NEW],
+                       discovery_diag="innertube_live")
+        self.assertEqual(result["video_id"],NEW)
+        discover.assert_not_called(); api.assert_not_called()
+    def test_backlog_probed_in_one_cycle(self):
+        # 89 waiting channels must all be probed in one cycle, not
+        # rotated 40 at a time while probed ones sleep (+1 live
+        # per cycle, 39 probe_deferred, 2026-12-21 night).
+        import tempfile
+        from pathlib import Path
+        from youtube_cache import LiveCache
+        channels=[{"country":"BR","name":"C%d"%i,
+                   "youtube":{"channel_id":"UC%022d"%i,
+                              "identity_verified":True},"sources":[]}
+                  for i in range(89)]
+        with tempfile.TemporaryDirectory() as directory:
+            cache=LiveCache(Path(directory)/"cache.json", interval=600,
+                            daily_search_limit=90, waiting_search_limit=65)
+            probed=[]
+            def fake_discover(cid):
+                probed.append(cid); return [], "page_no_anchor+innertube_none"
+            def fake_resolve(channel, previous=None, **kwargs):
+                self.assertIsNotNone(kwargs.get("prefetched_candidates"))
+                return {"state":"waiting","retry_seconds":600,
+                        "searches_used":0,"reason":"discovery_none"}
+            with patch("youtube_cache.discover_candidates", side_effect=fake_discover), \
+                 patch("youtube_cache.resolve", side_effect=fake_resolve):
+                results=cache.refresh_many(channels)
+            self.assertEqual(len(probed),89)
+            self.assertEqual(len(results),89)
+            self.assertNotIn("probe_deferred",
+                             [r.get("reason") for r in results])
     def test_fallback(self):
         url="https://example.org/live.m3u8"
         channel={**CHANNEL,"sources":[{"url":url,"authorized":True,"distribution_status":"approved"}]}

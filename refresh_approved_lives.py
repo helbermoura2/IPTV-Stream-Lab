@@ -19,7 +19,11 @@ def main():
     # channel's public /live page first (no search quota; candidate
     # verified by videos.list, at most ~95 waiting channels probed
     # hourly = ~2280 units/day worst case, still inside the pool),
-    # paced at 40 probes/cycle, oldest-waiting first. Search is only
+    # probed in parallel for every due waiting channel in one
+    # cycle (mobile /live, then InnerTube live badges when the
+    # page names nothing -- in Actions the mobile page alone kept
+    # returning page_none for channels the VM probe resolved).
+    # Search is only
     # the fallback when the page names no eligible live.
     # Quota account redone 2026-12-21 night with the log as
     # evidence (waiting 87, probe_deferred 46,
