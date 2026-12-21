@@ -233,7 +233,8 @@ class LiveCacheTimestampTests(unittest.TestCase):
         key = CHANNEL["youtube"]["channel_id"]
         cache.data["channels"][key] = {
             "state": "waiting", "retry_seconds": 3600,
-            "next_check": 204000 + 2100, "last_discovery_at": 203000}
+            "next_check": 204000 + 2100, "last_discovery_at": 203000,
+            "reason": "page_none+search_none"}
         result = cache.refresh(CHANNEL)
         resolver.assert_not_called()
         self.assertEqual(result["state"], "waiting")
@@ -272,6 +273,31 @@ class LiveCacheTimestampTests(unittest.TestCase):
         # deferral next_check, because they still have no stamp.
         cache.refresh_many(channels)
         self.assertEqual(resolver.call_count, 4)
+
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve",
+           return_value={"state": "switch", "video_id": "abcdefghijk",
+                         "source": "live_page", "searches_used": 0,
+                         "reason": "page_live"})
+    def test_pre_fix_waiting_without_reason_ignores_gate(self, resolver, clock):
+        # 2026-12-21 night regression: the embeddable fix merged
+        # 21:36Z, but the 21:37Z and 21:48Z snapshots still had
+        # only the same 5 Mundo 2 lives. Every waiting channel had
+        # been probed under the old eligibility and sat behind a
+        # future next_check; those entries carry no "reason" (the
+        # field arrived with the fix), so the gate must not keep
+        # the fixed code from re-probing them once.
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cacheprefix.json"),
+                          interval=600, daily_search_limit=85,
+                          waiting_search_limit=60)
+        key = CHANNEL["youtube"]["channel_id"]
+        cache.data["channels"][key] = {
+            "state": "waiting", "retry_seconds": 3600,
+            "next_check": 204000 + 2100, "last_discovery_at": 203000}
+        result = cache.refresh(CHANNEL)
+        resolver.assert_called_once()
+        self.assertEqual(result["state"], "switch")
+        self.assertEqual(result["reason"], "page_live")
 
 if __name__ == "__main__":
     unittest.main()

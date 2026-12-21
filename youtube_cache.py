@@ -88,10 +88,23 @@ class LiveCache:
         # straight to discovery (paced by the cycle budget below);
         # once probed, last_discovery_at exists and the hourly
         # waiting pace applies as before.
-        never_probed = (not active and not old.get("video_id")
-                        and not isinstance(old.get("last_discovery_at"),
-                                           (int, float)))
-        if now < old.get("next_check", 0) and not never_probed:
+        # Same legacy gate, second episode (2026-12-21 night): the
+        # embeddable fix (PR #19) merged 21:36Z and the 21:37Z and
+        # 21:48Z snapshots still carried only the same 5 Mundo 2
+        # lives. By then every waiting channel HAD been probed --
+        # under the old eligibility, which rejected their live
+        # candidate -- and sat behind next_check up to an hour
+        # ahead, so the fixed code never got to re-probe them.
+        # Those entries carry no "reason" (the field arrived with
+        # the eligibility fix), so a waiting entry without one is
+        # a pre-fix verdict: ignore its gate once, paced by the
+        # cycle budget; the result it writes carries a reason and
+        # the normal pace applies from then on.
+        stale_wait = (not active and not old.get("video_id")
+                      and (not isinstance(old.get("last_discovery_at"),
+                                          (int, float))
+                           or not old.get("reason")))
+        if now < old.get("next_check", 0) and not stale_wait:
             return old
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
         if self.data["day"] != day:

@@ -80,6 +80,13 @@ aqui que a troca acontece sem o usuário fazer nada.
   receber busca no mesmo dia; falha transitória (teto/pacing) retenta
   em minutos, não em uma hora. Restrição de região para BR continua
   valendo: live geo-bloqueada pro Brasil não toca na TV dele.
+  Correção de elegibilidade também precisa destravar quem já esperava:
+  entrada `waiting` sem `reason` é veredito anterior à correção (o
+  campo chegou com ela) e ignora o `next_check` uma vez, no ritmo do
+  orçamento do ciclo — em 2026-12-21 à noite o fix do embeddable
+  mergeou 21:36Z e os snapshots de 21:37Z/21:48Z seguiram com só 5
+  lives do Mundo 2 porque todos os aguardando já tinham sido sondados
+  sob a elegibilidade antiga e dormiam atrás do gate horário.
 - Alerta de snapshot velho: avisar uma vez por episódio se ficar vazio
   ou velho demais, conferindo direto antes de alertar.
 
