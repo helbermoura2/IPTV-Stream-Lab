@@ -65,6 +65,71 @@ class RecoveryTests(unittest.TestCase):
         result=resolve(CHANNEL)
         self.assertEqual(result["video_id"],NEW)
         self.assertEqual(result["searches_used"],1)
+    def test_non_embeddable_live_is_eligible(self):
+        # Since beta135 Mosaico plays YouTube lives through the MeeTube
+        # engine/page, not the official embed: embeddable=false must
+        # not reject a live (2026-12-21 Mundo 2 tail: 45 page
+        # candidates, 5 published, no reason recorded).
+        v=video(NEW); v["status"]["embeddable"]=False
+        self.assertTrue(eligible(v,"official"))
+        self.assertEqual(choose([v],CHANNEL),NEW)
+    @patch("youtube_resolver.discover_live_id", return_value=OLD)
+    @patch("youtube_resolver.inspect")
+    @patch("youtube_resolver.api")
+    def test_region_blocked_page_live_skips_search(self, api, inspect, discover):
+        # The channel's own live is geo-blocked for BR: searching would
+        # burn the daily bucket to rediscover it and starve the tail.
+        blocked=video(OLD)
+        blocked["contentDetails"]={"regionRestriction":{"blocked":["BR"]}}
+        inspect.return_value=[blocked]
+        result=resolve(CHANNEL)
+        self.assertEqual(result["state"],"waiting")
+        self.assertEqual(result["searches_used"],0)
+        self.assertEqual(result["reason"],"page_ineligible:region_blocked")
+        api.assert_not_called()
+    @patch("youtube_resolver.discover_live_id", return_value=None)
+    @patch("youtube_resolver.api")
+    def test_page_none_search_unavailable_retries_soon(self, api, discover):
+        result=resolve(CHANNEL, allow_search=False)
+        self.assertEqual(result["state"],"waiting")
+        self.assertEqual(result["retry_seconds"],600)
+        self.assertEqual(result["reason"],"page_none+search_unavailable")
+        api.assert_not_called()
+    @patch("youtube_resolver.discover_live_id", return_value=None)
+    @patch("youtube_resolver.inspect")
+    @patch("youtube_resolver.api")
+    def test_search_does_not_filter_embeddable(self, api, inspect, discover):
+        inspect.side_effect=lambda ids:[video(i) for i in ids]
+        api.return_value={"items":[{"id":{"videoId":NEW}}]}
+        result=resolve(CHANNEL)
+        self.assertEqual(result["video_id"],NEW)
+        self.assertEqual(api.call_args.kwargs["videoEmbeddable"],"any")
+    def test_waiting_searches_paced_per_cycle(self):
+        # Head of a big waiting queue must not burn the whole daily
+        # waiting cap in one cycle; the tail gets searches in later
+        # cycles the same day.
+        import tempfile
+        from pathlib import Path
+        from youtube_cache import LiveCache
+        channels=[{"country":"BR","name":"C%d"%i,
+                   "youtube":{"channel_id":"chan%02d"%i,
+                              "identity_verified":True},"sources":[]}
+                  for i in range(20)]
+        with tempfile.TemporaryDirectory() as directory:
+            cache=LiveCache(Path(directory)/"cache.json", interval=600,
+                            daily_search_limit=85, waiting_search_limit=60,
+                            waiting_searches_per_cycle=5)
+            def fake_resolve(channel, previous=None, **kwargs):
+                if kwargs.get("allow_search"):
+                    return {"state":"waiting","retry_seconds":1800,
+                            "searches_used":1,"reason":"search_none"}
+                return {"state":"waiting","retry_seconds":600,
+                        "searches_used":0,"reason":"search_unavailable"}
+            with patch("youtube_cache.resolve", side_effect=fake_resolve):
+                results=cache.refresh_many(channels)
+            searched=[r for r in results if r.get("last_search_at")]
+            self.assertEqual(len(searched),5)
+            self.assertEqual(cache.data["attempts"],5)
     def test_fallback(self):
         url="https://example.org/live.m3u8"
         channel={**CHANNEL,"sources":[{"url":url,"authorized":True,"distribution_status":"approved"}]}

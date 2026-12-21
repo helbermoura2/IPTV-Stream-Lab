@@ -39,8 +39,16 @@ def main():
                      or c["youtube"].get("catalog_trial", {}).get("enabled") is True)]
     results = cache.refresh_many(approved)
     for channel, result in zip(approved, results):
-        print(channel["country"], channel["name"], result.get("state", "unknown"))
+        # Reason per channel: on 2026-12-21 the Mundo 2 tail stayed
+        # waiting for hours with only "waiting" in the log, so nobody
+        # could tell page failure from ineligibility from search cap.
+        print(channel["country"], channel["name"],
+              result.get("state", "unknown"), result.get("reason", "-"))
     print("Approved channels checked:", len(approved))
+    from collections import Counter
+    print("Reasons:", dict(Counter(
+        r.get("reason", "-") for r in results)))
+    print("Search attempts today:", cache.data.get("attempts"))
     # One-line summary so a cycle that discovers nothing is visible
     # in the workflow log at a glance (2026-12-21: the first cycle
     # after the /live discovery fix published zero Mundo 2 lives

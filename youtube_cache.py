@@ -8,7 +8,7 @@ from youtube_resolver import choose, inspect, resolve
 class LiveCache:
     def __init__(self, path="reports/youtube-cache.json", interval=86400,
                  daily_search_limit=70, waiting_search_limit=None,
-                 discovery_limit=40):
+                 discovery_limit=40, waiting_searches_per_cycle=15):
         self.path = Path(path)
         self.interval = interval
         self.limit = daily_search_limit
@@ -25,6 +25,15 @@ class LiveCache:
         # so the whole backlog clears in a few cycles instead of
         # starving behind a fixed catalog order.
         self.discovery_limit = discovery_limit
+        # Waiting-channel searches per refresh_many() cycle. Without
+        # pacing, the head of a big waiting queue burns the whole
+        # daily waiting cap in the first cycle (2026-12-21 Mundo 2:
+        # 20 searches on the head, zero left for the tail, BR 24/7
+        # channels included). Pacing spreads the same daily cap over
+        # cycles so rotation actually reaches the tail the same day;
+        # program switches (priority) are never paced.
+        self.waiting_searches_per_cycle = waiting_searches_per_cycle
+        self._waiting_searches_cycle = None
         self._discovery_budget = None
         self._discovery_deadline = None
         self.data = json.loads(self.path.read_text()) if self.path.exists() else {"channels": {}, "day": "", "attempts": 0}
@@ -121,7 +130,7 @@ class LiveCache:
                 and (self._discovery_budget <= 0
                      or (self._discovery_deadline is not None
                          and now > self._discovery_deadline))):
-            result = {"state": "waiting",
+            result = {"state": "waiting", "reason": "probe_deferred",
                       "retry_seconds": min(self.interval, 600)}
             if old.get("ended_video"):
                 result["ended_video"] = old["ended_video"]
@@ -134,14 +143,26 @@ class LiveCache:
         if self._discovery_budget is not None and not priority:
             self._discovery_budget -= 1
         search_cap = self.limit if priority else self.waiting_limit
+        paced = (not priority
+                 and self._waiting_searches_cycle is not None
+                 and self._waiting_searches_cycle
+                 >= self.waiting_searches_per_cycle)
         result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
                          excluded_ids=[old["ended_video"]] if old.get("ended_video") else [],
-                         allow_search=self.data["attempts"] < search_cap)
+                         allow_search=self.data["attempts"] < search_cap
+                         and not paced)
         searches_used = result.pop("searches_used", 0)
         if searches_used:
             self.data["attempts"] += searches_used
+            if not priority and self._waiting_searches_cycle is not None:
+                self._waiting_searches_cycle += searches_used
             result["last_search_at"] = now
             self.save()
+        elif old.get("last_search_at") is not None:
+            # Keep the rotation stamp: refresh_many() orders waiting
+            # channels by it, so dropping it would send a channel that
+            # already searched back to the head of the queue.
+            result.setdefault("last_search_at", old["last_search_at"])
         # Rotation stamps: refresh_many() probes the channel waiting
         # longest since its last discovery first, so no channel can
         # starve at the tail of the catalog order (the 2026-12-21
@@ -242,10 +263,13 @@ class LiveCache:
             priority = (old.get("state") in ("playing", "switch")
                         or bool(old.get("ended_video")))
             stamp = old.get("last_discovery_at")
+            searched = old.get("last_search_at")
             return (0 if priority else 1,
                     stamp if isinstance(stamp, (int, float)) else 0,
+                    searched if isinstance(searched, (int, float)) else 0,
                     index)
         results = [None] * len(channels)
+        self._waiting_searches_cycle = 0
         self._discovery_budget = self.discovery_limit
         # Wall-clock guard so a cycle of slow page probes cannot eat
         # the workflow timeout; the rest defer to the next cycle.
@@ -257,6 +281,7 @@ class LiveCache:
                 results[index] = (handled[key] if key in handled
                                   else self.refresh(channel))
         finally:
+            self._waiting_searches_cycle = None
             self._discovery_budget = None
             self._discovery_deadline = None
         return results
