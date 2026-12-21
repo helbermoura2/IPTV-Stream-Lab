@@ -91,7 +91,16 @@ def build(channels, resolved_urls=None):
         seen.add(key)
         logo=c.get("logo",{})
         y=c.get("youtube",{})
+        # "Mundo 2" (2026-12-21): canais da expansão vivem numa
+        # lista separada no app, sem misturar com as listas por
+        # país/internacionais; só os favoritos misturam. A marca
+        # viaja no catálogo exportado; valor desconhecido não
+        # entra em silêncio.
+        collection = c.get("collection")
+        if collection not in (None, "mundo-2"):
+            raise ValueError("Unknown collection: " + str(collection))
         entries.append({"id":key,"name":c["name"],"country":c["country"],
+            **({"collection":collection} if collection else {}),
             "logo_url":logo.get("url") if logo.get("status")=="approved" and logo.get("redistribution_approved") is True and https(logo.get("url")) else None,
             "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and (y.get("br_playback_verified") is True or y.get("catalog_trial",{}).get("enabled") is True) else None,
             "fallbacks":fallbacks(c, resolved_urls),
