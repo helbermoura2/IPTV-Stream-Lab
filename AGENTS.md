@@ -107,3 +107,25 @@ aqui que a troca acontece sem o usuário fazer nada.
   canal; todo o resto é igualdade exata, inclusive a contagem de
   canais. Nunca regenerar o catálogo publicado offline se isso derruba
   sinal resolvido até o próximo ciclo.
+- Sondagem `/live` é na página **mobile** (`m.youtube.com`, UA
+  mobile) e só aceita âncora do vídeo principal da página
+  (canonical/og watch, `currentVideoEndpoint`, `videoDetails`).
+  A página desktop é uma watch page cheia de recomendações e a
+  heurística antiga (videoId perto de `"isLive":true`) resolvia
+  para a live de outro canal — em 2026-12-21 à noite Azteca
+  Noticias caiu na live do El Tiempo e Multimedios na do Milenio,
+  rejeitadas como `wrong_channel` depois de queimar a busca; no
+  Actions foram 28 `page_none` + 12 `page_ineligible` em ~41
+  sondados e só 2 lives novas do Mundo 2 (5→7), com 87 aguardando
+  e 46 `probe_deferred`. Medido na VM nos 89 canais do Mundo 2:
+  mobile nomeou candidata em 50, desktop em 46 (várias erradas);
+  a página mobile tem metade do tamanho e canonicaliza para a
+  watch URL exatamente quando o canal está ao vivo. Conta de cota
+  refeita com esse log: bucket de 100 `search.list`/dia com reset
+  à meia-noite do Pacífico (o contador de tentativas segue a data
+  do Pacífico, não UTC — reset UTC autorizava até dois tetos
+  internos num mesmo dia real de bucket), teto interno 90,
+  aguardando 65, reserva de 25 para troca de programa; tentativas
+  em 63 já tinham passado do teto antigo de aguardando (60) e a
+  busca estava indisponível por desenho. `probe_deferred` retenta
+  em 240s para entrar no ciclo seguinte (~5 min), não em 600s.

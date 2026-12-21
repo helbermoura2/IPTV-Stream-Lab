@@ -106,7 +106,16 @@ class LiveCache:
                            or not old.get("reason")))
         if now < old.get("next_check", 0) and not stale_wait:
             return old
-        day = time.strftime("%Y-%m-%d", time.gmtime(now))
+        # The search bucket resets at midnight Pacific Time (Google
+        # quota docs), not UTC: a UTC-day counter resets 8 hours
+        # early in winter and can authorize up to two internal caps
+        # inside one real bucket day, ending in quota api_errors.
+        # Count attempts on the Pacific date so the internal caps
+        # and the real bucket share a boundary.
+        from zoneinfo import ZoneInfo
+        from datetime import datetime
+        day = datetime.fromtimestamp(
+            now, ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
         if self.data["day"] != day:
             self.data.update(day=day, attempts=0)
         # Search budget exhausted: do NOT wipe a known live. resolve()
@@ -143,8 +152,12 @@ class LiveCache:
                 and (self._discovery_budget <= 0
                      or (self._discovery_deadline is not None
                          and now > self._discovery_deadline))):
+            # Retry inside the next publish cycle (~5 min), not in
+            # 10: with 87 waiting and a 40-probe budget, a 600s
+            # deferral made the tail wait two cycles per round
+            # (46 probe_deferred per cycle on 2026-12-21 night).
             result = {"state": "waiting", "reason": "probe_deferred",
-                      "retry_seconds": min(self.interval, 600)}
+                      "retry_seconds": 240}
             if old.get("ended_video"):
                 result["ended_video"] = old["ended_video"]
             if old.get("last_discovery_at") is not None:
