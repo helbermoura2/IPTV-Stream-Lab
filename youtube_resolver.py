@@ -1,5 +1,16 @@
-"""YouTube Data API live discovery. Run with YOUTUBE_API_KEY.
-Search is quota-expensive; cache results and only search on recovery.
+"""YouTube live discovery. Run with YOUTUBE_API_KEY.
+Search is quota-expensive (its own bucket of 100 calls/day), so it is
+only the fallback: the primary discovery reads the channel's public
+/live page, which redirects to (or canonicalizes) the current live,
+and the candidate it names is then verified through the Data API
+(videos.list, 1 unit of the 10000/day pool) with the same eligibility
+checks as a search result. A candidate from the page is never trusted
+on its own. With 107 approved channels (2026-12-21 expansion, 89 of
+them new Mundo 2 channels with no known live), search-only discovery
+starved: the waiting cap of 40 searches/day was already spent by the
+few old waiting channels retrying hourly before the expansion even
+landed, so every new channel sat in "aguardando live verificada" for
+hours and the tail of the fixed catalog order might never be reached.
 
 Embeddability: a channel may flag youtube.nocookie_embed=true when its lives
 report embeddable=false in the API but still play through the
@@ -74,14 +85,69 @@ def choose(videos, channel):
     # stable across runs.
     return min(candidates, key=_start_time)["id"]
 
-def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_search=True):
+_VIDEO_ID = r"[A-Za-z0-9_-]{11}"
+
+def parse_live_page(final_url, html):
+    """Video id named by a channel /live page, or None.
+
+    When the channel is live the page redirects to the watch URL or
+    canonicalizes to it; when it is not, the canonical stays on the
+    channel/streams page and any videoId in the markup belongs to a
+    VOD or a recommendation, so only a watch canonical/og:url, a
+    watch final URL, or a videoId sitting next to an explicit
+    "isLive":true counts as a candidate. The caller still verifies
+    the candidate through the Data API before publishing it.
+    """
+    query = urllib.parse.parse_qs(urllib.parse.urlparse(final_url or "").query)
+    for value in query.get("v", []):
+        if re.fullmatch(_VIDEO_ID, value):
+            return value
+    for pattern in (
+            r'<link[^>]+rel="canonical"[^>]+href="https://www\.youtube\.com/watch\?v=(' + _VIDEO_ID + r')"',
+            r'<meta[^>]+property="og:url"[^>]+content="https://www\.youtube\.com/watch\?v=(' + _VIDEO_ID + r')"'):
+        match = re.search(pattern, html or "")
+        if match:
+            return match.group(1)
+    for match in re.finditer(r'"videoId":"(' + _VIDEO_ID + r')"', html or ""):
+        window = html[max(0, match.start() - 600):match.end() + 600]
+        if '"isLive":true' in window or '"isLiveNow":true' in window:
+            return match.group(1)
+    return None
+
+def discover_live_id(channel_id):
+    """Current live candidate from the public /live page, or None.
+
+    No API key and no search quota. Any failure (consent wall,
+    anti-bot, timeout, channel not live) returns None and the caller
+    falls back to the budgeted search, so this route can only add
+    discoveries, never remove one the search would have made.
+    """
+    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id or ""):
+        return None
+    request = urllib.request.Request(
+        "https://www.youtube.com/channel/" + channel_id + "/live",
+        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
+                               "AppleWebKit/537.36 (KHTML, like Gecko) "
+                               "Chrome/126.0 Safari/537.36",
+                 "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"})
+    try:
+        with urllib.request.urlopen(request, timeout=8) as response:
+            html = response.read(1_500_000).decode("utf-8", "ignore")
+            return parse_live_page(response.geturl(), html)
+    except (OSError, ValueError):
+        return None
+
+def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
+            allow_search=True, allow_discovery=True):
     """Return a player instruction; caller handles retries and player errors.
 
     Only the search branch spends daily search budget. The result reports
     searches_used (1 when a search call ran, 0 otherwise) so the cache can
     count searches instead of every refresh. With allow_search=False the
     search branch is skipped and the channel waits instead of spending
-    quota it may not have.
+    quota it may not have. Discovery through the /live page runs before
+    the search and spends no search budget; allow_discovery=False lets
+    the cache pace page probes across publish cycles.
     """
     y = channel["youtube"]
     if not y.get("identity_verified") or not y.get("channel_id"):
@@ -93,6 +159,17 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(), allow_sea
         hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
         if hinted:
             return {"state": "switch", "video_id": hinted, "source": "validated_hint"}
+        if allow_discovery:
+            candidate = discover_live_id(y["channel_id"])
+            if candidate and candidate not in excluded_ids:
+                found = choose(inspect([candidate]), channel)
+                if found:
+                    return {"state": "switch" if previous != found else "playing",
+                            "video_id": found, "source": "live_page",
+                            "searches_used": 0}
+            # No candidate, or the page's live is ineligible here
+            # (sibling title, embeddable, region): the budgeted search
+            # below is still the fallback that can find another live.
         if not allow_search:
             return {"state": "waiting", "retry_seconds": 3600, "searches_used": 0}
         # A nocookie channel's lives report embeddable=false, so the search
