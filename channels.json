@@ -1979,5 +1979,3241 @@
       "live_only": true,
       "retry_seconds": 60
     }
+  },
+  {
+    "name": "Canal 26",
+    "country": "AR",
+    "official": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
+      "channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Argentina 12",
+    "country": "AR",
+    "official": "https://www.youtube.com/channel/UC1bBjOZieJWHbsFA0LwjjJA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC1bBjOZieJWHbsFA0LwjjJA/live",
+      "channel_id": "UC1bBjOZieJWHbsFA0LwjjJA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC1bBjOZieJWHbsFA0LwjjJA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TV Pública",
+    "country": "AR",
+    "official": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
+      "channel_id": "UCs231K71Bnu5295_x0MB5Pg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Infobae",
+    "country": "AR",
+    "official": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg/live",
+      "channel_id": "UCvsU0EGXN7Su7MfNqcTGNHg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Bío-Bío TV",
+    "country": "CL",
+    "official": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
+      "channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Agricultura TV",
+    "country": "CL",
+    "official": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVN",
+    "country": "CL",
+    "official": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
+      "channel_id": "UCaVaCaiG6qRzDiJDuEGKOhQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "La Red",
+    "country": "CL",
+    "official": "https://www.youtube.com/channel/UCO_X-fuUzKLzm-AAVjU5nrA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCO_X-fuUzKLzm-AAVjU5nrA/live",
+      "channel_id": "UCO_X-fuUzKLzm-AAVjU5nrA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCO_X-fuUzKLzm-AAVjU5nrA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "UCV TV",
+    "country": "CL",
+    "official": "https://www.youtube.com/channel/UCn7_t2xpkPIqOCaOwhPnDIA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCn7_t2xpkPIqOCaOwhPnDIA/live",
+      "channel_id": "UCn7_t2xpkPIqOCaOwhPnDIA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCn7_t2xpkPIqOCaOwhPnDIA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVPerú Noticias",
+    "country": "PE",
+    "official": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
+      "channel_id": "UCkZCoc42IipR1ucqJmIehsA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Willax",
+    "country": "PE",
+    "official": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
+      "channel_id": "UCort3mldTtMErPqprSlSfng",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Exitosa",
+    "country": "PE",
+    "official": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+      "channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "ABC TV",
+    "country": "PY",
+    "official": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
+      "channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "La Tele",
+    "country": "PY",
+    "official": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA/live",
+      "channel_id": "UCtM4N3FWZ9DhKxx8D4fCNUA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "América Paraguay",
+    "country": "PY",
+    "official": "https://www.youtube.com/channel/UC_JrKD7FADkMz34BvN33vaA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC_JrKD7FADkMz34BvN33vaA/live",
+      "channel_id": "UC_JrKD7FADkMz34BvN33vaA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC_JrKD7FADkMz34BvN33vaA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "GEN",
+    "country": "PY",
+    "official": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA/live",
+      "channel_id": "UC9FQShRxvepLNn6lLfvBhyA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "ATB",
+    "country": "BO",
+    "official": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
+      "channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Cadena A",
+    "country": "BO",
+    "official": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
+      "channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Noticias Caracol",
+    "country": "CO",
+    "official": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ/live",
+      "channel_id": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Noticias RCN",
+    "country": "CO",
+    "official": "https://www.youtube.com/channel/UCnr6pbeXJmkNQJ9PSYle7QQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCnr6pbeXJmkNQJ9PSYle7QQ/live",
+      "channel_id": "UCnr6pbeXJmkNQJ9PSYle7QQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCnr6pbeXJmkNQJ9PSYle7QQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "El Tiempo",
+    "country": "CO",
+    "official": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
+      "channel_id": "UCe5-b0fCK3eQCpwS6MT0aNw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "RTVC Noticias",
+    "country": "CO",
+    "official": "https://www.youtube.com/channel/UCykAfJIwT4VSQDFdRrZ1DXA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCykAfJIwT4VSQDFdRrZ1DXA/live",
+      "channel_id": "UCykAfJIwT4VSQDFdRrZ1DXA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCykAfJIwT4VSQDFdRrZ1DXA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal Capital",
+    "country": "CO",
+    "official": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
+      "channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "RTS",
+    "country": "EC",
+    "official": "https://www.youtube.com/channel/UCbJlOuKPXNgdSk4CjEgqvjA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCbJlOuKPXNgdSk4CjEgqvjA/live",
+      "channel_id": "UCbJlOuKPXNgdSk4CjEgqvjA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCbJlOuKPXNgdSk4CjEgqvjA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Ecuador TV",
+    "country": "EC",
+    "official": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+      "channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Oromar TV",
+    "country": "EC",
+    "official": "https://stream.oromar.tv/hls/oromartv.m3u8",
+    "sources": [
+      {
+        "url": "https://stream.oromar.tv/hls/oromartv.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://stream.oromar.tv/hls/oromartv.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Gamavisión",
+    "country": "EC",
+    "official": "https://www.youtube.com/channel/UCKcDoT2e9DgF7MvgOj5QNTA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCKcDoT2e9DgF7MvgOj5QNTA/live",
+      "channel_id": "UCKcDoT2e9DgF7MvgOj5QNTA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCKcDoT2e9DgF7MvgOj5QNTA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TV Ciudad",
+    "country": "UY",
+    "official": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+      "channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "El Observador",
+    "country": "UY",
+    "official": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ/live",
+      "channel_id": "UCLvbVJDsVX4-qoyladIiVaQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 10",
+    "country": "UY",
+    "official": "https://www.youtube.com/channel/UCv3gzOEp3ToqlrnePbv_rrw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCv3gzOEp3ToqlrnePbv_rrw/live",
+      "channel_id": "UCv3gzOEp3ToqlrnePbv_rrw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCv3gzOEp3ToqlrnePbv_rrw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Teledoce",
+    "country": "UY",
+    "official": "https://www.youtube.com/channel/UCimPJKAbuM6z6b6DPZz86Mw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCimPJKAbuM6z6b6DPZz86Mw/live",
+      "channel_id": "UCimPJKAbuM6z6b6DPZz86Mw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCimPJKAbuM6z6b6DPZz86Mw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Carve Deportiva",
+    "country": "UY",
+    "official": "https://www.youtube.com/channel/UC-cGwR7i9iT91D1lo6cAYHQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC-cGwR7i9iT91D1lo6cAYHQ/live",
+      "channel_id": "UC-cGwR7i9iT91D1lo6cAYHQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC-cGwR7i9iT91D1lo6cAYHQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "VTV Canal 8",
+    "country": "VE",
+    "official": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
+      "channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Televen",
+    "country": "VE",
+    "official": "https://www.youtube.com/channel/UCPxs1siPSF6YKGtKP_Zyvtw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCPxs1siPSF6YKGtKP_Zyvtw/live",
+      "channel_id": "UCPxs1siPSF6YKGtKP_Zyvtw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCPxs1siPSF6YKGtKP_Zyvtw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Venevisión",
+    "country": "VE",
+    "official": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q/live",
+      "channel_id": "UCKzo7oVJPgzN7FVRHo0WC-Q",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Noticias Venevisión",
+    "country": "VE",
+    "official": "https://www.youtube.com/channel/UCbjiHi28iWpCoSQSks_Maxw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCbjiHi28iWpCoSQSks_Maxw/live",
+      "channel_id": "UCbjiHi28iWpCoSQSks_Maxw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCbjiHi28iWpCoSQSks_Maxw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVes",
+    "country": "VE",
+    "official": "https://www.youtube.com/channel/UCdmlU-k23mPgimhRUjCLrxg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCdmlU-k23mPgimhRUjCLrxg/live",
+      "channel_id": "UCdmlU-k23mPgimhRUjCLrxg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCdmlU-k23mPgimhRUjCLrxg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "NCN Guyana",
+    "country": "GY",
+    "official": "https://www.youtube.com/channel/UCkA-XjVXNMtLNkgC03F1HBg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCkA-XjVXNMtLNkgC03F1HBg/live",
+      "channel_id": "UCkA-XjVXNMtLNkgC03F1HBg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCkA-XjVXNMtLNkgC03F1HBg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "News Room Guyana",
+    "country": "GY",
+    "official": "https://www.youtube.com/channel/UCfQPeIIXEXyyVFLo0bmlmlw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCfQPeIIXEXyyVFLo0bmlmlw/live",
+      "channel_id": "UCfQPeIIXEXyyVFLo0bmlmlw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCfQPeIIXEXyyVFLo0bmlmlw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "DPI Guyana",
+    "country": "GY",
+    "official": "https://www.youtube.com/channel/UCGA8-rFam5zwrBs7GZ1tRpw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCGA8-rFam5zwrBs7GZ1tRpw/live",
+      "channel_id": "UCGA8-rFam5zwrBs7GZ1tRpw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCGA8-rFam5zwrBs7GZ1tRpw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "ATV Suriname",
+    "country": "SR",
+    "official": "https://www.youtube.com/channel/UCoIHWK-MFMoMIthGSBErOzA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCoIHWK-MFMoMIthGSBErOzA/live",
+      "channel_id": "UCoIHWK-MFMoMIthGSBErOzA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCoIHWK-MFMoMIthGSBErOzA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "STVS",
+    "country": "SR",
+    "official": "https://www.youtube.com/channel/UCOrQ30iij1Gy9S_F2y4gPZw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCOrQ30iij1Gy9S_F2y4gPZw/live",
+      "channel_id": "UCOrQ30iij1Gy9S_F2y4gPZw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCOrQ30iij1Gy9S_F2y4gPZw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Guyane La 1ère",
+    "country": "GF",
+    "official": "https://www.youtube.com/channel/UCkW7oed0qraxUboz5aIBySw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCkW7oed0qraxUboz5aIBySw/live",
+      "channel_id": "UCkW7oed0qraxUboz5aIBySw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCkW7oed0qraxUboz5aIBySw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal Gov",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UCjaWLFTNqLkq3ZY2BJ4NYRg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCjaWLFTNqLkq3ZY2BJ4NYRg/live",
+      "channel_id": "UCjaWLFTNqLkq3ZY2BJ4NYRg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCjaWLFTNqLkq3ZY2BJ4NYRg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TV Senado",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UCLgti7NuK0RuW9wty-fxPjQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCLgti7NuK0RuW9wty-fxPjQ/live",
+      "channel_id": "UCLgti7NuK0RuW9wty-fxPjQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCLgti7NuK0RuW9wty-fxPjQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Jovem Pan News",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UC-wcdrzucnlKGBjyEUaEWaQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC-wcdrzucnlKGBjyEUaEWaQ/live",
+      "channel_id": "UC-wcdrzucnlKGBjyEUaEWaQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC-wcdrzucnlKGBjyEUaEWaQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Record News",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw/live",
+      "channel_id": "UCuiLR4p6wQ3xLEm15pEn1Xw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "SBT News",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
+      "channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TV Brasil",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Band Jornalismo",
+    "country": "BR",
+    "official": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+      "channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Milenio",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCFxHplbcoJK9m70c4VyTIxg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCFxHplbcoJK9m70c4VyTIxg/live",
+      "channel_id": "UCFxHplbcoJK9m70c4VyTIxg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCFxHplbcoJK9m70c4VyTIxg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "adn Noticias",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UC7k--FhnJzhPTrbtldMSoQQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC7k--FhnJzhPTrbtldMSoQQ/live",
+      "channel_id": "UC7k--FhnJzhPTrbtldMSoQQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC7k--FhnJzhPTrbtldMSoQQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Imagen Noticias",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
+      "channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "N+",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA/live",
+      "channel_id": "UCUsm-fannqOY02PNN67C0KA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Azteca Noticias",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCUP6qv-_EIL0hwTsJaKYnvw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCUP6qv-_EIL0hwTsJaKYnvw/live",
+      "channel_id": "UCUP6qv-_EIL0hwTsJaKYnvw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCUP6qv-_EIL0hwTsJaKYnvw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal Once",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
+      "channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Multimedios",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw/live",
+      "channel_id": "UCo1nfa1JKNqtcUyLjLwTiIw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "UnoTV",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ/live",
+      "channel_id": "UC-bk3CDvTwt2TqPHykduhcQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "El Heraldo",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
+      "channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 22",
+    "country": "MX",
+    "official": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw/live",
+      "channel_id": "UCwFaHK7ir817prgY5Y-qemw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Guatevisión",
+    "country": "GT",
+    "official": "https://www.youtube.com/channel/UCDaIW3kDab95q7iCSeVAnbQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCDaIW3kDab95q7iCSeVAnbQ/live",
+      "channel_id": "UCDaIW3kDab95q7iCSeVAnbQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCDaIW3kDab95q7iCSeVAnbQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TV Azteca Guate",
+    "country": "GT",
+    "official": "https://www.youtube.com/channel/UCwkVsH8aIOco3U_Fu7-UW5w/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCwkVsH8aIOco3U_Fu7-UW5w/live",
+      "channel_id": "UCwkVsH8aIOco3U_Fu7-UW5w",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCwkVsH8aIOco3U_Fu7-UW5w",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 3 Guatemala",
+    "country": "GT",
+    "official": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+      "channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Guadalupe Media",
+    "country": "BZ",
+    "official": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+    "sources": [
+      {
+        "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "News 5 Belize",
+    "country": "BZ",
+    "official": "https://www.youtube.com/channel/UC0xLyicoeOd6KsNbl1Qst1g/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC0xLyicoeOd6KsNbl1Qst1g/live",
+      "channel_id": "UC0xLyicoeOd6KsNbl1Qst1g",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC0xLyicoeOd6KsNbl1Qst1g",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "HCH",
+    "country": "HN",
+    "official": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
+      "channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Televicentro Noticias",
+    "country": "HN",
+    "official": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 11",
+    "country": "HN",
+    "official": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
+      "channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Diario La Prensa",
+    "country": "HN",
+    "official": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ/live",
+      "channel_id": "UCPmer9XlwEE3QaoRyL-XBpQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "GO TV",
+    "country": "HN",
+    "official": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
+      "channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 12",
+    "country": "SV",
+    "official": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA/live",
+      "channel_id": "UC4rvyYYuqGGti3-u6VjN4SA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TN8",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "La Prensa Nicaragua",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCc3cBMPnUvyP4-pz_nYuXGg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCc3cBMPnUvyP4-pz_nYuXGg/live",
+      "channel_id": "UCc3cBMPnUvyP4-pz_nYuXGg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCc3cBMPnUvyP4-pz_nYuXGg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 10 Nicaragua",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w/live",
+      "channel_id": "UC9JT_t5m3dq-uUyb5hfG17w",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Viva Nicaragua",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
+      "channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "100 Noticias",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
+      "channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Canal 6 Nicaragua",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCYkBambSVkM7MMI3RB-_GOg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCYkBambSVkM7MMI3RB-_GOg/live",
+      "channel_id": "UCYkBambSVkM7MMI3RB-_GOg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCYkBambSVkM7MMI3RB-_GOg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Vos TV",
+    "country": "NI",
+    "official": "https://www.youtube.com/channel/UCaGZBDDYOa2rLlatyK4hbqg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCaGZBDDYOa2rLlatyK4hbqg/live",
+      "channel_id": "UCaGZBDDYOa2rLlatyK4hbqg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCaGZBDDYOa2rLlatyK4hbqg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Repretel Canal 6",
+    "country": "CR",
+    "official": "https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8",
+    "sources": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Repretel Canal 11",
+    "country": "CR",
+    "official": "https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8",
+    "sources": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Repretel Canal 2",
+    "country": "CR",
+    "official": "https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8",
+    "sources": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Repretel Canal 4",
+    "country": "CR",
+    "official": "https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8",
+    "sources": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "SINART",
+    "country": "CR",
+    "official": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
+      "channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Multimedios Canal 8",
+    "country": "CR",
+    "official": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
+      "channel_id": "UCILU2ghO8GrOeB-zo93eYdA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Teletica",
+    "country": "CR",
+    "official": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw/live",
+      "channel_id": "UCOC6n5gbktagxIUrQrp42yw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Noticias Repretel",
+    "country": "CR",
+    "official": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+      "channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Quince UCR",
+    "country": "CR",
+    "official": "https://www.youtube.com/channel/UCz61I8JBXYffLDFy3pQuwQA/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCz61I8JBXYffLDFy3pQuwQA/live",
+      "channel_id": "UCz61I8JBXYffLDFy3pQuwQA",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCz61I8JBXYffLDFy3pQuwQA",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Telemetro",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
+      "channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Nex TV",
+    "country": "PA",
+    "official": "https://video.ejeserver.com/live/nextv.m3u8",
+    "sources": [
+      {
+        "url": "https://video.ejeserver.com/live/nextv.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://video.ejeserver.com/live/nextv.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "ECO TV",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UCxRe7S1jh5j73maMfrJmDFg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCxRe7S1jh5j73maMfrJmDFg/live",
+      "channel_id": "UCxRe7S1jh5j73maMfrJmDFg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCxRe7S1jh5j73maMfrJmDFg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVN Noticias",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
+      "channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVN Panamá",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UCYMbMvWq4RvJ9QysJqpAuew/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCYMbMvWq4RvJ9QysJqpAuew/live",
+      "channel_id": "UCYMbMvWq4RvJ9QysJqpAuew",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCYMbMvWq4RvJ9QysJqpAuew",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVMAX",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UC1ESp-VpmbrmKHmQIu_NOMQ/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UC1ESp-VpmbrmKHmQIu_NOMQ/live",
+      "channel_id": "UC1ESp-VpmbrmKHmQIu_NOMQ",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UC1ESp-VpmbrmKHmQIu_NOMQ",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "SERTV",
+    "country": "PA",
+    "official": "https://www.youtube.com/channel/UCIDGxZUVJQUJsrbKV-lzhTw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCIDGxZUVJQUJsrbKV-lzhTw/live",
+      "channel_id": "UCIDGxZUVJQUJsrbKV-lzhTw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCIDGxZUVJQUJsrbKV-lzhTw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "Euronews Português",
+    "country": "PT",
+    "official": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw/live",
+      "channel_id": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "ARTV",
+    "country": "PT",
+    "official": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "KK TV",
+    "country": "AO",
+    "official": "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Muzangala TV",
+    "country": "AO",
+    "official": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TV Girassol",
+    "country": "AO",
+    "official": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
+      "channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    }
+  },
+  {
+    "name": "TVM",
+    "country": "MZ",
+    "official": "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "EcoTV",
+    "country": "MZ",
+    "official": "https://streaming.ecotv.co.mz/hls/index.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming.ecotv.co.mz/hls/index.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming.ecotv.co.mz/hls/index.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TV Maná",
+    "country": "MZ",
+    "official": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TV Cidade",
+    "country": "CV",
+    "official": "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "SolTV",
+    "country": "GQ",
+    "official": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+    "sources": [
+      {
+        "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP Mundo",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP África",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP1",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP2",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP Memória",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP Açores",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "RTP Madeira",
+    "country": "PT",
+    "official": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "Porto Canal",
+    "country": "PT",
+    "official": "https://streamer-a01.videos.sapo.pt/live/portocanal/playlist.m3u8",
+    "sources": [
+      {
+        "url": "https://streamer-a01.videos.sapo.pt/live/portocanal/playlist.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://streamer-a01.videos.sapo.pt/live/portocanal/playlist.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
+  },
+  {
+    "name": "TV Zimbo",
+    "country": "AO",
+    "official": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+    "sources": [
+      {
+        "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    }
   }
 ]

@@ -132,6 +132,37 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertEqual(result["state"], "switch")
         self.assertEqual(cache.data["attempts"], 41)
 
+    @patch("youtube_cache.time.time", return_value=200600)
+    @patch("youtube_cache.inspect")
+    @patch("youtube_cache.resolve")
+    def test_refresh_many_batches_revalidation(self, resolver, inspect_mock, clock):
+        # 60 playing channels due revalidation: 2 batched videos.list
+        # calls (50 ids each), no per-channel resolve, no search spent.
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachebatch.json"),
+                          interval=600, daily_search_limit=70,
+                          waiting_search_limit=40)
+        channels = []
+        videos = []
+        for i in range(60):
+            cid = "UC" + str(i).rjust(22, "0")
+            vid = "vid" + str(i).rjust(8, "0")
+            channels.append({"youtube": {"channel_id": cid}})
+            cache.data["channels"][cid] = {
+                "state": "playing", "video_id": vid,
+                "verified_at": 200000, "next_check": 0}
+            videos.append({"id": vid, "snippet": {
+                "channelId": cid, "liveBroadcastContent": "live", "title": "live"},
+                "status": {"embeddable": True, "privacyStatus": "public"},
+                "liveStreamingDetails": {"actualStartTime": "2026-12-21T00:00:00Z"},
+                "contentDetails": {}})
+        inspect_mock.side_effect = [videos[:50], videos[50:]]
+        results = cache.refresh_many(channels)
+        self.assertEqual(inspect_mock.call_count, 2)
+        self.assertEqual(len(inspect_mock.call_args_list[0].args[0]), 50)
+        resolver.assert_not_called()
+        self.assertTrue(all(r["verified_at"] == 200600 for r in results))
+        self.assertEqual(cache.data["attempts"], 0)
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:18:26.292383+00:00",
+  "generated_at": "2026-12-21T13:23:52.982564+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -538,6 +538,1071 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AR:Canal 26",
+      "name": "Canal 26",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:Argentina 12",
+      "name": "Argentina 12",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": "UC1bBjOZieJWHbsFA0LwjjJA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:TV Pública",
+      "name": "TV Pública",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "AR:Infobae",
+      "name": "Infobae",
+      "country": "AR",
+      "logo_url": null,
+      "youtube_channel_id": "UCvsU0EGXN7Su7MfNqcTGNHg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:Bío-Bío TV",
+      "name": "Bío-Bío TV",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "name": "Agricultura TV",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:TVN",
+      "name": "TVN",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": "UCaVaCaiG6qRzDiJDuEGKOhQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:La Red",
+      "name": "La Red",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": "UCO_X-fuUzKLzm-AAVjU5nrA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CL:UCV TV",
+      "name": "UCV TV",
+      "country": "CL",
+      "logo_url": null,
+      "youtube_channel_id": "UCn7_t2xpkPIqOCaOwhPnDIA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:TVPerú Noticias",
+      "name": "TVPerú Noticias",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:Willax",
+      "name": "Willax",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PE:Exitosa",
+      "name": "Exitosa",
+      "country": "PE",
+      "logo_url": null,
+      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:ABC TV",
+      "name": "ABC TV",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:La Tele",
+      "name": "La Tele",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": "UCtM4N3FWZ9DhKxx8D4fCNUA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:América Paraguay",
+      "name": "América Paraguay",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": "UC_JrKD7FADkMz34BvN33vaA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PY:GEN",
+      "name": "GEN",
+      "country": "PY",
+      "logo_url": null,
+      "youtube_channel_id": "UC9FQShRxvepLNn6lLfvBhyA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BO:ATB",
+      "name": "ATB",
+      "country": "BO",
+      "logo_url": null,
+      "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BO:Cadena A",
+      "name": "Cadena A",
+      "country": "BO",
+      "logo_url": null,
+      "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:Noticias Caracol",
+      "name": "Noticias Caracol",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:Noticias RCN",
+      "name": "Noticias RCN",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": "UCnr6pbeXJmkNQJ9PSYle7QQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:El Tiempo",
+      "name": "El Tiempo",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": "UCe5-b0fCK3eQCpwS6MT0aNw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:RTVC Noticias",
+      "name": "RTVC Noticias",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": "UCykAfJIwT4VSQDFdRrZ1DXA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CO:Canal Capital",
+      "name": "Canal Capital",
+      "country": "CO",
+      "logo_url": null,
+      "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:RTS",
+      "name": "RTS",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": "UCbJlOuKPXNgdSk4CjEgqvjA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:Ecuador TV",
+      "name": "Ecuador TV",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "EC:Oromar TV",
+      "name": "Oromar TV",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream.oromar.tv/hls/oromartv.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "EC:Gamavisión",
+      "name": "Gamavisión",
+      "country": "EC",
+      "logo_url": null,
+      "youtube_channel_id": "UCKcDoT2e9DgF7MvgOj5QNTA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:TV Ciudad",
+      "name": "TV Ciudad",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:El Observador",
+      "name": "El Observador",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": "UCLvbVJDsVX4-qoyladIiVaQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:Canal 10",
+      "name": "Canal 10",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": "UCv3gzOEp3ToqlrnePbv_rrw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:Teledoce",
+      "name": "Teledoce",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": "UCimPJKAbuM6z6b6DPZz86Mw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "UY:Carve Deportiva",
+      "name": "Carve Deportiva",
+      "country": "UY",
+      "logo_url": null,
+      "youtube_channel_id": "UC-cGwR7i9iT91D1lo6cAYHQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:VTV Canal 8",
+      "name": "VTV Canal 8",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:Televen",
+      "name": "Televen",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": "UCPxs1siPSF6YKGtKP_Zyvtw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:Venevisión",
+      "name": "Venevisión",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": "UCKzo7oVJPgzN7FVRHo0WC-Q",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:Noticias Venevisión",
+      "name": "Noticias Venevisión",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": "UCbjiHi28iWpCoSQSks_Maxw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "VE:TVes",
+      "name": "TVes",
+      "country": "VE",
+      "logo_url": null,
+      "youtube_channel_id": "UCdmlU-k23mPgimhRUjCLrxg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GY:NCN Guyana",
+      "name": "NCN Guyana",
+      "country": "GY",
+      "logo_url": null,
+      "youtube_channel_id": "UCkA-XjVXNMtLNkgC03F1HBg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GY:News Room Guyana",
+      "name": "News Room Guyana",
+      "country": "GY",
+      "logo_url": null,
+      "youtube_channel_id": "UCfQPeIIXEXyyVFLo0bmlmlw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GY:DPI Guyana",
+      "name": "DPI Guyana",
+      "country": "GY",
+      "logo_url": null,
+      "youtube_channel_id": "UCGA8-rFam5zwrBs7GZ1tRpw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "SR:ATV Suriname",
+      "name": "ATV Suriname",
+      "country": "SR",
+      "logo_url": null,
+      "youtube_channel_id": "UCoIHWK-MFMoMIthGSBErOzA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "SR:STVS",
+      "name": "STVS",
+      "country": "SR",
+      "logo_url": null,
+      "youtube_channel_id": "UCOrQ30iij1Gy9S_F2y4gPZw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GF:Guyane La 1ère",
+      "name": "Guyane La 1ère",
+      "country": "GF",
+      "logo_url": null,
+      "youtube_channel_id": "UCkW7oed0qraxUboz5aIBySw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Canal Gov",
+      "name": "Canal Gov",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UCjaWLFTNqLkq3ZY2BJ4NYRg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Senado",
+      "name": "TV Senado",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UCLgti7NuK0RuW9wty-fxPjQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Jovem Pan News",
+      "name": "Jovem Pan News",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UC-wcdrzucnlKGBjyEUaEWaQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Record News",
+      "name": "Record News",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UCuiLR4p6wQ3xLEm15pEn1Xw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:SBT News",
+      "name": "SBT News",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Brasil",
+      "name": "TV Brasil",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Band Jornalismo",
+      "name": "Band Jornalismo",
+      "country": "BR",
+      "logo_url": null,
+      "youtube_channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Milenio",
+      "name": "Milenio",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCFxHplbcoJK9m70c4VyTIxg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:adn Noticias",
+      "name": "adn Noticias",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UC7k--FhnJzhPTrbtldMSoQQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Imagen Noticias",
+      "name": "Imagen Noticias",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:N+",
+      "name": "N+",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCUsm-fannqOY02PNN67C0KA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Azteca Noticias",
+      "name": "Azteca Noticias",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCUP6qv-_EIL0hwTsJaKYnvw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Canal Once",
+      "name": "Canal Once",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Multimedios",
+      "name": "Multimedios",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCo1nfa1JKNqtcUyLjLwTiIw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:UnoTV",
+      "name": "UnoTV",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UC-bk3CDvTwt2TqPHykduhcQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:El Heraldo",
+      "name": "El Heraldo",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MX:Canal 22",
+      "name": "Canal 22",
+      "country": "MX",
+      "logo_url": null,
+      "youtube_channel_id": "UCwFaHK7ir817prgY5Y-qemw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GT:Guatevisión",
+      "name": "Guatevisión",
+      "country": "GT",
+      "logo_url": null,
+      "youtube_channel_id": "UCDaIW3kDab95q7iCSeVAnbQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GT:TV Azteca Guate",
+      "name": "TV Azteca Guate",
+      "country": "GT",
+      "logo_url": null,
+      "youtube_channel_id": "UCwkVsH8aIOco3U_Fu7-UW5w",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "GT:Canal 3 Guatemala",
+      "name": "Canal 3 Guatemala",
+      "country": "GT",
+      "logo_url": null,
+      "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BZ:Guadalupe Media",
+      "name": "Guadalupe Media",
+      "country": "BZ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "BZ:News 5 Belize",
+      "name": "News 5 Belize",
+      "country": "BZ",
+      "logo_url": null,
+      "youtube_channel_id": "UC0xLyicoeOd6KsNbl1Qst1g",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "HN:HCH",
+      "name": "HCH",
+      "country": "HN",
+      "logo_url": null,
+      "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "name": "Televicentro Noticias",
+      "country": "HN",
+      "logo_url": null,
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "HN:Canal 11",
+      "name": "Canal 11",
+      "country": "HN",
+      "logo_url": null,
+      "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "HN:Diario La Prensa",
+      "name": "Diario La Prensa",
+      "country": "HN",
+      "logo_url": null,
+      "youtube_channel_id": "UCPmer9XlwEE3QaoRyL-XBpQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "HN:GO TV",
+      "name": "GO TV",
+      "country": "HN",
+      "logo_url": null,
+      "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "SV:Canal 12",
+      "name": "Canal 12",
+      "country": "SV",
+      "logo_url": null,
+      "youtube_channel_id": "UC4rvyYYuqGGti3-u6VjN4SA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:TN8",
+      "name": "TN8",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:La Prensa Nicaragua",
+      "name": "La Prensa Nicaragua",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCc3cBMPnUvyP4-pz_nYuXGg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:Canal 10 Nicaragua",
+      "name": "Canal 10 Nicaragua",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UC9JT_t5m3dq-uUyb5hfG17w",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:Viva Nicaragua",
+      "name": "Viva Nicaragua",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:100 Noticias",
+      "name": "100 Noticias",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:Canal 6 Nicaragua",
+      "name": "Canal 6 Nicaragua",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCYkBambSVkM7MMI3RB-_GOg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "NI:Vos TV",
+      "name": "Vos TV",
+      "country": "NI",
+      "logo_url": null,
+      "youtube_channel_id": "UCaGZBDDYOa2rLlatyK4hbqg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CR:Repretel Canal 6",
+      "name": "Repretel Canal 6",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CR:Repretel Canal 11",
+      "name": "Repretel Canal 11",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CR:Repretel Canal 2",
+      "name": "Repretel Canal 2",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CR:Repretel Canal 4",
+      "name": "Repretel Canal 4",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CR:SINART",
+      "name": "SINART",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CR:Multimedios Canal 8",
+      "name": "Multimedios Canal 8",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": "UCILU2ghO8GrOeB-zo93eYdA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CR:Teletica",
+      "name": "Teletica",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": "UCOC6n5gbktagxIUrQrp42yw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CR:Noticias Repretel",
+      "name": "Noticias Repretel",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "CR:Quince UCR",
+      "name": "Quince UCR",
+      "country": "CR",
+      "logo_url": null,
+      "youtube_channel_id": "UCz61I8JBXYffLDFy3pQuwQA",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:Telemetro",
+      "name": "Telemetro",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:Nex TV",
+      "name": "Nex TV",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://video.ejeserver.com/live/nextv.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PA:ECO TV",
+      "name": "ECO TV",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UCxRe7S1jh5j73maMfrJmDFg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:TVN Noticias",
+      "name": "TVN Noticias",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:TVN Panamá",
+      "name": "TVN Panamá",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UCYMbMvWq4RvJ9QysJqpAuew",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:TVMAX",
+      "name": "TVMAX",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UC1ESp-VpmbrmKHmQIu_NOMQ",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PA:SERTV",
+      "name": "SERTV",
+      "country": "PA",
+      "logo_url": null,
+      "youtube_channel_id": "UCIDGxZUVJQUJsrbKV-lzhTw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PT:Euronews Português",
+      "name": "Euronews Português",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": "UCUmEPYxmnyQDeRUcFkslmQw",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "PT:ARTV",
+      "name": "ARTV",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AO:KK TV",
+      "name": "KK TV",
+      "country": "AO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AO:Muzangala TV",
+      "name": "Muzangala TV",
+      "country": "AO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AO:TV Girassol",
+      "name": "TV Girassol",
+      "country": "AO",
+      "logo_url": null,
+      "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "MZ:TVM",
+      "name": "TVM",
+      "country": "MZ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "MZ:EcoTV",
+      "name": "EcoTV",
+      "country": "MZ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming.ecotv.co.mz/hls/index.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "MZ:TV Maná",
+      "name": "TV Maná",
+      "country": "MZ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CV:TV Cidade",
+      "name": "TV Cidade",
+      "country": "CV",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "GQ:SolTV",
+      "name": "SolTV",
+      "country": "GQ",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://stream.solmediaeg.com/soltv/soltv.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP Mundo",
+      "name": "RTP Mundo",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP África",
+      "name": "RTP África",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP1",
+      "name": "RTP1",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP2",
+      "name": "RTP2",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP Memória",
+      "name": "RTP Memória",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP Açores",
+      "name": "RTP Açores",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:RTP Madeira",
+      "name": "RTP Madeira",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "PT:Porto Canal",
+      "name": "Porto Canal",
+      "country": "PT",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://streamer-a01.videos.sapo.pt/live/portocanal/playlist.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "AO:TV Zimbo",
+      "name": "TV Zimbo",
+      "country": "AO",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8"
       ],
       "live_only": true
     }
