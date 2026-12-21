@@ -28,6 +28,7 @@ backlog is diagnosable from the workflow log instead of guesswork.
 import json
 import os
 import re
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -134,27 +135,26 @@ def parse_live_page(final_url, html):
             return match.group(1)
     return None
 
-def discover_live_id(channel_id):
-    """Current live candidate from the public /live page, or None.
+def _page_diag(final_url, html):
+    """Why a /live page named no live: consent/bot wall vs not live.
 
-    No API key and no search quota. Any failure (consent wall,
-    anti-bot, timeout, channel not live) returns None and the caller
-    falls back to the budgeted search, so this route can only add
-    discoveries, never remove one the search would have made.
+    From a datacenter IP (GitHub Actions) the mobile page can land
+    on the consent wall or the anti-bot check, whose markup names
+    no live at all. Recording that as a plain page_none made the
+    2026-12-21 night backlog undiagnosable: the VM probe named a
+    candidate for 51 of 89 Mundo 2 channels, Actions kept yielding
+    page_none+search_unavailable and +1 live per cycle.
     """
-    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id or ""):
-        return None
-    # Mobile /live page, not desktop: measured 2026-12-21 night on
-    # the 89 Mundo 2 channels, mobile named a candidate for 50 and
-    # desktop for 46 -- and several desktop candidates were another
-    # channel's live picked from the recommendations (see
-    # parse_live_page). The mobile page is also half the size
-    # (~0.65 MB vs ~1.35 MB), carries only the main videoId, and
-    # canonicalizes to the watch URL exactly when the channel is
-    # live. In GitHub Actions the desktop probe yielded 28
-    # page_none + 12 page_ineligible out of ~41 probed and only
-    # 2 new lives; the anchors above are what the mobile page
-    # actually serves.
+    url = (final_url or "").lower()
+    text = (html or "").lower()
+    if "consent" in url or "before you continue" in text:
+        return "page_consent"
+    if ("unusual traffic" in text or "not a robot" in text
+            or "captcha" in text):
+        return "page_bot"
+    return "page_no_anchor"
+
+def _mobile_live_candidate(channel_id):
     request = urllib.request.Request(
         "https://m.youtube.com/channel/" + channel_id
         + "/live?hl=pt-BR&gl=BR",
@@ -163,21 +163,94 @@ def discover_live_id(channel_id):
                                "like Gecko) Chrome/126.0 Mobile "
                                "Safari/537.36",
                  "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5",
-                 # Pre-accepted consent cookies: from a datacenter IP
-                 # (GitHub Actions) the bare request can land on the
-                 # consent wall, whose markup names no live at all and
-                 # silently reads as "channel not live".
                  "Cookie": "CONSENT=YES+cb.20240101-00-p0.en+FX+1; "
                            "SOCS=CAI"})
     try:
         with urllib.request.urlopen(request, timeout=8) as response:
             html = response.read(2_000_000).decode("utf-8", "ignore")
-            return parse_live_page(response.geturl(), html)
+            found = parse_live_page(response.geturl(), html)
+            if found:
+                return [found], "mobile_live"
+            return [], _page_diag(response.geturl(), html)
+    except urllib.error.HTTPError as error:
+        return [], "page_http_%d" % error.code
     except (OSError, ValueError):
-        return None
+        return [], "page_error"
+
+def parse_innertube_live(text):
+    """Live video ids named by a channel browse response.
+
+    Only lockups carrying the live thumbnail badge count; the
+    badge's animationActivationTargetId is the video id. Measured
+    2026-12-21 night on the 89 Mundo 2 channels: 28 channels
+    named a live this way (several with 2-3 simultaneous lives,
+    all returned so the Data API batch can choose the longest
+    on air). A bare videoId in the browse payload is a VOD or a
+    recommendation and never counts.
+    """
+    ids = re.findall(
+        r'"badgeStyle":"THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",'
+        r'"animationActivationTargetId":"(' + _VIDEO_ID + r')"',
+        text or "")
+    return list(dict.fromkeys(ids))
+
+def _innertube_candidates(channel_id):
+    body = json.dumps({"context": {"client": {
+        "clientName": "WEB", "clientVersion": "2.20240101.00.00",
+        "hl": "pt-BR", "gl": "BR"}}, "browseId": channel_id}).encode()
+    request = urllib.request.Request(
+        "https://www.youtube.com/youtubei/v1/browse?prettyPrint=false",
+        headers={"Content-Type": "application/json",
+                 "User-Agent": "Mozilla/5.0"}, data=body)
+    try:
+        with urllib.request.urlopen(request, timeout=10) as response:
+            text = response.read(4_000_000).decode("utf-8", "ignore")
+            ids = parse_innertube_live(text)
+            if ids:
+                return ids, "innertube_live"
+            return [], _page_diag(response.geturl(), text).replace(
+                "page_", "innertube_").replace(
+                "innertube_no_anchor", "innertube_none")
+    except urllib.error.HTTPError as error:
+        return [], "innertube_http_%d" % error.code
+    except (OSError, ValueError):
+        return [], "innertube_error"
+
+def discover_candidates(channel_id):
+    """Current live candidates without search quota, plus diagnosis.
+
+    Two independent no-quota routes: the mobile /live page first
+    (51/89 Mundo 2 candidates measured on the VM, half the size
+    of desktop, canonical = watch URL exactly when live), then
+    the InnerTube channel browse live badges (28/89, including
+    simultaneous lives the /live page cannot name). In GitHub
+    Actions the mobile page alone kept returning page_none for
+    channels the VM probe resolved, so a single route is a
+    single point of failure against the datacenter-IP walls;
+    the second route only runs when the first names nothing.
+    Candidates are never trusted: the caller verifies them in
+    one batched videos.list call before publishing. RSS/uploads
+    feeds are NOT a route: measured 2026-12-21, the channel feed
+    named the ongoing live for only 2 of 19 known lives -- an
+    ongoing live enters the uploads feed only after it ends.
+    """
+    if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id or ""):
+        return [], "identity_pending"
+    ids, diag = _mobile_live_candidate(channel_id)
+    if ids:
+        return ids, diag
+    more, diag2 = _innertube_candidates(channel_id)
+    if more:
+        return more, diag + "+" + diag2
+    return [], diag + "+" + diag2
+
+def discover_live_id(channel_id):
+    ids, _ = discover_candidates(channel_id)
+    return ids[0] if ids else None
 
 def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
-            allow_search=True, allow_discovery=True):
+            allow_search=True, allow_discovery=True,
+            prefetched_candidates=None, discovery_diag=None):
     """Return a player instruction; caller handles retries and player errors.
 
     Only the search branch spends daily search budget. The result reports
@@ -203,39 +276,36 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
         if hinted:
             return {"state": "switch", "video_id": hinted,
                     "source": "validated_hint", "reason": "hint"}
-        if allow_discovery:
-            candidate = discover_live_id(y["channel_id"])
-            if candidate and candidate not in excluded_ids:
-                videos = inspect([candidate])
-                found = choose(videos, channel)
-                if found:
-                    return {"state": "switch" if previous != found else "playing",
-                            "video_id": found, "source": "live_page",
-                            "searches_used": 0, "reason": "page_live"}
-                if videos:
-                    why = ineligibility_reason(videos[0], y["channel_id"])
-                    if why is None:
-                        # Eligible live rejected only by a title rule
-                        # (required/excluded sibling live).
-                        why = "title_rule"
-                    reason = "page_ineligible:" + why
-                    if why in ("region_blocked", "not_public",
-                               "title_rule"):
-                        # The channel's own current live cannot play
-                        # here; a search would spend the scarce daily
-                        # bucket to rediscover that same live. On
-                        # 2026-12-21 the head of the Mundo 2 queue
-                        # burned the whole waiting search cap this
-                        # way and the tail (incl. BR 24/7 channels)
-                        # never got a search at all. Wait for the
-                        # next program instead.
-                        return {"state": "waiting", "retry_seconds": 3600,
-                                "searches_used": 0, "reason": reason}
-                    # ended/not_started/not_live/wrong_channel: another
-                    # live may be on air, so the search fallback below
-                    # is still worth its quota.
-                else:
-                    reason = "page_candidate_missing"
+        candidates = []
+        if prefetched_candidates is not None:
+            # refresh_many() probed every due waiting channel in
+            # parallel before this loop; probing again here would
+            # double the requests and re-serialize the backlog.
+            candidates = [i for i in prefetched_candidates
+                          if i not in excluded_ids]
+            reason = discovery_diag or "page_none"
+        elif allow_discovery:
+            found_ids, reason = discover_candidates(y["channel_id"])
+            candidates = [i for i in found_ids
+                          if i not in excluded_ids]
+        if candidates:
+            videos = inspect(candidates[:50])
+            found = choose(videos, channel)
+            if found:
+                return {"state": "switch" if previous != found else "playing",
+                        "video_id": found, "source": "live_page",
+                        "searches_used": 0, "reason": "page_live"}
+            if videos:
+                why = ineligibility_reason(videos[0], y["channel_id"])
+                if why is None:
+                    why = "title_rule"
+                reason = "page_ineligible:" + why
+                if why in ("region_blocked", "not_public",
+                           "title_rule"):
+                    return {"state": "waiting", "retry_seconds": 3600,
+                            "searches_used": 0, "reason": reason}
+            else:
+                reason = "page_candidate_missing"
         if not allow_search:
             # Transient (daily cap or per-cycle pacing): retry soon so
             # the page probe runs again next cycles instead of the

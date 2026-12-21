@@ -3,12 +3,12 @@ import json
 import time
 import os
 from pathlib import Path
-from youtube_resolver import choose, inspect, resolve
+from youtube_resolver import choose, discover_candidates, inspect, resolve
 
 class LiveCache:
     def __init__(self, path="reports/youtube-cache.json", interval=86400,
                  daily_search_limit=70, waiting_search_limit=None,
-                 discovery_limit=40, waiting_searches_per_cycle=15):
+                 discovery_limit=120, waiting_searches_per_cycle=15):
         self.path = Path(path)
         self.interval = interval
         self.limit = daily_search_limit
@@ -17,13 +17,19 @@ class LiveCache:
         # ended (program switch), which is the search that must not fail.
         self.waiting_limit = (daily_search_limit if waiting_search_limit is None
                               else waiting_search_limit)
-        # /live page probes per refresh_many() cycle. Discovery spends
-        # no search quota, but probing every waiting channel in one
-        # burst (89 new Mundo 2 channels on 2026-12-21) would hammer
-        # YouTube from one IP and invite the anti-bot wall; the rest
-        # defer to the next cycle (~5 minutes), oldest-probed first,
-        # so the whole backlog clears in a few cycles instead of
-        # starving behind a fixed catalog order.
+        # Discovery probes per refresh_many() cycle. The old cap of
+        # 40 sequential probes never cleared the Mundo 2 backlog:
+        # 87 waiting, 39-46 probe_deferred every cycle, +1 live per
+        # cycle on 2026-12-21 night, because each probed channel
+        # then slept 600-3600s while the deferred tail rotated in
+        # -- probing was rationed but discovery yield per probe in
+        # Actions was near zero. Probes now run in parallel (8 at
+        # a time) for every due waiting channel in one cycle, so
+        # the cap only guards a catalog far larger than today's
+        # 107 approved channels; the wall-clock deadline below is
+        # the real bound. A channel that fails discovery retries
+        # in 600s+, so the burst repeats at most a few times an
+        # hour, not every cycle for the same channel.
         self.discovery_limit = discovery_limit
         # Waiting-channel searches per refresh_many() cycle. Without
         # pacing, the head of a big waiting queue burns the whole
@@ -44,7 +50,8 @@ class LiveCache:
         tmp.write_text(json.dumps(self.data, indent=2))
         os.replace(tmp, self.path)
 
-    def refresh(self, channel, ended_video=None, candidate_ids=()):
+    def refresh(self, channel, ended_video=None, candidate_ids=(),
+                prefetched_candidates=None, discovery_diag=None):
         now = time.time()
         # Two catalog entries may share one channel_id (Gaules / Gaules 1,
         # simultaneous lives of the same official channel); cache_key keeps
@@ -176,7 +183,9 @@ class LiveCache:
         result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
                          excluded_ids=[old["ended_video"]] if old.get("ended_video") else [],
                          allow_search=self.data["attempts"] < search_cap
-                         and not paced)
+                         and not paced,
+                         prefetched_candidates=prefetched_candidates,
+                         discovery_diag=discovery_diag)
         searches_used = result.pop("searches_used", 0)
         if searches_used:
             self.data["attempts"] += searches_used
@@ -294,6 +303,39 @@ class LiveCache:
                     stamp if isinstance(stamp, (int, float)) else 0,
                     searched if isinstance(searched, (int, float)) else 0,
                     index)
+        # Parallel discovery prefetch: every due waiting channel is
+        # probed in this cycle (8 concurrent, oldest first), so a
+        # backlog clears in one cycle instead of rotating 40 at a
+        # time while probed channels sleep. Candidates are verified
+        # by the Data API inside refresh()/resolve() as before.
+        prefetched = {}
+        due_waiting = []
+        for index, channel in sorted(enumerate(channels), key=order):
+            y = channel.get("youtube", {})
+            key = y.get("cache_key") or y.get("channel_id")
+            if not key or key in handled or not y.get("identity_verified"):
+                continue
+            old = self.data["channels"].get(key, {})
+            if old.get("state") in ("playing", "switch") or old.get("ended_video"):
+                continue
+            stale_wait = (not old.get("video_id")
+                          and (not isinstance(old.get("last_discovery_at"),
+                                              (int, float))
+                               or not old.get("reason")))
+            if now < old.get("next_check", 0) and not stale_wait:
+                continue
+            due_waiting.append((key, y["channel_id"]))
+        if due_waiting:
+            from concurrent.futures import ThreadPoolExecutor
+            batch = due_waiting[:self.discovery_limit]
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                futures = {key: pool.submit(discover_candidates, cid)
+                           for key, cid in batch}
+                for key, future in futures.items():
+                    try:
+                        prefetched[key] = future.result(timeout=180)
+                    except Exception:
+                        prefetched[key] = ([], "discovery_timeout")
         results = [None] * len(channels)
         self._waiting_searches_cycle = 0
         self._discovery_budget = self.discovery_limit
@@ -304,8 +346,15 @@ class LiveCache:
             for index, channel in sorted(enumerate(channels), key=order):
                 y = channel.get("youtube", {})
                 key = y.get("cache_key") or y.get("channel_id")
-                results[index] = (handled[key] if key in handled
-                                  else self.refresh(channel))
+                if key in handled:
+                    results[index] = handled[key]
+                elif key in prefetched:
+                    ids, diag = prefetched[key]
+                    results[index] = self.refresh(
+                        channel, prefetched_candidates=ids,
+                        discovery_diag=diag)
+                else:
+                    results[index] = self.refresh(channel)
         finally:
             self._waiting_searches_cycle = None
             self._discovery_budget = None

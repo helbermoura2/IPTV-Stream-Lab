@@ -129,3 +129,22 @@ aqui que a troca acontece sem o usuário fazer nada.
   em 63 já tinham passado do teto antigo de aguardando (60) e a
   busca estava indisponível por desenho. `probe_deferred` retenta
   em 240s para entrar no ciclo seguinte (~5 min), não em 600s.
+
+- Descoberta sem cota tem **duas rotas independentes** e sonda o
+  backlog inteiro num ciclo só: página mobile `/live` primeiro e,
+  quando ela não nomeia nada, os badges ao vivo do browse
+  InnerTube do canal (candidatos verificados em lote pelo
+  `videos.list`). Em 2026-12-21 à noite, mesmo com a página mobile
+  (PR #21), o Mundo 2 ficou em 5–6 lives com 39 `probe_deferred`
+  e +1 live por ciclo: o orçamento de 40 sondagens sequenciais
+  rotacionava a cauda enquanto os sondados dormiam 600–3600s, e
+  no Actions a página mobile devolvia `page_none` para canais que
+  a sonda da VM resolvia (51/89 candidatos na VM; InnerTube
+  nomeou 28/89, com lives simultâneas). Sondagem agora é paralela
+  (8 por vez) para todo canal aguardando devido, teto 120/ciclo
+  como guarda, e o motivo distingue parede de consentimento/bot
+  (`page_consent`/`page_bot`/`page_http_*`) de canal sem live
+  (`page_no_anchor+innertube_none`). RSS/uploads **não** é rota:
+  medido na mesma noite, o feed do canal nomeava a live em curso
+  em só 2 de 19 lives conhecidas — live em andamento só entra no
+  feed depois que acaba.
