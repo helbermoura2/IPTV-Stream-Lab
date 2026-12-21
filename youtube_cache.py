@@ -3,7 +3,7 @@ import json
 import time
 import os
 from pathlib import Path
-from youtube_resolver import resolve
+from youtube_resolver import choose, inspect, resolve
 
 class LiveCache:
     def __init__(self, path="reports/youtube-cache.json", interval=86400,
@@ -47,9 +47,10 @@ class LiveCache:
         # for slow callers), so a live that ended at a program switch is
         # detected within one cycle instead of up to an hour later.
         # Revalidation of a known live uses videos.list (1 quota unit),
-        # not search, so a 10-minute publish stays cheap: 18 approved
-        # channels revalidated every 10 minutes cost at most
-        # 18 * 144 = 2592 of the 10000 daily units for non-search calls.
+        # not search. refresh_many() batches up to 50 known video ids per
+        # videos.list call, so even 107 approved channels (2026-12-21
+        # expansion) revalidated every 10 minutes cost at most
+        # 3 * 144 = 432 of the 10000 daily units for non-search calls.
         active = old.get("state") in ("playing", "switch")
         verified = old.get("verified_at", 0)
         if active and (not isinstance(verified, (int, float))
@@ -112,3 +113,60 @@ class LiveCache:
         self.save()
         return result
 
+
+
+    def refresh_many(self, channels):
+        """Refresh many channels, batching known-live revalidation.
+
+        videos.list accepts up to 50 ids per call for 1 quota unit, so
+        revalidating every playing channel individually would waste the
+        non-search pool once the catalog passes ~69 YouTube channels
+        (69 * 144 cycles > 10000/day). Due active channels are inspected
+        in batches of 50; one still eligible only gets a fresh
+        verified_at. Anything else (ended live, waiting channel, new
+        channel) goes through refresh(), so search budgeting and the
+        program-switch reserve behave exactly as before.
+        """
+        now = time.time()
+        due = []
+        for channel in channels:
+            y = channel.get("youtube", {})
+            key = y.get("cache_key") or y.get("channel_id")
+            old = self.data["channels"].get(key, {}) if key else {}
+            verified = old.get("verified_at", 0)
+            if (old.get("state") in ("playing", "switch") and old.get("video_id")
+                    and isinstance(verified, (int, float))
+                    and now - verified >= min(self.interval, 1800)):
+                due.append((channel, key, old))
+        handled = {}
+        if due:
+            try:
+                videos = {}
+                ids = [old["video_id"] for _, _, old in due]
+                for start in range(0, len(ids), 50):
+                    for video in inspect(ids[start:start + 50]):
+                        videos[video.get("id")] = video
+            except (OSError, ValueError, KeyError):
+                # API error: keep known lives and their verified_at (the
+                # exporter drops them after 1h if this persists) instead
+                # of falling back to one call per channel during an outage.
+                videos = None
+            if videos is not None:
+                for channel, key, old in due:
+                    video = videos.get(old["video_id"])
+                    if video and choose([video], channel) == old["video_id"]:
+                        old["verified_at"] = now
+                        old["next_check"] = now + min(self.interval, 3600)
+                        self.data["channels"][key] = old
+                        handled[key] = old
+                if handled:
+                    self.save()
+            else:
+                for channel, key, old in due:
+                    handled[key] = old
+        results = []
+        for channel in channels:
+            y = channel.get("youtube", {})
+            key = y.get("cache_key") or y.get("channel_id")
+            results.append(handled[key] if key in handled else self.refresh(channel))
+        return results
