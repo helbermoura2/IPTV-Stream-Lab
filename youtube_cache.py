@@ -7,7 +7,8 @@ from youtube_resolver import choose, inspect, resolve
 
 class LiveCache:
     def __init__(self, path="reports/youtube-cache.json", interval=86400,
-                 daily_search_limit=70, waiting_search_limit=None):
+                 daily_search_limit=70, waiting_search_limit=None,
+                 discovery_limit=40):
         self.path = Path(path)
         self.interval = interval
         self.limit = daily_search_limit
@@ -16,6 +17,16 @@ class LiveCache:
         # ended (program switch), which is the search that must not fail.
         self.waiting_limit = (daily_search_limit if waiting_search_limit is None
                               else waiting_search_limit)
+        # /live page probes per refresh_many() cycle. Discovery spends
+        # no search quota, but probing every waiting channel in one
+        # burst (89 new Mundo 2 channels on 2026-12-21) would hammer
+        # YouTube from one IP and invite the anti-bot wall; the rest
+        # defer to the next cycle (~5 minutes), oldest-probed first,
+        # so the whole backlog clears in a few cycles instead of
+        # starving behind a fixed catalog order.
+        self.discovery_limit = discovery_limit
+        self._discovery_budget = None
+        self._discovery_deadline = None
         self.data = json.loads(self.path.read_text()) if self.path.exists() else {"channels": {}, "day": "", "attempts": 0}
 
     def save(self):
@@ -84,6 +95,29 @@ class LiveCache:
         # early in the UTC day and leave a later switch with no search
         # (the 2026-12-12 empty-snapshot failure mode).
         priority = active or bool(old.get("ended_video"))
+        # Pace /live probes inside a refresh_many() cycle (see
+        # discovery_limit). A waiting channel past the budget defers
+        # to the next cycle instead of falling through to the search
+        # branch, which would burn the waiting cap in catalog order
+        # again. Priority (program switch) and explicit candidate
+        # hints never defer.
+        if (not priority and not candidate_ids
+                and self._discovery_budget is not None
+                and (self._discovery_budget <= 0
+                     or (self._discovery_deadline is not None
+                         and now > self._discovery_deadline))):
+            result = {"state": "waiting",
+                      "retry_seconds": min(self.interval, 600)}
+            if old.get("ended_video"):
+                result["ended_video"] = old["ended_video"]
+            if old.get("last_discovery_at") is not None:
+                result["last_discovery_at"] = old["last_discovery_at"]
+            result["next_check"] = now + result["retry_seconds"]
+            self.data["channels"][key] = result
+            self.save()
+            return result
+        if self._discovery_budget is not None and not priority:
+            self._discovery_budget -= 1
         search_cap = self.limit if priority else self.waiting_limit
         result = resolve(channel, old.get("video_id"), candidate_ids=candidate_ids,
                          excluded_ids=[old["ended_video"]] if old.get("ended_video") else [],
@@ -91,7 +125,17 @@ class LiveCache:
         searches_used = result.pop("searches_used", 0)
         if searches_used:
             self.data["attempts"] += searches_used
+            result["last_search_at"] = now
             self.save()
+        # Rotation stamps: refresh_many() probes the channel waiting
+        # longest since its last discovery first, so no channel can
+        # starve at the tail of the catalog order (the 2026-12-21
+        # Mundo 2 backlog). A playing channel keeps its stamp; only
+        # a discovery attempt moves it.
+        if not active or old.get("ended_video"):
+            result["last_discovery_at"] = now
+        elif old.get("last_discovery_at") is not None:
+            result["last_discovery_at"] = old["last_discovery_at"]
         if old.get("ended_video") and result["state"] not in ("playing", "switch"):
             result["ended_video"] = old["ended_video"]
         if result["state"] in ("playing", "switch") and result.get("video_id"):
@@ -102,6 +146,9 @@ class LiveCache:
             # cannot be revalidated, and recovery needs no search.
             result = {"state": old["state"], "video_id": old["video_id"],
                       "verified_at": old.get("verified_at"), "retry_seconds": 900}
+            for stamp in ("last_discovery_at", "last_search_at"):
+                if old.get(stamp) is not None:
+                    result[stamp] = old[stamp]
             if result["verified_at"] is None:
                 result.pop("verified_at")
         else:
@@ -139,6 +186,9 @@ class LiveCache:
                     and now - verified >= min(self.interval, 1800)):
                 due.append((channel, key, old))
         handled = {}
+        # handled is keyed by cache key, but two entries may share a
+        # channel_id with distinct cache_keys; results below are
+        # assembled per channel, so keying by cache key is exact.
         if due:
             try:
                 videos = {}
@@ -164,9 +214,34 @@ class LiveCache:
             else:
                 for channel, key, old in due:
                     handled[key] = old
-        results = []
-        for channel in channels:
+        # Process the rest oldest-discovery first (never probed =
+        # oldest), program switches ahead of plain waiting, so both
+        # the probe budget and any search fallback rotate fairly
+        # instead of always serving the head of the catalog. Results
+        # stay aligned with the input order.
+        def order(item):
+            index, channel = item
             y = channel.get("youtube", {})
             key = y.get("cache_key") or y.get("channel_id")
-            results.append(handled[key] if key in handled else self.refresh(channel))
+            old = self.data["channels"].get(key, {}) if key else {}
+            priority = (old.get("state") in ("playing", "switch")
+                        or bool(old.get("ended_video")))
+            stamp = old.get("last_discovery_at")
+            return (0 if priority else 1,
+                    stamp if isinstance(stamp, (int, float)) else 0,
+                    index)
+        results = [None] * len(channels)
+        self._discovery_budget = self.discovery_limit
+        # Wall-clock guard so a cycle of slow page probes cannot eat
+        # the workflow timeout; the rest defer to the next cycle.
+        self._discovery_deadline = now + 240
+        try:
+            for index, channel in sorted(enumerate(channels), key=order):
+                y = channel.get("youtube", {})
+                key = y.get("cache_key") or y.get("channel_id")
+                results[index] = (handled[key] if key in handled
+                                  else self.refresh(channel))
+        finally:
+            self._discovery_budget = None
+            self._discovery_deadline = None
         return results

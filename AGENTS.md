@@ -49,6 +49,17 @@ aqui que a troca acontece sem o usuário fazer nada.
   troca de programa, e canal sem live conhecida tem teto próprio para
   não queimar a cota do dia e deixar a troca sem busca. Não afrouxar
   esses tetos sem refazer a conta da cota.
+- Descoberta de live sem `video_id` conhecido lê primeiro a página
+  pública `/live` do canal (sem cota de busca) e só publica o
+  candidato depois de verificado pelo Data API (`videos.list` +
+  elegibilidade); busca é reserva. Sondagem tem orçamento por ciclo
+  e rotação pelo canal há mais tempo sem sondagem — ordem fixa de
+  catálogo nunca pode deixar a cauda faminta (2026-12-21: os 89
+  canais novos do Mundo 2 ficaram o dia todo em "aguardando live
+  verificada" porque o teto de busca já tinha sido gasto pelos
+  canais antigos aguardando). Conta vigente refeita nessa data:
+  bucket de busca 100/dia, teto interno 85, aguardando 60, reserva
+  de 25 para troca de programa.
 - Alerta de snapshot velho: avisar uma vez por episódio se ficar vazio
   ou velho demais, conferindo direto antes de alertar.
 

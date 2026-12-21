@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from youtube_resolver import resolve, eligible, choose
+from youtube_resolver import resolve, eligible, choose, parse_live_page
 from playback_policy import select_playback
 
 CHANNEL = {"youtube":{"channel_id":"official","identity_verified":True},"sources":[]}
@@ -27,6 +27,44 @@ class RecoveryTests(unittest.TestCase):
         inspect.return_value=[video(NEW)]
         self.assertEqual(resolve(CHANNEL,candidate_ids=[NEW])["video_id"],NEW)
         api.assert_not_called()
+    def test_live_page_names_current_live(self):
+        # Live: /live redirects to the watch URL or canonicalizes to it.
+        self.assertEqual(parse_live_page(
+            "https://www.youtube.com/watch?v=" + NEW, ""), NEW)
+        self.assertEqual(parse_live_page(
+            "https://www.youtube.com/channel/official/live",
+            '<link rel="canonical" href="https://www.youtube.com/watch?v=' + NEW + '">'), NEW)
+        self.assertEqual(parse_live_page(
+            "https://www.youtube.com/channel/official/live",
+            '{"videoId":"' + NEW + '","isLive":true}'), NEW)
+        # Not live: canonical stays on the channel and a VOD videoId
+        # in the markup is not a candidate.
+        self.assertIsNone(parse_live_page(
+            "https://www.youtube.com/channel/official/streams",
+            '<link rel="canonical" href="https://www.youtube.com/channel/official/streams">'
+            '{"videoId":"' + OLD + '","isLiveContent":true}'))
+    @patch("youtube_resolver.discover_live_id", return_value=NEW)
+    @patch("youtube_resolver.inspect")
+    @patch("youtube_resolver.api")
+    def test_discovery_avoids_search(self, api, inspect, discover):
+        # The 2026-12-21 Mundo 2 backlog: discovery must not spend
+        # the search bucket, and the page candidate is verified
+        # through the Data API before it is published.
+        inspect.side_effect=lambda ids:[video(i) for i in ids]
+        result=resolve(CHANNEL)
+        self.assertEqual(result["video_id"],NEW)
+        self.assertEqual(result["source"],"live_page")
+        self.assertEqual(result["searches_used"],0)
+        api.assert_not_called()
+    @patch("youtube_resolver.discover_live_id", return_value=OLD)
+    @patch("youtube_resolver.inspect")
+    @patch("youtube_resolver.api")
+    def test_ineligible_discovery_falls_back_to_search(self, api, inspect, discover):
+        inspect.side_effect=lambda ids:[video(i, ended=(i==OLD)) for i in ids]
+        api.return_value={"items":[{"id":{"videoId":NEW}}]}
+        result=resolve(CHANNEL)
+        self.assertEqual(result["video_id"],NEW)
+        self.assertEqual(result["searches_used"],1)
     def test_fallback(self):
         url="https://example.org/live.m3u8"
         channel={**CHANNEL,"sources":[{"url":url,"authorized":True,"distribution_status":"approved"}]}

@@ -163,6 +163,40 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertTrue(all(r["verified_at"] == 200600 for r in results))
         self.assertEqual(cache.data["attempts"], 0)
 
+    @patch("youtube_cache.time.time", return_value=204000)
+    @patch("youtube_cache.resolve",
+           return_value={"state": "waiting", "retry_seconds": 3600,
+                         "searches_used": 0})
+    def test_refresh_many_rotates_oldest_waiting_first(self, resolver, clock):
+        # 2026-12-21 Mundo 2 backlog regression: with a probe budget
+        # smaller than the waiting set, the channels waiting longest
+        # since their last discovery go first and the rest defer one
+        # cycle (600s), instead of the catalog head always winning
+        # and the tail starving in "aguardando live verificada".
+        cache = LiveCache(path=str(Path(self.tmp.name) / "cachefair.json"),
+                          interval=600, daily_search_limit=85,
+                          waiting_search_limit=60, discovery_limit=2)
+        channels = []
+        stamps = [3000, 1000, 2000]
+        for i, stamp in enumerate(stamps):
+            cid = "UC" + str(i).rjust(22, "0")
+            channels.append({"youtube": {"channel_id": cid}})
+            cache.data["channels"][cid] = {
+                "state": "waiting", "next_check": 0,
+                "last_discovery_at": stamp}
+        results = cache.refresh_many(channels)
+        probed = [call.args[0]["youtube"]["channel_id"]
+                  for call in resolver.call_args_list]
+        self.assertEqual(probed, [channels[1]["youtube"]["channel_id"],
+                                  channels[2]["youtube"]["channel_id"]])
+        # Results stay aligned with the input; the deferred channel
+        # retries next cycle and keeps its old stamp, so it is first
+        # in line then.
+        self.assertEqual(results[0]["next_check"], 204600)
+        self.assertEqual(results[0]["last_discovery_at"], 3000)
+        self.assertEqual(results[1]["last_discovery_at"], 204000)
+        self.assertEqual(results[2]["last_discovery_at"], 204000)
+
 if __name__ == "__main__":
     unittest.main()
 
