@@ -127,6 +127,30 @@ class CatalogContractTest(unittest.TestCase):
             self.assertLessEqual(len(identity), 160)
             self.assertIn(":", identity)
 
+    def test_mundo2_collection_travels_only_when_marked(self):
+        # Mundo 2 (2026-12-21): a marca da lista separada viaja
+        # no catálogo exportado só nos canais marcados, e valor
+        # desconhecido é recusado em vez de entrar em silêncio.
+        marked = {"name": "Canal 26", "country": "AR",
+                  "collection": "mundo-2"}
+        plain = {"name": "TN", "country": "AR"}
+        entries = build([marked, plain])["channels"]
+        self.assertEqual(entries[0]["collection"], "mundo-2")
+        self.assertNotIn("collection", entries[1])
+        with self.assertRaises(ValueError):
+            build([{**plain, "collection": "outra-lista"}])
+        # No catálogo real, exatamente os canais marcados em
+        # channels.json saem marcados no exportado.
+        exported = build(self.channels)["channels"]
+        self.assertEqual(
+            [e["id"] for e in exported if e.get("collection")],
+            [c["country"] + ":" + c["name"] for c in self.channels
+             if c.get("collection") == "mundo-2"])
+        self.assertTrue(all(
+            e["collection"] == "mundo-2"
+            for e in exported if e.get("collection")))
+
+
 
 if __name__ == "__main__":
     unittest.main()
