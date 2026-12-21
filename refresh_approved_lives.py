@@ -21,17 +21,24 @@ def main():
     # hourly = ~2280 units/day worst case, still inside the pool),
     # paced at 40 probes/cycle, oldest-waiting first. Search is only
     # the fallback when the page names no eligible live.
-    # Quota account redone 2026-12-21 (the old 70/40 caps starved
-    # the 89 new Mundo 2 channels: the 40 waiting searches were
-    # already spent by old waiting channels retrying hourly before
-    # the expansion landed, and zero new lives were verified all
-    # day): search bucket is 100 calls/day; internal limit 85 keeps
-    # a 15-call margin, waiting channels may use 60, and 25 stay
-    # reserved for program switches of channels that were playing
-    # (which also get the /live probe first, so the reserve is a
-    # second line, not the only one).
-    cache = LiveCache(interval=600, daily_search_limit=85,
-                      waiting_search_limit=60)
+    # Quota account redone 2026-12-21 night with the log as
+    # evidence (waiting 87, probe_deferred 46,
+    # page_none+search_unavailable 28,
+    # page_ineligible+search_unavailable 12, search attempts 63,
+    # Mundo 2 lives only 5 -> 7): the search bucket is 100
+    # search.list calls/day resetting at midnight Pacific Time
+    # (Google quota calculator), and the cache now counts attempts
+    # on the Pacific date. Attempts 63 had already passed the
+    # waiting cap of 60, so every waiting channel's search was
+    # unavailable by design while 22 calls sat in the program-switch
+    # reserve. Program switches also probe the /live page first, so
+    # the reserve is a second line: internal limit 90 (10-call
+    # margin under the bucket), waiting channels may use 65, and 25
+    # stay reserved. With the mobile /live probe naming a candidate
+    # for ~50 of the 89 Mundo 2 channels, search demand is the
+    # page-none tail, not the whole backlog.
+    cache = LiveCache(interval=600, daily_search_limit=90,
+                      waiting_search_limit=65)
     approved = [c for c in channels if
                 c.get("youtube", {}).get("identity_verified") is True
                 and c["youtube"].get("official_review_status") == "approved"

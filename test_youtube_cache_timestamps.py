@@ -192,7 +192,9 @@ class LiveCacheTimestampTests(unittest.TestCase):
         # Results stay aligned with the input; the deferred channel
         # retries next cycle and keeps its old stamp, so it is first
         # in line then.
-        self.assertEqual(results[0]["next_check"], 204600)
+        # Deferred retry is 240s so the next ~5-min cycle picks
+        # it up (was 600s: 46 deferred/cycle, tail waited 2 cycles).
+        self.assertEqual(results[0]["next_check"], 204240)
         self.assertEqual(results[0]["last_discovery_at"], 3000)
         self.assertEqual(results[1]["last_discovery_at"], 204000)
         self.assertEqual(results[2]["last_discovery_at"], 204000)
@@ -268,7 +270,7 @@ class LiveCacheTimestampTests(unittest.TestCase):
         self.assertEqual(len(deferred), 3)
         for channel in deferred:
             entry = cache.data["channels"][channel["youtube"]["channel_id"]]
-            self.assertEqual(entry["next_check"], 204600)
+            self.assertEqual(entry["next_check"], 204240)
         # Next cycle the deferred legacy entries probe despite the
         # deferral next_check, because they still have no stamp.
         cache.refresh_many(channels)

@@ -107,13 +107,18 @@ _VIDEO_ID = r"[A-Za-z0-9_-]{11}"
 def parse_live_page(final_url, html):
     """Video id named by a channel /live page, or None.
 
-    When the channel is live the page redirects to the watch URL or
-    canonicalizes to it; when it is not, the canonical stays on the
-    channel/streams page and any videoId in the markup belongs to a
-    VOD or a recommendation, so only a watch canonical/og:url, a
-    watch final URL, or a videoId sitting next to an explicit
-    "isLive":true counts as a candidate. The caller still verifies
-    the candidate through the Data API before publishing it.
+    Only anchors that name the page's own main video count: a watch
+    final URL, a watch canonical/og:url, the currentVideoEndpoint, or
+    the player videoDetails. A bare videoId near "isLive":true does
+    NOT count: the desktop /live page is a full watch page whose
+    recommendations include other channels' lives, and that heuristic
+    returned another channel's live on 2026-12-21 (Azteca Noticias
+    resolved to El Tiempo's live, Multimedios to Milenio's), which
+    then failed eligibility as wrong_channel and burned the search
+    fallback. The mobile /live page canonicalizes to the watch URL
+    when live and to the channel page when not, so the canonical
+    alone separates the two. The caller still verifies the candidate
+    through the Data API before publishing it.
     """
     query = urllib.parse.parse_qs(urllib.parse.urlparse(final_url or "").query)
     for value in query.get("v", []):
@@ -121,13 +126,11 @@ def parse_live_page(final_url, html):
             return value
     for pattern in (
             r'<link[^>]+rel="canonical"[^>]+href="https://www\.youtube\.com/watch\?v=(' + _VIDEO_ID + r')"',
-            r'<meta[^>]+property="og:url"[^>]+content="https://www\.youtube\.com/watch\?v=(' + _VIDEO_ID + r')"'):
+            r'<meta[^>]+property="og:url"[^>]+content="https://www\.youtube\.com/watch\?v=(' + _VIDEO_ID + r')"',
+            r'"currentVideoEndpoint":\{.{0,400}?"url":"/watch\?v=(' + _VIDEO_ID + r')"',
+            r'"videoDetails":\{"videoId":"(' + _VIDEO_ID + r')"'):
         match = re.search(pattern, html or "")
         if match:
-            return match.group(1)
-    for match in re.finditer(r'"videoId":"(' + _VIDEO_ID + r')"', html or ""):
-        window = html[max(0, match.start() - 600):match.end() + 600]
-        if '"isLive":true' in window or '"isLiveNow":true' in window:
             return match.group(1)
     return None
 
@@ -141,12 +144,24 @@ def discover_live_id(channel_id):
     """
     if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id or ""):
         return None
+    # Mobile /live page, not desktop: measured 2026-12-21 night on
+    # the 89 Mundo 2 channels, mobile named a candidate for 50 and
+    # desktop for 46 -- and several desktop candidates were another
+    # channel's live picked from the recommendations (see
+    # parse_live_page). The mobile page is also half the size
+    # (~0.65 MB vs ~1.35 MB), carries only the main videoId, and
+    # canonicalizes to the watch URL exactly when the channel is
+    # live. In GitHub Actions the desktop probe yielded 28
+    # page_none + 12 page_ineligible out of ~41 probed and only
+    # 2 new lives; the anchors above are what the mobile page
+    # actually serves.
     request = urllib.request.Request(
-        "https://www.youtube.com/channel/" + channel_id
+        "https://m.youtube.com/channel/" + channel_id
         + "/live?hl=pt-BR&gl=BR",
-        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
-                               "AppleWebKit/537.36 (KHTML, like Gecko) "
-                               "Chrome/126.0 Safari/537.36",
+        headers={"User-Agent": "Mozilla/5.0 (Linux; Android 14; "
+                               "Pixel 8) AppleWebKit/537.36 (KHTML, "
+                               "like Gecko) Chrome/126.0 Mobile "
+                               "Safari/537.36",
                  "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5",
                  # Pre-accepted consent cookies: from a datacenter IP
                  # (GitHub Actions) the bare request can land on the
@@ -156,7 +171,7 @@ def discover_live_id(channel_id):
                            "SOCS=CAI"})
     try:
         with urllib.request.urlopen(request, timeout=8) as response:
-            html = response.read(1_500_000).decode("utf-8", "ignore")
+            html = response.read(2_000_000).decode("utf-8", "ignore")
             return parse_live_page(response.geturl(), html)
     except (OSError, ValueError):
         return None

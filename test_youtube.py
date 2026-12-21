@@ -35,14 +35,29 @@ class RecoveryTests(unittest.TestCase):
             "https://www.youtube.com/channel/official/live",
             '<link rel="canonical" href="https://www.youtube.com/watch?v=' + NEW + '">'), NEW)
         self.assertEqual(parse_live_page(
-            "https://www.youtube.com/channel/official/live",
-            '{"videoId":"' + NEW + '","isLive":true}'), NEW)
+            "https://m.youtube.com/channel/official/live",
+            '{"currentVideoEndpoint":{"clickTrackingParams":"x",'
+            '"commandMetadata":{"webCommandMetadata":'
+            '{"url":"/watch?v=' + NEW + '"}}}}'), NEW)
+        self.assertEqual(parse_live_page(
+            "https://m.youtube.com/channel/official/live",
+            '{"videoDetails":{"videoId":"' + NEW + '","isLive":true}}'),
+            NEW)
         # Not live: canonical stays on the channel and a VOD videoId
         # in the markup is not a candidate.
         self.assertIsNone(parse_live_page(
             "https://www.youtube.com/channel/official/streams",
             '<link rel="canonical" href="https://www.youtube.com/channel/official/streams">'
             '{"videoId":"' + OLD + '","isLiveContent":true}'))
+        # A recommendation's live sitting near "isLive":true is not
+        # the channel's live: on 2026-12-21 this heuristic resolved
+        # Azteca Noticias to El Tiempo's live and Multimedios to
+        # Milenio's, both rejected as wrong_channel after burning
+        # the search fallback.
+        self.assertIsNone(parse_live_page(
+            "https://www.youtube.com/channel/official/live",
+            '<link rel="canonical" href="undefined">'
+            '{"videoId":"' + OLD + '","isLive":true}'))
     @patch("youtube_resolver.discover_live_id", return_value=NEW)
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
