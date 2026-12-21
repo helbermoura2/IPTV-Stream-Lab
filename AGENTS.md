@@ -65,6 +65,21 @@ aqui que a troca acontece sem o usuário fazer nada.
   descoberta mergeou e publicou, mas o snapshot veio com zero lives
   do Mundo 2 porque os 89 canais estavam presos no retry horário
   antigo e a sondagem nunca rodou naquele ciclo.
+- Elegibilidade de live NÃO exige `embeddable`: desde a beta135 o
+  Mosaico toca YouTube pelo motor/página MeeTube, não pelo embed
+  oficial. Em 2026-12-21 à noite, 45 dos 89 canais novos do Mundo 2
+  nomeavam live na página `/live` e só 5 publicaram — a cauda sondada
+  não rendia live verificada (BR 24/7 incluídos), a cabeça da fila
+  queimou o teto diário de busca de aguardando e nenhum motivo era
+  registrado. Regras que saíram daí: todo resultado `waiting` carrega
+  `reason` legível no log do refresh (página sem live, candidato
+  inelegível com o porquê, busca indisponível/nenhuma); candidato da
+  página inelegível por região/título não gasta busca (redescobriria a
+  mesma live); busca de aguardando tem pacing por ciclo além do teto
+  diário, com rotação por última sondagem e última busca, pra cauda
+  receber busca no mesmo dia; falha transitória (teto/pacing) retenta
+  em minutos, não em uma hora. Restrição de região para BR continua
+  valendo: live geo-bloqueada pro Brasil não toca na TV dele.
 - Alerta de snapshot velho: avisar uma vez por episódio se ficar vazio
   ou velho demais, conferindo direto antes de alertar.
 

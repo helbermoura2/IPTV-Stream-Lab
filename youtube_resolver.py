@@ -12,14 +12,18 @@ few old waiting channels retrying hourly before the expansion even
 landed, so every new channel sat in "aguardando live verificada" for
 hours and the tail of the fixed catalog order might never be reached.
 
-Embeddability: a channel may flag youtube.nocookie_embed=true when its lives
-report embeddable=false in the API but still play through the
-privacy-enhanced embed host (youtube-nocookie.com) inside a page. Verified
-for T13's 24/7 signal (h5efji0_wtQ) on Skywall on 2026-12-07: the standard
-embed errors (153) while the nocookie iframe plays. For flagged channels the
-search does not filter by embeddability and eligible() skips the embeddable
-requirement; every other check still applies, and the app must load the
-player from the nocookie host for those channels.
+Embeddability is NOT an eligibility requirement anymore. It was one while
+Mosaico played YouTube channels through the official IFrame embed; since
+beta135 (2026-12-21) the official player is gone and every YouTube live
+plays through the embedded MeeTube engine (or its page in the anti-bot
+emergency), neither of which cares about the embed flag. Keeping the
+requirement silently rejected most of the Mundo 2 expansion: 45 of the 89
+new channels named a live candidate on their /live page on 2026-12-21
+evening, yet only 5 were published, the rest waiting with no reason
+recorded anywhere. Region restriction for BR still applies -- a live the
+broadcaster geo-blocks for Brazil will not play on the owner's TV either.
+Every waiting result now carries a machine-readable "reason" so a stuck
+backlog is diagnosable from the workflow log instead of guesswork.
 """
 import json
 import os
@@ -33,19 +37,37 @@ def api(resource, **params):
     with urllib.request.urlopen(url, timeout=15) as response:
         return json.load(response)
 
-def eligible(video, channel_id, country="BR", *, require_embeddable=True):
+def ineligibility_reason(video, channel_id, country="BR"):
+    """Why a video cannot be published for this channel, or None.
+
+    Embeddability is deliberately not checked (see module docstring):
+    the MeeTube engine/page that plays these lives does not use the
+    official embed, so embeddable=false is not a playback blocker.
+    """
     snippet = video.get("snippet", {})
     status = video.get("status", {})
     details = video.get("liveStreamingDetails", {})
     region = video.get("contentDetails", {}).get("regionRestriction", {})
-    return (snippet.get("channelId") == channel_id
-            and snippet.get("liveBroadcastContent") == "live"
-            and bool(details.get("actualStartTime"))
-            and not details.get("actualEndTime")
-            and (status.get("embeddable") is True or not require_embeddable)
-            and status.get("privacyStatus") == "public"
-            and country not in region.get("blocked", [])
-            and ("allowed" not in region or country in region["allowed"]))
+    if snippet.get("channelId") != channel_id:
+        return "wrong_channel"
+    if snippet.get("liveBroadcastContent") != "live":
+        return "not_live"
+    if not details.get("actualStartTime"):
+        return "not_started"
+    if details.get("actualEndTime"):
+        return "ended"
+    if status.get("privacyStatus") != "public":
+        return "not_public"
+    if country in region.get("blocked", []):
+        return "region_blocked"
+    if "allowed" in region and country not in region["allowed"]:
+        return "region_blocked"
+    return None
+
+def eligible(video, channel_id, country="BR", *, require_embeddable=False):
+    # require_embeddable is accepted for call-site compatibility and
+    # ignored: the embed flag no longer gates playback (module docstring).
+    return ineligibility_reason(video, channel_id, country) is None
 
 def inspect(ids):
     ids = [i for i in ids if re.fullmatch(r"[A-Za-z0-9_-]{11}", i or "")]
@@ -58,12 +80,7 @@ def _start_time(video):
 
 def choose(videos, channel):
     y = channel["youtube"]
-    # Only channels flagged nocookie_embed skip the embeddable requirement
-    # (see module docstring); every other channel keeps the strict check.
-    require_embeddable = not y.get("nocookie_embed")
-    candidates = [v for v in videos
-                  if eligible(v, y["channel_id"],
-                              require_embeddable=require_embeddable)]
+    candidates = [v for v in videos if eligible(v, y["channel_id"])]
     required = y.get("required_live_title", "").casefold()
     if required:
         candidates = [v for v in candidates if required in v["snippet"].get("title", "").casefold()]
@@ -125,11 +142,18 @@ def discover_live_id(channel_id):
     if not re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel_id or ""):
         return None
     request = urllib.request.Request(
-        "https://www.youtube.com/channel/" + channel_id + "/live",
+        "https://www.youtube.com/channel/" + channel_id
+        + "/live?hl=pt-BR&gl=BR",
         headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
                                "AppleWebKit/537.36 (KHTML, like Gecko) "
                                "Chrome/126.0 Safari/537.36",
-                 "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"})
+                 "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5",
+                 # Pre-accepted consent cookies: from a datacenter IP
+                 # (GitHub Actions) the bare request can land on the
+                 # consent wall, whose markup names no live at all and
+                 # silently reads as "channel not live".
+                 "Cookie": "CONSENT=YES+cb.20240101-00-p0.en+FX+1; "
+                           "SOCS=CAI"})
     try:
         with urllib.request.urlopen(request, timeout=8) as response:
             html = response.read(1_500_000).decode("utf-8", "ignore")
@@ -151,39 +175,74 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
     """
     y = channel["youtube"]
     if not y.get("identity_verified") or not y.get("channel_id"):
-        return {"state": "identity_pending"}
-    require_embeddable = not y.get("nocookie_embed")
+        return {"state": "identity_pending", "reason": "identity_pending"}
+    # Why discovery did not produce a live, for the log/cache. A stuck
+    # backlog with no recorded reason is what made the 2026-12-21
+    # Mundo 2 tail (89 channels, 5 published) undiagnosable.
+    reason = "page_none"
     try:
         if previous and previous not in excluded_ids and choose(inspect([previous]), channel):
-            return {"state": "playing", "video_id": previous}
+            return {"state": "playing", "video_id": previous,
+                    "reason": "known_live"}
         hinted = choose(inspect([i for i in candidate_ids if i not in excluded_ids][:50]), channel)
         if hinted:
-            return {"state": "switch", "video_id": hinted, "source": "validated_hint"}
+            return {"state": "switch", "video_id": hinted,
+                    "source": "validated_hint", "reason": "hint"}
         if allow_discovery:
             candidate = discover_live_id(y["channel_id"])
             if candidate and candidate not in excluded_ids:
-                found = choose(inspect([candidate]), channel)
+                videos = inspect([candidate])
+                found = choose(videos, channel)
                 if found:
                     return {"state": "switch" if previous != found else "playing",
                             "video_id": found, "source": "live_page",
-                            "searches_used": 0}
-            # No candidate, or the page's live is ineligible here
-            # (sibling title, embeddable, region): the budgeted search
-            # below is still the fallback that can find another live.
+                            "searches_used": 0, "reason": "page_live"}
+                if videos:
+                    why = ineligibility_reason(videos[0], y["channel_id"])
+                    if why is None:
+                        # Eligible live rejected only by a title rule
+                        # (required/excluded sibling live).
+                        why = "title_rule"
+                    reason = "page_ineligible:" + why
+                    if why in ("region_blocked", "not_public",
+                               "title_rule"):
+                        # The channel's own current live cannot play
+                        # here; a search would spend the scarce daily
+                        # bucket to rediscover that same live. On
+                        # 2026-12-21 the head of the Mundo 2 queue
+                        # burned the whole waiting search cap this
+                        # way and the tail (incl. BR 24/7 channels)
+                        # never got a search at all. Wait for the
+                        # next program instead.
+                        return {"state": "waiting", "retry_seconds": 3600,
+                                "searches_used": 0, "reason": reason}
+                    # ended/not_started/not_live/wrong_channel: another
+                    # live may be on air, so the search fallback below
+                    # is still worth its quota.
+                else:
+                    reason = "page_candidate_missing"
         if not allow_search:
-            return {"state": "waiting", "retry_seconds": 3600, "searches_used": 0}
-        # A nocookie channel's lives report embeddable=false, so the search
-        # must not filter them out either; choose() applies the relaxed
-        # eligibility only to the flagged channel.
+            # Transient (daily cap or per-cycle pacing): retry soon so
+            # the page probe runs again next cycles instead of the
+            # channel sleeping a full hour behind a quota gate.
+            return {"state": "waiting", "retry_seconds": 600,
+                    "searches_used": 0,
+                    "reason": reason + "+search_unavailable"}
+        # videoEmbeddable=any: the MeeTube engine/page plays
+        # embeddable=false lives; filtering them out here was the
+        # other half of the Mundo 2 rejection (module docstring).
         found = api("search", part="snippet", channelId=y["channel_id"],
                     eventType="live", type="video",
-                    videoEmbeddable="true" if require_embeddable else "any",
+                    videoEmbeddable="any",
                     regionCode="BR", maxResults=50)
         ids = [i.get("id", {}).get("videoId") for i in found.get("items", [])]
         replacement = choose(inspect([i for i in ids if i not in excluded_ids]), channel)
         if replacement:
             return {"state": "switch" if previous != replacement else "playing",
-                    "video_id": replacement, "searches_used": 1}
-        return {"state": "waiting", "retry_seconds": 3600, "searches_used": 1}
+                    "video_id": replacement, "searches_used": 1,
+                    "reason": "search_live"}
+        return {"state": "waiting", "retry_seconds": 1800,
+                "searches_used": 1, "reason": reason + "+search_none"}
     except (OSError, ValueError, KeyError):
-        return {"state": "unknown", "video_id": previous, "retry_seconds": 3600}
+        return {"state": "unknown", "video_id": previous,
+                "retry_seconds": 3600, "reason": "api_error"}
