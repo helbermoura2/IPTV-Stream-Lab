@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:02:03.996869+00:00",
+  "generated_at": "2026-12-22T21:08:24.783781+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -168,7 +168,7 @@
       "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
       "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
       "video_id": "z9O0Egm2NQM",
-      "verified_at": "2026-12-22T20:58:20.674922+00:00"
+      "verified_at": "2026-12-22T21:08:21.785529+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -196,7 +196,7 @@
       "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
       "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
       "video_id": "nch3qz75flg",
-      "verified_at": "2026-12-22T20:58:20.739115+00:00"
+      "verified_at": "2026-12-22T21:08:21.912409+00:00"
     },
     {
       "id": "UY:El Observador",
@@ -302,6 +302,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-22T21:01:52.138837+00:00"
+    },
+    {
+      "id": "CR:Teletica",
+      "youtube_channel_id": "UCOC6n5gbktagxIUrQrp42yw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw/live",
+      "video_id": "ieDVn9FJd80",
+      "verified_at": "2026-12-22T21:08:23.771365+00:00"
     },
     {
       "id": "PA:Telemetro",
