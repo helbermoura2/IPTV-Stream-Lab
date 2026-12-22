@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T01:08:39.199603+00:00",
+  "generated_at": "2026-12-22T01:18:21.867003+00:00",
   "lives": [
     {
       "id": "AR:TN",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "youtube_live_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
       "video_id": "cb12KmMMDJA",
-      "verified_at": "2026-12-22T01:08:19.455845+00:00"
+      "verified_at": "2026-12-22T01:18:19.536114+00:00"
     },
     {
       "id": "AR:C5N",
       "youtube_channel_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
       "youtube_live_url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/live",
       "video_id": "rZtTUCxpPuI",
-      "verified_at": "2026-12-22T01:08:19.555692+00:00"
+      "verified_at": "2026-12-22T01:18:19.626236+00:00"
     },
     {
       "id": "AR:A24",
       "youtube_channel_id": "UCR9120YBAqMfntqgRTKmkjQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCR9120YBAqMfntqgRTKmkjQ/live",
       "video_id": "ArKbAx1K-2U",
-      "verified_at": "2026-12-22T01:08:19.658820+00:00"
+      "verified_at": "2026-12-22T01:18:19.697676+00:00"
     },
     {
       "id": "AR:LN+",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "z-cxCRbEt2M",
-      "verified_at": "2026-12-22T00:58:32.626924+00:00"
+      "verified_at": "2026-12-22T01:18:13.361893+00:00"
     },
     {
       "id": "CL:T13",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "5YTvIq8FI2U",
-      "verified_at": "2026-12-22T00:58:34.283633+00:00"
+      "verified_at": "2026-12-22T01:18:13.361893+00:00"
     },
     {
       "id": "EC:TC Televisión",
@@ -294,7 +294,7 @@
       "youtube_channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
       "youtube_live_url": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
       "video_id": "9ekz-rkKZwI",
-      "verified_at": "2026-12-22T00:58:32.544744+00:00"
+      "verified_at": "2026-12-22T01:18:13.361893+00:00"
     },
     {
       "id": "CR:Multimedios Canal 8",
@@ -308,7 +308,7 @@
       "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "9U6ufxQ_yws",
-      "verified_at": "2026-12-22T00:58:33.821121+00:00"
+      "verified_at": "2026-12-22T01:18:13.361893+00:00"
     },
     {
       "id": "PA:Telemetro",
