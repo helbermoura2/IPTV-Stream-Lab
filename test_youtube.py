@@ -107,9 +107,19 @@ class RecoveryTests(unittest.TestCase):
     def test_page_none_search_unavailable_retries_soon(self, api, discover):
         result=resolve(CHANNEL, allow_search=False)
         self.assertEqual(result["state"],"waiting")
-        self.assertEqual(result["retry_seconds"],600)
+        self.assertEqual(result["retry_seconds"],240)
         self.assertEqual(result["reason"],"page_consent+innertube_none+search_unavailable")
         api.assert_not_called()
+    @patch("youtube_resolver._desktop_live_candidate", return_value=([NEW],"desktop_live"))
+    @patch("youtube_resolver._innertube_candidates", return_value=([],"innertube_none"))
+    @patch("youtube_resolver._mobile_live_candidate", return_value=([],"page_no_anchor"))
+    def test_desktop_route_is_third_discovery(self, mobile, inner, desktop):
+        # 2026-12-21 audit of the 113 Mundo 2 channels: desktop
+        # named the next live for 4 waiting channels mobile missed.
+        from youtube_resolver import discover_candidates
+        ids, diag = discover_candidates("UC" + "a"*22)
+        self.assertEqual(ids, [NEW])
+        self.assertTrue(diag.endswith("desktop_live"))
     @patch("youtube_resolver.discover_candidates", return_value=([],"page_consent+innertube_none"))
     @patch("youtube_resolver.inspect")
     @patch("youtube_resolver.api")
