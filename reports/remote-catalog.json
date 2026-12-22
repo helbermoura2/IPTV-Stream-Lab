@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:09:13.350042+00:00",
+  "generated_at": "2026-12-22T03:19:07.874055+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -181,9 +181,7 @@
       "country": "PY",
       "logo_url": null,
       "youtube_channel_id": null,
-      "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=2cc1fe4dead6638894dba0658aa2042149a5c20e6bb14b874111c6b2bf282e78&exp=1797908908"
-      ],
+      "fallbacks": [],
       "live_only": true
     },
     {
