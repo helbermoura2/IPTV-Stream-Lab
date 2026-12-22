@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:58:38.843393+00:00",
+  "generated_at": "2026-12-22T17:08:24.060871+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -66,6 +66,13 @@
       "verified_at": "2026-12-22T16:58:28.282745+00:00"
     },
     {
+      "id": "CO:Cablenoticias",
+      "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
+      "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
+      "video_id": "vko78VhDkQo",
+      "verified_at": "2026-12-22T17:08:21.047415+00:00"
+    },
+    {
       "id": "CO:Citytv Bogotá",
       "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
@@ -78,6 +85,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "ae2ykGq9_EQ",
       "verified_at": "2026-12-22T16:58:33.807606+00:00"
+    },
+    {
+      "id": "EC:TC Televisión",
+      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
+      "video_id": "NJ_yLO_RoC8",
+      "verified_at": "2026-12-22T17:08:20.886400+00:00"
     },
     {
       "id": "UY:Canal 5",
@@ -134,6 +148,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "snmG-t6l9-o",
       "verified_at": "2026-12-22T16:58:30.886234+00:00"
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "video_id": "463ZntzFqHg",
+      "verified_at": "2026-12-22T17:08:20.726934+00:00"
     },
     {
       "id": "CL:TVN",
@@ -302,6 +323,20 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "_lARAvN5wgQ",
       "verified_at": "2026-12-22T16:58:32.090914+00:00"
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "psNZlDVCsVs",
+      "verified_at": "2026-12-22T17:08:21.169689+00:00"
+    },
+    {
+      "id": "HN:GO TV",
+      "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
+      "video_id": "4EnkZmmYxis",
+      "verified_at": "2026-12-22T17:08:22.193368+00:00"
     },
     {
       "id": "CR:SINART",
