@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:48:40.304322+00:00",
+  "generated_at": "2026-12-22T18:58:22.106066+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -120,6 +120,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC1bBjOZieJWHbsFA0LwjjJA/live",
       "video_id": "21UP3XoRIBU",
       "verified_at": "2026-12-22T18:48:29.412718+00:00"
+    },
+    {
+      "id": "AR:TV Pública",
+      "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
+      "video_id": "YV-ZMCeicNQ",
+      "verified_at": "2026-12-22T18:58:21.400372+00:00"
     },
     {
       "id": "AR:Infobae",
