@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:48:34.116321+00:00",
+  "generated_at": "2026-12-22T20:58:22.397474+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -171,6 +171,13 @@
       "verified_at": "2026-12-22T20:48:24.124806+00:00"
     },
     {
+      "id": "BO:ATB",
+      "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
+      "video_id": "z9O0Egm2NQM",
+      "verified_at": "2026-12-22T20:58:20.674922+00:00"
+    },
+    {
       "id": "CO:Noticias Caracol",
       "youtube_channel_id": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ/live",
@@ -190,6 +197,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-22T20:48:24.124806+00:00"
+    },
+    {
+      "id": "UY:TV Ciudad",
+      "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+      "video_id": "nch3qz75flg",
+      "verified_at": "2026-12-22T20:58:20.739115+00:00"
     },
     {
       "id": "UY:El Observador",
