@@ -216,6 +216,39 @@ def _innertube_candidates(channel_id):
     except (OSError, ValueError):
         return [], "innertube_error"
 
+def _desktop_live_candidate(channel_id):
+    """Desktop /live canonical anchor, third no-quota route.
+
+    Audit of the 113 Mundo 2 channels on 2026-12-21 night: of the
+    62 YouTube channels waiting, mobile+InnerTube named a candidate
+    for 28 (all upcoming/ended on verification -- truly off air)
+    and nothing for 34; the desktop page named the next scheduled
+    live for 4 of those 34 (La Red, UCV TV, RTVC Noticias, Euronews
+    Portugues) that mobile missed. Only the main-video anchors in
+    parse_live_page count, never the recommendation heuristic.
+    """
+    request = urllib.request.Request(
+        "https://www.youtube.com/channel/" + channel_id
+        + "/live?hl=pt-BR&gl=BR",
+        headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
+                               "AppleWebKit/537.36 (KHTML, like Gecko) "
+                               "Chrome/126.0 Safari/537.36",
+                 "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5",
+                 "Cookie": "CONSENT=YES+cb.20240101-00-p0.en+FX+1; "
+                           "SOCS=CAI"})
+    try:
+        with urllib.request.urlopen(request, timeout=10) as response:
+            html = response.read(2_000_000).decode("utf-8", "ignore")
+            found = parse_live_page(response.geturl(), html)
+            if found:
+                return [found], "desktop_live"
+            return [], _page_diag(response.geturl(), html).replace(
+                "page_", "desktop_")
+    except urllib.error.HTTPError as error:
+        return [], "desktop_http_%d" % error.code
+    except (OSError, ValueError):
+        return [], "desktop_error"
+
 def discover_candidates(channel_id):
     """Current live candidates without search quota, plus diagnosis.
 
@@ -242,7 +275,10 @@ def discover_candidates(channel_id):
     more, diag2 = _innertube_candidates(channel_id)
     if more:
         return more, diag + "+" + diag2
-    return [], diag + "+" + diag2
+    more, diag3 = _desktop_live_candidate(channel_id)
+    if more:
+        return more, diag + "+" + diag2 + "+" + diag3
+    return [], diag + "+" + diag2 + "+" + diag3
 
 def discover_live_id(channel_id):
     ids, _ = discover_candidates(channel_id)
@@ -310,7 +346,13 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
             # Transient (daily cap or per-cycle pacing): retry soon so
             # the page probe runs again next cycles instead of the
             # channel sleeping a full hour behind a quota gate.
-            return {"state": "waiting", "retry_seconds": 600,
+            # 240s, not 600: the publish cycle is ~5 minutes, so a
+            # waiting channel whose program just started is picked
+            # up on the next cycle instead of sitting in AGUARDANDO
+            # LIVE for up to two cycles (2026-12-21 audit: 62 of 89
+            # Mundo 2 YouTube channels waiting, all truly off air or
+            # upcoming -- the only stuck part was start detection).
+            return {"state": "waiting", "retry_seconds": 240,
                     "searches_used": 0,
                     "reason": reason + "+search_unavailable"}
         # videoEmbeddable=any: the MeeTube engine/page plays
@@ -326,7 +368,7 @@ def resolve(channel, previous=None, candidate_ids=(), excluded_ids=(),
             return {"state": "switch" if previous != replacement else "playing",
                     "video_id": replacement, "searches_used": 1,
                     "reason": "search_live"}
-        return {"state": "waiting", "retry_seconds": 1800,
+        return {"state": "waiting", "retry_seconds": 600,
                 "searches_used": 1, "reason": reason + "+search_none"}
     except (OSError, ValueError, KeyError):
         return {"state": "unknown", "video_id": previous,

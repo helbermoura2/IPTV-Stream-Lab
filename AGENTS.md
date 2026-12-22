@@ -148,3 +148,15 @@ aqui que a troca acontece sem o usuário fazer nada.
   medido na mesma noite, o feed do canal nomeava a live em curso
   em só 2 de 19 lives conhecidas — live em andamento só entra no
   feed depois que acaba.
+
+- Auditoria dos 113 do Mundo 2 (2026-12-21 noite, snapshot 00:08Z):
+  89 YouTube (27 ao vivo verificados, 62 aguardando) + 24 HLS.
+  Dos 62 aguardando, sondagem VM mobile+InnerTube nomeou candidata
+  em 28 e desktop em mais 4 — todas live agendada/encerrada na
+  verificação, ou seja fora do ar de verdade naquela hora, não
+  presas. HLS: 15/24 responderam playlist viva da VM; 9 trial geo
+  (RTP×7, Porto Canal, TV Zimbo) sem playlist fora da origem —
+  só o veredito na TV dele fecha. Descoberta ganhou a página
+  desktop como terceira rota (só âncoras do vídeo principal) e o
+  retry de aguardando caiu para 240s, para o início do programa
+  entrar no ciclo seguinte (~5 min), não dois ciclos depois.
