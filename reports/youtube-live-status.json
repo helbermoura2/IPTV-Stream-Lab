@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:08:31.291897+00:00",
+  "generated_at": "2026-12-22T16:18:22.649211+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -85,6 +85,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "ae2ykGq9_EQ",
       "verified_at": "2026-12-22T16:08:27.445504+00:00"
+    },
+    {
+      "id": "EC:TC Televisión",
+      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
+      "video_id": "ThJ1Li44Ofg",
+      "verified_at": "2026-12-22T16:18:20.072072+00:00"
     },
     {
       "id": "UY:Canal 5",
