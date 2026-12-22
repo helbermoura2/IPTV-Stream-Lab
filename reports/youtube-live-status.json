@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:08:37.232855+00:00",
+  "generated_at": "2026-12-22T20:18:23.585922+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -133,7 +133,7 @@
       "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
       "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
       "video_id": "YV-ZMCeicNQ",
-      "verified_at": "2026-12-22T20:08:15.204938+00:00"
+      "verified_at": "2026-12-22T20:18:20.598505+00:00"
     },
     {
       "id": "CL:Bío-Bío TV",
@@ -175,14 +175,14 @@
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "KFyFGgi_LLM",
-      "verified_at": "2026-12-22T20:08:15.204938+00:00"
+      "verified_at": "2026-12-22T20:18:20.726261+00:00"
     },
     {
       "id": "PY:ABC TV",
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "jVkQh3HoRAk",
-      "verified_at": "2026-12-22T20:08:15.204938+00:00"
+      "verified_at": "2026-12-22T20:18:20.495645+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
