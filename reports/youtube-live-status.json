@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:18:38.743508+00:00",
+  "generated_at": "2026-12-23T13:28:22.615255+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -337,6 +337,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "vlb27XvbRr4",
       "verified_at": "2026-12-23T13:18:24.160315+00:00"
+    },
+    {
+      "id": "NI:Canal 10 Nicaragua",
+      "youtube_channel_id": "UC9JT_t5m3dq-uUyb5hfG17w",
+      "youtube_live_url": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w/live",
+      "video_id": "MtUxxnJ-Jtg",
+      "verified_at": "2026-12-23T13:28:20.210071+00:00"
     },
     {
       "id": "CR:SINART",
