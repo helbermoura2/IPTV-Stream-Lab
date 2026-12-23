@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:58:29.981298+00:00",
+  "generated_at": "2026-12-23T13:08:20.826495+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -161,7 +161,7 @@
       "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
       "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
       "video_id": "t6wzNr-pmJQ",
-      "verified_at": "2026-12-23T12:58:13.732821+00:00"
+      "verified_at": "2026-12-23T13:08:14.172163+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -238,7 +238,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "7C5H9mqM3CI",
-      "verified_at": "2026-12-23T12:58:13.732821+00:00"
+      "verified_at": "2026-12-23T13:08:14.172163+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -290,6 +290,13 @@
       "verified_at": "2026-12-23T12:58:22.684146+00:00"
     },
     {
+      "id": "MX:El Heraldo",
+      "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
+      "video_id": "Qs6EpbAoqc8",
+      "verified_at": "2026-12-23T13:08:19.783147+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
@@ -316,6 +323,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA/live",
       "video_id": "IfyH30PjbY0",
       "verified_at": "2026-12-23T12:58:26.970635+00:00"
+    },
+    {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "vlb27XvbRr4",
+      "verified_at": "2026-12-23T13:08:19.583391+00:00"
     },
     {
       "id": "CR:SINART",
@@ -371,7 +385,7 @@
       "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
       "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
       "video_id": "bI_xIHxMbpQ",
-      "verified_at": "2026-12-23T12:58:13.732821+00:00"
+      "verified_at": "2026-12-23T13:08:14.172163+00:00"
     }
   ]
 }
