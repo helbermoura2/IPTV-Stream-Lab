@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:58:39.027575+00:00",
+  "generated_at": "2026-12-23T01:08:28.339113+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -283,6 +283,13 @@
       "verified_at": "2026-12-23T00:58:29.651416+00:00"
     },
     {
+      "id": "MX:Canal 22",
+      "youtube_channel_id": "UCwFaHK7ir817prgY5Y-qemw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw/live",
+      "video_id": "I47BETUKlfo",
+      "verified_at": "2026-12-23T01:08:26.788388+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
@@ -295,6 +302,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "3Rd5nRnEINI",
       "verified_at": "2026-12-23T00:58:29.651416+00:00"
+    },
+    {
+      "id": "HN:Diario La Prensa",
+      "youtube_channel_id": "UCPmer9XlwEE3QaoRyL-XBpQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ/live",
+      "video_id": "Jv-2eGj7Ce8",
+      "verified_at": "2026-12-23T01:08:27.005654+00:00"
     },
     {
       "id": "HN:GO TV",
