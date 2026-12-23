@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T21:28:27.731242+00:00",
+  "generated_at": "2026-12-23T21:38:23.438327+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -91,7 +91,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "59D58KRHyhY",
-      "verified_at": "2026-12-23T21:18:23.340880+00:00"
+      "verified_at": "2026-12-23T21:38:13.570557+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -126,7 +126,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "PSti8wcsmDg",
-      "verified_at": "2026-12-23T21:28:13.694131+00:00"
+      "verified_at": "2026-12-23T21:38:20.612374+00:00"
     },
     {
       "id": "CL:TVN",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "q8R0kstsb7s",
-      "verified_at": "2026-12-23T21:28:13.694131+00:00"
+      "verified_at": "2026-12-23T21:38:20.527801+00:00"
     },
     {
       "id": "PE:Willax",
@@ -182,14 +182,14 @@
       "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
       "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
       "video_id": "7g8Y7GAOmdY",
-      "verified_at": "2026-12-23T21:28:13.694131+00:00"
+      "verified_at": "2026-12-23T21:38:20.836697+00:00"
     },
     {
       "id": "UY:El Observador",
       "youtube_channel_id": "UCLvbVJDsVX4-qoyladIiVaQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ/live",
       "video_id": "xjxeKYKEurU",
-      "verified_at": "2026-12-23T21:28:13.694131+00:00"
+      "verified_at": "2026-12-23T21:38:20.941325+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -287,7 +287,7 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "EiC_xedyAOw",
-      "verified_at": "2026-12-23T21:28:13.694131+00:00"
+      "verified_at": "2026-12-23T21:38:20.729993+00:00"
     },
     {
       "id": "PT:Euronews Português",
