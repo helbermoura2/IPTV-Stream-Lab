@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T02:58:30.515235+00:00",
+  "generated_at": "2026-12-23T03:08:24.753196+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -164,6 +164,13 @@
       "verified_at": "2026-12-23T02:58:25.632553+00:00"
     },
     {
+      "id": "EC:Ecuador TV",
+      "youtube_channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+      "video_id": "e5gRUCvkLHk",
+      "verified_at": "2026-12-23T03:08:23.329211+00:00"
+    },
+    {
       "id": "VE:VTV Canal 8",
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
@@ -253,6 +260,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "Xf48_AF5uSo",
       "verified_at": "2026-12-23T02:58:26.945571+00:00"
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "k1uj3gU3jWg",
+      "verified_at": "2026-12-23T03:08:22.932238+00:00"
     },
     {
       "id": "HN:Canal 11",
