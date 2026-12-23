@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:38:32.431727+00:00",
+  "generated_at": "2026-12-23T16:48:27.240674+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "0xnfym1QUUU",
-      "verified_at": "2026-12-23T16:38:16.587138+00:00"
+      "verified_at": "2026-12-23T16:48:24.035965+00:00"
     },
     {
       "id": "CL:TVN",
@@ -175,7 +175,7 @@
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "TVvE7C8UWqk",
-      "verified_at": "2026-12-23T16:38:16.587138+00:00"
+      "verified_at": "2026-12-23T16:48:24.143945+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -203,7 +203,7 @@
       "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
       "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
       "video_id": "f4vh-cXideg",
-      "verified_at": "2026-12-23T16:38:16.587138+00:00"
+      "verified_at": "2026-12-23T16:48:23.847618+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -238,7 +238,7 @@
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "QoeWmgDl_Hw",
-      "verified_at": "2026-12-23T16:38:16.587138+00:00"
+      "verified_at": "2026-12-23T16:48:24.273705+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -316,6 +316,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-23T16:38:27.858058+00:00"
+    },
+    {
+      "id": "PA:TVN Noticias",
+      "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
+      "video_id": "lNoED8zy1rw",
+      "verified_at": "2026-12-23T16:48:25.126020+00:00"
     },
     {
       "id": "PT:Euronews Português",
