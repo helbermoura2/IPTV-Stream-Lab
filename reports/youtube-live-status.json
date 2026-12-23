@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:11:30.342840+00:00",
+  "generated_at": "2026-12-23T01:18:33.215916+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -266,7 +266,7 @@
       "youtube_channel_id": "UCwFaHK7ir817prgY5Y-qemw",
       "youtube_live_url": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw/live",
       "video_id": "I47BETUKlfo",
-      "verified_at": "2026-12-23T01:08:26.788388+00:00"
+      "verified_at": "2026-12-23T01:18:30.345272+00:00"
     },
     {
       "id": "HN:HCH",
@@ -281,13 +281,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "3Rd5nRnEINI",
       "verified_at": "2026-12-23T01:11:14.402140+00:00"
-    },
-    {
-      "id": "HN:Diario La Prensa",
-      "youtube_channel_id": "UCPmer9XlwEE3QaoRyL-XBpQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ/live",
-      "video_id": "Jv-2eGj7Ce8",
-      "verified_at": "2026-12-23T01:08:27.005654+00:00"
     },
     {
       "id": "HN:GO TV",
