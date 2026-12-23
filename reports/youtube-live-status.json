@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:08:34.943275+00:00",
+  "generated_at": "2026-12-23T17:18:22.395099+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -196,7 +196,7 @@
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "TVvE7C8UWqk",
-      "verified_at": "2026-12-23T17:08:14.055310+00:00"
+      "verified_at": "2026-12-23T17:18:19.924716+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -343,7 +343,7 @@
       "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
       "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
       "video_id": "lNoED8zy1rw",
-      "verified_at": "2026-12-23T17:08:14.055310+00:00"
+      "verified_at": "2026-12-23T17:18:20.018445+00:00"
     },
     {
       "id": "PT:Euronews Português",
