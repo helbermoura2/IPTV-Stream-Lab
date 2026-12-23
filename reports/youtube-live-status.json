@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T05:08:34.897385+00:00",
+  "generated_at": "2026-12-23T05:18:21.799607+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -225,13 +225,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw/live",
       "video_id": "SM864ZgPpG8",
       "verified_at": "2026-12-23T05:08:27.185169+00:00"
-    },
-    {
-      "id": "MX:El Heraldo",
-      "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
-      "video_id": "qMUUvSzn3V4",
-      "verified_at": "2026-12-23T05:08:16.137520+00:00"
     },
     {
       "id": "CR:SINART",
