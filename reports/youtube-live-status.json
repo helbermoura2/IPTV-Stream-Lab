@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:52:04.816719+00:00",
+  "generated_at": "2026-12-23T14:58:23.611873+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -148,6 +148,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
       "video_id": "H04BTS3MRRI",
       "verified_at": "2026-12-23T14:51:57.417258+00:00"
+    },
+    {
+      "id": "CL:UCV TV",
+      "youtube_channel_id": "UCn7_t2xpkPIqOCaOwhPnDIA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCn7_t2xpkPIqOCaOwhPnDIA/live",
+      "video_id": "Ox8YmZiKOgw",
+      "verified_at": "2026-12-23T14:58:22.352695+00:00"
     },
     {
       "id": "PE:TVPerú Noticias",
