@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:08:27.558424+00:00",
+  "generated_at": "2026-12-24T21:08:54.968788+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -421,6 +421,96 @@
       "live_only": true
     },
     {
+      "id": "BR:Globo",
+      "name": "Globo",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://globoplay.globo.com/",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TV_Globo_logo_%28April_2025%29.svg/500px-TV_Globo_logo_%28April_2025%29.svg.png",
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Band",
+      "name": "Band",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://www.band.com.br/ao-vivo",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png",
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:SBT",
+      "name": "SBT",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://mais.sbt.com.br/",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Logotipo_do_SBT_%282025%29.png/500px-Logotipo_do_SBT_%282025%29.png",
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:Record",
+      "name": "Record",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://recordplus.com/",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:RedeTV",
+      "name": "RedeTV",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://www.redetv.uol.com.br/aovivo",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/RedeTV%21_2019_logo.png/500px-RedeTV%21_2019_logo.png",
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Gazeta",
+      "name": "TV Gazeta",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://www.tvgazeta.com.br/aovivo/",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/250px-TV_Gazeta_2026.svg.png",
+      "youtube_channel_id": null,
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Cultura",
+      "name": "TV Cultura",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://culturaplay.tvcultura.com.br/",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/500px-Cultura_logo_2013.svg.png",
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "BR:TV Brasil",
+      "name": "TV Brasil",
+      "country": "BR",
+      "collection": "tv-aberta",
+      "official_page_url": "https://tvbrasil.ebc.com.br/webtv",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/500px-TV_Brasil_logo_2023.svg.png",
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "fallbacks": [],
+      "live_only": true
+    },
+    {
       "id": "AR:Canal TDC",
       "name": "Canal TDC",
       "country": "AR",
@@ -439,17 +529,6 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
-      ],
-      "live_only": true
-    },
-    {
-      "id": "BR:TV Cultura",
-      "name": "TV Cultura",
-      "country": "BR",
-      "logo_url": null,
-      "youtube_channel_id": null,
-      "fallbacks": [
-        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
       ],
       "live_only": true
     },
@@ -1020,16 +1099,6 @@
       "collection": "mundo-2",
       "logo_url": null,
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
-      "fallbacks": [],
-      "live_only": true
-    },
-    {
-      "id": "BR:TV Brasil",
-      "name": "TV Brasil",
-      "country": "BR",
-      "collection": "mundo-2",
-      "logo_url": null,
-      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "fallbacks": [],
       "live_only": true
     },

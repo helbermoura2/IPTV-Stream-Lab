@@ -79,6 +79,38 @@ def fallbacks(channel, resolved_urls):
 # from the TV (SIC Noticias report, 2026-12-14).
 APP_ID_PATTERN = re.compile(r"^[A-Z]{2}:[A-Za-z0-9À-ÿ .+_-]{1,120}$")
 
+# "TV Aberta" trial (2026-12-24): emissoras abertas brasileiras sem
+# sinal HLS/YouTube oficial publicável entram só pela página oficial
+# da própria emissora (Globoplay, Band, +SBT, RecordPlus, RedeTV! no
+# portal UOL, TV Gazeta, Cultura Play, TV Brasil/EBC), aberta pelo
+# app em WebView. Restream pirata e HLS vazado nunca entram: a URL
+# exportada é uma destas oito páginas exatas, conferidas na fonte
+# oficial em 2026-12-24, e qualquer outra é recusada em vez de
+# entrar em silêncio. TV Cultura mantém o HLS oficial já publicado
+# e a página é reserva; TV Brasil mantém o YouTube oficial e a
+# página EBC é reserva.
+OFFICIAL_PAGE_URLS = frozenset({
+    "https://globoplay.globo.com/",
+    "https://www.band.com.br/ao-vivo",
+    "https://mais.sbt.com.br/",
+    "https://recordplus.com/",
+    "https://www.redetv.uol.com.br/aovivo",
+    "https://www.tvgazeta.com.br/aovivo/",
+    "https://culturaplay.tvcultura.com.br/",
+    "https://tvbrasil.ebc.com.br/webtv",
+})
+
+def official_page_url(channel, collection):
+    url = channel.get("official_page_url")
+    if url is None:
+        return None
+    if collection != "tv-aberta":
+        raise ValueError("official_page_url outside tv-aberta: "
+                         + channel["country"] + ":" + channel["name"])
+    if url not in OFFICIAL_PAGE_URLS:
+        raise ValueError("Official page not allowlisted: " + str(url))
+    return url
+
 def build(channels, resolved_urls=None):
     entries=[]
     seen=set()
@@ -97,10 +129,12 @@ def build(channels, resolved_urls=None):
         # viaja no catálogo exportado; valor desconhecido não
         # entra em silêncio.
         collection = c.get("collection")
-        if collection not in (None, "mundo-2"):
+        if collection not in (None, "mundo-2", "tv-aberta"):
             raise ValueError("Unknown collection: " + str(collection))
+        page = official_page_url(c, collection)
         entries.append({"id":key,"name":c["name"],"country":c["country"],
             **({"collection":collection} if collection else {}),
+            **({"official_page_url":page} if page else {}),
             "logo_url":logo.get("url") if logo.get("status")=="approved" and logo.get("redistribution_approved") is True and https(logo.get("url")) else None,
             "youtube_channel_id":y.get("channel_id") if y.get("official_review_status")=="approved" and (y.get("br_playback_verified") is True or y.get("catalog_trial",{}).get("enabled") is True) else None,
             "fallbacks":fallbacks(c, resolved_urls),
