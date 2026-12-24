@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:58:32.796382+00:00",
+  "generated_at": "2026-12-24T09:08:23.047777+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -106,6 +106,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
       "video_id": "YV-ZMCeicNQ",
       "verified_at": "2026-12-24T08:58:24.985306+00:00"
+    },
+    {
+      "id": "CL:Bío-Bío TV",
+      "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
+      "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
+      "video_id": "Lb9vDyB2Fxc",
+      "verified_at": "2026-12-24T09:08:20.769998+00:00"
     },
     {
       "id": "CL:TVN",
