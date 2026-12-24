@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:18:27.831586+00:00",
+  "generated_at": "2026-12-24T20:28:23.343829+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "aoZSyuL61xo",
-      "verified_at": "2026-12-24T20:08:27.315267+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "CL:TVN",
@@ -154,7 +154,7 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "6uSIDW7HTfA",
-      "verified_at": "2026-12-24T20:08:25.889623+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "PE:Willax",
@@ -266,14 +266,14 @@
       "youtube_channel_id": "UC-bk3CDvTwt2TqPHykduhcQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ/live",
       "video_id": "8SmxYkHwcaM",
-      "verified_at": "2026-12-24T20:08:27.562568+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "MX:El Heraldo",
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "CeKYft42mPM",
-      "verified_at": "2026-12-24T20:08:27.182019+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "HN:HCH",
@@ -287,7 +287,7 @@
       "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
       "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
       "video_id": "w5e3YF4sckM",
-      "verified_at": "2026-12-24T20:08:27.046639+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "CR:SINART",
@@ -308,7 +308,7 @@
       "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "rmmGQXCdeJ4",
-      "verified_at": "2026-12-24T20:08:27.105781+00:00"
+      "verified_at": "2026-12-24T20:28:13.763556+00:00"
     },
     {
       "id": "PT:Euronews Português",
