@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:58:32.979116+00:00",
+  "generated_at": "2026-12-24T21:08:26.442002+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -134,6 +134,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "Lb9vDyB2Fxc",
       "verified_at": "2026-12-24T20:58:27.396770+00:00"
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "video_id": "Jhsk5TVpqss",
+      "verified_at": "2026-12-24T21:08:23.478318+00:00"
     },
     {
       "id": "CL:TVN",
@@ -288,6 +295,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-24T20:58:26.933560+00:00"
+    },
+    {
+      "id": "CR:Teletica",
+      "youtube_channel_id": "UCOC6n5gbktagxIUrQrp42yw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw/live",
+      "video_id": "PG3JJlM_Hz0",
+      "verified_at": "2026-12-24T21:08:24.671016+00:00"
     },
     {
       "id": "PA:Telemetro",
