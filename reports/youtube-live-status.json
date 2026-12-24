@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:58:26.972476+00:00",
+  "generated_at": "2026-12-24T12:08:22.110812+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -248,6 +248,13 @@
       "verified_at": "2026-12-24T11:58:21.343606+00:00"
     },
     {
+      "id": "MX:Imagen Noticias",
+      "youtube_channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
+      "video_id": "dE1qx2i8-SE",
+      "verified_at": "2026-12-24T12:08:19.261295+00:00"
+    },
+    {
       "id": "MX:N+",
       "youtube_channel_id": "UCUsm-fannqOY02PNN67C0KA",
       "youtube_live_url": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA/live",
@@ -281,6 +288,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "AOxaftDeiTA",
       "verified_at": "2026-12-24T11:58:24.605836+00:00"
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "yfV7_nSzPEc",
+      "verified_at": "2026-12-24T12:08:19.377520+00:00"
     },
     {
       "id": "CR:Multimedios Canal 8",
