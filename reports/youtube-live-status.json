@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T05:48:30.059994+00:00",
+  "generated_at": "2026-12-24T05:58:19.939917+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -239,6 +239,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw/live",
       "video_id": "XuZAl-ZPEcA",
       "verified_at": "2026-12-24T05:48:24.507858+00:00"
+    },
+    {
+      "id": "AO:TV Girassol",
+      "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
+      "video_id": "4Q4tIRSKFNo",
+      "verified_at": "2026-12-24T05:58:18.193523+00:00"
     }
   ]
 }
