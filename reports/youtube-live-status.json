@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:28:38.445386+00:00",
+  "generated_at": "2026-12-24T15:38:21.384302+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -225,6 +225,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-24T15:28:28.408127+00:00"
+    },
+    {
+      "id": "CO:Canal Capital",
+      "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
+      "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
+      "video_id": "daLaPb5AYPY",
+      "verified_at": "2026-12-24T15:38:20.055958+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
