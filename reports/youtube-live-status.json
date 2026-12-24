@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T10:28:25.674479+00:00",
+  "generated_at": "2026-12-24T10:38:22.961937+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "5A-hSUZROto",
-      "verified_at": "2026-12-24T10:18:24.204968+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CL:T13",
@@ -70,7 +70,7 @@
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "05ShXJm60dI",
-      "verified_at": "2026-12-24T10:18:23.399479+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
       "video_id": "g8i5YxhylHM",
-      "verified_at": "2026-12-24T10:18:24.029213+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -119,21 +119,21 @@
       "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
       "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
       "video_id": "YV-ZMCeicNQ",
-      "verified_at": "2026-12-24T10:18:23.274940+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CL:Bío-Bío TV",
       "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "Lb9vDyB2Fxc",
-      "verified_at": "2026-12-24T10:18:23.766133+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CL:Agricultura TV",
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "wuHUeLR_c3I",
-      "verified_at": "2026-12-24T10:18:24.114474+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CL:TVN",
@@ -147,21 +147,21 @@
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "K1Croxi4FeU",
-      "verified_at": "2026-12-24T10:18:23.483711+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "PE:Exitosa",
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "x9y7ZSjLpXs",
-      "verified_at": "2026-12-24T10:18:23.865391+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "PY:ABC TV",
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "PZA-3ibyIrA",
-      "verified_at": "2026-12-24T10:18:23.680312+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -183,6 +183,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-24T10:28:22.908851+00:00"
+    },
+    {
+      "id": "EC:RTS",
+      "youtube_channel_id": "UCbJlOuKPXNgdSk4CjEgqvjA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCbJlOuKPXNgdSk4CjEgqvjA/live",
+      "video_id": "EL_cOEK4eEA",
+      "verified_at": "2026-12-24T10:38:22.335155+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -266,7 +273,7 @@
       "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
       "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
       "video_id": "7nmb5ICXato",
-      "verified_at": "2026-12-24T10:18:23.951579+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     },
     {
       "id": "PT:Euronews Português",
@@ -280,7 +287,7 @@
       "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
       "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
       "video_id": "HejoiIiG2ps",
-      "verified_at": "2026-12-24T10:18:23.583366+00:00"
+      "verified_at": "2026-12-24T10:38:12.865831+00:00"
     }
   ]
 }
