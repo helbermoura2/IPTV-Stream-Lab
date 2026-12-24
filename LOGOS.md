@@ -34,3 +34,21 @@ The catalog uses resized PNG copies of the files below. SVG sources were rasteri
 | Canal 4 | [Source file](https://commons.wikimedia.org/wiki/File:Canal_4_Logo.jpg) | NewAngus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | teleSUR | [Source file](https://commons.wikimedia.org/wiki/File:TeleSUR_logo_%28textless%29.svg) | Designer: Manuelozky; Contributor: Manuel Alejandro | Public domain |
 | Globovisión | [Source file](https://commons.wikimedia.org/wiki/File:Logo-Globovisi%C3%B3n.png) | Globovisión | Public domain |
+
+## TV Aberta trial (2026-12-24)
+
+Logos conferidos na página do arquivo no Wikimedia Commons em
+2026-12-24; o catálogo aponta para a renderização PNG do Commons.
+Record fica sem logo publicado (placeholder com o nome): o logotipo
+atual só foi encontrado em uso restrito na Wikipédia pt, sem licença
+livre conferida.
+
+| Channel | Source | Author | License |
+| --- | --- | --- | --- |
+| Globo | [Source file](https://commons.wikimedia.org/wiki/File:TV_Globo_logo_(April_2025).svg) | TV Globo | Public domain |
+| Band | [Source file](https://commons.wikimedia.org/wiki/File:Band_2026_logo.png) | Grupo Bandeirantes de Comunicação | Public domain |
+| SBT | [Source file](https://commons.wikimedia.org/wiki/File:Logotipo_do_SBT_(2025).png) | Lofta2 | CC0 |
+| RedeTV | [Source file](https://commons.wikimedia.org/wiki/File:RedeTV!_2019_logo.png) | Unknown author | Public domain |
+| TV Gazeta | [Source file](https://commons.wikimedia.org/wiki/File:TV_Gazeta_2026.svg) | Fundação Casper Líbero | Public domain |
+| TV Cultura | [Source file](https://commons.wikimedia.org/wiki/File:Cultura_logo_2013.svg) | Fundação Padre Anchieta / Gabriel dos Santos | Public domain |
+| TV Brasil | [Source file](https://commons.wikimedia.org/wiki/File:TV_Brasil_logo_2023.svg) | Empresa Brasil de Comunicação S.A. - EBC | Public domain |

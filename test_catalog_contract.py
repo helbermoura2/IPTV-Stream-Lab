@@ -3,8 +3,8 @@ import json
 import unittest
 from pathlib import Path
 
-from export_catalog import (APP_ID_PATTERN, build, publishable_stream,
-                            resolved_fallback_ok)
+from export_catalog import (APP_ID_PATTERN, OFFICIAL_PAGE_URLS, build,
+                            publishable_stream, resolved_fallback_ok)
 
 
 class CatalogContractTest(unittest.TestCase):
@@ -143,12 +143,69 @@ class CatalogContractTest(unittest.TestCase):
         # channels.json saem marcados no exportado.
         exported = build(self.channels)["channels"]
         self.assertEqual(
-            [e["id"] for e in exported if e.get("collection")],
+            [e["id"] for e in exported if e.get("collection") == "mundo-2"],
             [c["country"] + ":" + c["name"] for c in self.channels
              if c.get("collection") == "mundo-2"])
-        self.assertTrue(all(
-            e["collection"] == "mundo-2"
-            for e in exported if e.get("collection")))
+
+    def test_tv_aberta_trial_order_and_official_pages(self):
+        # TV Aberta trial (2026-12-24): ordem firmada pelo dono e só
+        # página oficial da emissora; nenhum restream/HLS de
+        # terceiros entra como sinal destes canais.
+        exported = [e for e in build(self.channels)["channels"]
+                    if e.get("collection") == "tv-aberta"]
+        self.assertEqual(
+            [e["name"] for e in exported],
+            ["Globo", "Band", "SBT", "Record", "RedeTV", "TV Gazeta",
+             "TV Cultura", "TV Brasil"])
+        self.assertEqual(
+            [e["official_page_url"] for e in exported],
+            ["https://globoplay.globo.com/",
+             "https://www.band.com.br/ao-vivo",
+             "https://mais.sbt.com.br/",
+             "https://recordplus.com/",
+             "https://www.redetv.uol.com.br/aovivo",
+             "https://www.tvgazeta.com.br/aovivo/",
+             "https://culturaplay.tvcultura.com.br/",
+             "https://tvbrasil.ebc.com.br/webtv"])
+        for entry in exported:
+            self.assertIn(entry["official_page_url"], OFFICIAL_PAGE_URLS)
+            self.assertTrue(entry["official_page_url"].startswith("https://"))
+        # Só Cultura (HLS oficial já publicado) tem fallback; os
+        # demais não carregam stream nenhum, e TV Brasil mantém o
+        # YouTube oficial que já tinha no Mundo 2.
+        by_name = {e["name"]: e for e in exported}
+        for name in ("Globo", "Band", "SBT", "Record", "RedeTV",
+                     "TV Gazeta", "TV Brasil"):
+            self.assertEqual(by_name[name]["fallbacks"], [])
+        self.assertEqual(
+            by_name["TV Cultura"]["fallbacks"],
+            ["https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"])
+        self.assertEqual(by_name["TV Brasil"]["youtube_channel_id"],
+                         "UCSv9d0kQegylHWpP83jWSQg")
+        for name in ("Globo", "Band", "SBT", "Record", "RedeTV",
+                     "TV Gazeta", "TV Cultura"):
+            self.assertIsNone(by_name[name]["youtube_channel_id"])
+
+    def test_official_page_url_allowlist_is_exact(self):
+        base = {"name": "Globo", "country": "BR",
+                "collection": "tv-aberta",
+                "official_page_url": "https://globoplay.globo.com/"}
+        entry = build([base])["channels"][0]
+        self.assertEqual(entry["official_page_url"],
+                         "https://globoplay.globo.com/")
+        # Host parecido, http, caminho inventado e página fora da
+        # lista TV Aberta são recusados, nunca exportados em silêncio.
+        for bad in ("http://globoplay.globo.com/",
+                    "https://globoplay.globo.com.evil.example/",
+                    "https://globoplay.globo.com/canal-inventado",
+                    "https://example.com/aovivo"):
+            with self.assertRaises(ValueError):
+                build([{**base, "official_page_url": bad}])
+        with self.assertRaises(ValueError):
+            build([{k: v for k, v in base.items() if k != "collection"}])
+        # Sem página, o campo simplesmente não viaja (app antigo).
+        plain = build([{"name": "TN", "country": "AR"}])["channels"][0]
+        self.assertNotIn("official_page_url", plain)
 
 
 

@@ -1651,6 +1651,259 @@
     }
   },
   {
+    "name": "Globo",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://globoplay.globo.com/",
+    "official_page_url": "https://globoplay.globo.com/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TV_Globo_logo_%28April_2025%29.svg/500px-TV_Globo_logo_%28April_2025%29.svg.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TV_Globo_logo_(April_2025).svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "TV Globo"
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "Band",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://www.band.com.br/ao-vivo",
+    "official_page_url": "https://www.band.com.br/ao-vivo",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Band_2026_logo.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "Grupo Bandeirantes de Comunicação"
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "SBT",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://mais.sbt.com.br/",
+    "official_page_url": "https://mais.sbt.com.br/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Logotipo_do_SBT_%282025%29.png/500px-Logotipo_do_SBT_%282025%29.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Logotipo_do_SBT_(2025).png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "CC0",
+      "author": "Lofta2"
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "Record",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://recordplus.com/",
+    "official_page_url": "https://recordplus.com/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "pending_official_review",
+      "url": null,
+      "source_page": "https://recordplus.com/",
+      "format": null,
+      "redistribution_approved": false,
+      "verification_note": "Logotipo atual da Record só encontrado em uso restrito (Wikipédia pt, sem licença livre conferida em 2026-12-24); placeholder com o nome até fonte redistribuível ser conferida."
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "RedeTV",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://www.redetv.uol.com.br/aovivo",
+    "official_page_url": "https://www.redetv.uol.com.br/aovivo",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/RedeTV%21_2019_logo.png/500px-RedeTV%21_2019_logo.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:RedeTV!_2019_logo.png",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "Unknown author"
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "TV Gazeta",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://www.tvgazeta.com.br/aovivo/",
+    "official_page_url": "https://www.tvgazeta.com.br/aovivo/",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "official_page"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/250px-TV_Gazeta_2026.svg.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TV_Gazeta_2026.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "Fundação Casper Líbero"
+    },
+    "catalog_trial": {
+      "enabled": true,
+      "verification_note": "TV Aberta trial 2026-12-24: sem HLS/YouTube oficial publicável; só a página oficial da emissora, aberta pelo app. Reprodução na TV do dono ainda não confirmada: trial para teste. Nenhum restream ou HLS de terceiros."
+    }
+  },
+  {
+    "name": "TV Cultura",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://cultura.uol.com.br/aovivo/",
+    "official_page_url": "https://culturaplay.tvcultura.com.br/",
+    "sources": [
+      {
+        "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+        "authorized": false,
+        "review": "pending",
+        "reference": "https://cultura.uol.com.br/aovivo/",
+        "technical_status": "hls_sample_h264_aac",
+        "distribution_status": "not_approved",
+        "br_playback_verified": false,
+        "catalog_trial": {
+          "enabled": true,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "verification_note": "Sinal público oficial com imagem horizontal identificada e áudio no teste técnico. Reprodução em Android TV pendente."
+        }
+      }
+    ],
+    "playback_policy": {
+      "priority": [
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/500px-Cultura_logo_2013.svg.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cultura_logo_2013.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "Fundação Padre Anchieta (original logo). Gabriel dos Santos (SVG version)."
+    }
+  },
+  {
+    "name": "TV Brasil",
+    "country": "BR",
+    "collection": "tv-aberta",
+    "official": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+    "official_page_url": "https://tvbrasil.ebc.com.br/webtv",
+    "sources": [],
+    "playback_policy": {
+      "priority": [
+        "youtube_official",
+        "approved_hls_dash"
+      ],
+      "auto_reconnect": true,
+      "live_only": true,
+      "retry_seconds": 60
+    },
+    "youtube": {
+      "channel_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "identity_verified": true,
+      "official_review_status": "approved",
+      "br_playback_verified": false,
+      "embed_verified": false,
+      "identity_reference": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg",
+      "catalog_trial": {
+        "enabled": true,
+        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
+      }
+    },
+    "logo": {
+      "status": "approved",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/500px-TV_Brasil_logo_2023.svg.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TV_Brasil_logo_2023.svg",
+      "format": "png",
+      "redistribution_approved": true,
+      "license": "Public domain",
+      "author": "Empresa Brasil de Comunicação S.A. - EBC"
+    }
+  },
+  {
     "name": "Canal TDC",
     "country": "AR",
     "official": "https://tdconline.com.ar/",
@@ -1698,36 +1951,6 @@
           "video_codec": "h264",
           "audio_codec": "aac",
           "verification_note": "HLS da página oficial. Imagem horizontal identificada e áudio verificados; teste na TV no Brasil pendente."
-        }
-      }
-    ],
-    "playback_policy": {
-      "priority": [
-        "approved_hls_dash"
-      ],
-      "auto_reconnect": true,
-      "live_only": true,
-      "retry_seconds": 60
-    }
-  },
-  {
-    "name": "TV Cultura",
-    "country": "BR",
-    "official": "https://cultura.uol.com.br/aovivo/",
-    "sources": [
-      {
-        "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
-        "authorized": false,
-        "review": "pending",
-        "reference": "https://cultura.uol.com.br/aovivo/",
-        "technical_status": "hls_sample_h264_aac",
-        "distribution_status": "not_approved",
-        "br_playback_verified": false,
-        "catalog_trial": {
-          "enabled": true,
-          "video_codec": "h264",
-          "audio_codec": "aac",
-          "verification_note": "Sinal público oficial com imagem horizontal identificada e áudio no teste técnico. Reprodução em Android TV pendente."
         }
       }
     ],
@@ -3372,35 +3595,6 @@
       "catalog_trial": {
         "enabled": true,
         "verification_note": "Sinal oficial verificado na pesquisa de expansão em 2026-12-21 (live/HLS tocando; teste fora do Brasil). Reprodução no Brasil ainda não confirmada: trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
-      }
-    }
-  },
-  {
-    "name": "TV Brasil",
-    "country": "BR",
-    "collection": "mundo-2",
-    "official": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
-    "sources": [],
-    "playback_policy": {
-      "priority": [
-        "youtube_official",
-        "approved_hls_dash"
-      ],
-      "auto_reconnect": true,
-      "live_only": true,
-      "retry_seconds": 60
-    },
-    "youtube": {
-      "channel_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
-      "channel_id": "UCSv9d0kQegylHWpP83jWSQg",
-      "identity_verified": true,
-      "official_review_status": "approved",
-      "br_playback_verified": false,
-      "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg",
-      "catalog_trial": {
-        "enabled": true,
-        "verification_note": "Sinal oficial em trial na pesquisa de expansão em 2026-12-21 (horário, geo ou amarração pendentes). Trial para teste na TV do dono. Após confirmar, virar br_playback_verified e remover o trial; se falhar, desativar o trial."
       }
     }
   },
