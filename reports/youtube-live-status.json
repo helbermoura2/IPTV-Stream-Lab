@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T23:28:26.452474+00:00",
+  "generated_at": "2026-12-24T23:38:21.712412+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -76,8 +76,8 @@
       "id": "CO:Cablenoticias",
       "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
-      "video_id": "AnZUH5PDCBc",
-      "verified_at": "2026-12-24T23:28:13.514462+00:00"
+      "video_id": "j4v58SRuiqI",
+      "verified_at": "2026-12-24T23:38:18.493005+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -105,7 +105,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "QNgdbGAxxMM",
-      "verified_at": "2026-12-24T23:28:13.514462+00:00"
+      "verified_at": "2026-12-24T23:38:18.054919+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -168,7 +168,7 @@
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "5QRl4HOY2iw",
-      "verified_at": "2026-12-24T23:28:13.514462+00:00"
+      "verified_at": "2026-12-24T23:38:18.395196+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -192,6 +192,13 @@
       "verified_at": "2026-12-24T23:28:22.378735+00:00"
     },
     {
+      "id": "CO:Canal Capital",
+      "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
+      "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
+      "video_id": "6pkmsCSy8YU",
+      "verified_at": "2026-12-24T23:38:19.881164+00:00"
+    },
+    {
       "id": "VE:VTV Canal 8",
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
@@ -203,7 +210,7 @@
       "youtube_channel_id": "UCfQPeIIXEXyyVFLo0bmlmlw",
       "youtube_live_url": "https://www.youtube.com/channel/UCfQPeIIXEXyyVFLo0bmlmlw/live",
       "video_id": "p1kuovQMZAU",
-      "verified_at": "2026-12-24T23:18:24.853215+00:00"
+      "verified_at": "2026-12-24T23:38:11.728284+00:00"
     },
     {
       "id": "BR:Canal Gov",
@@ -301,7 +308,7 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "tiQl9IkedD4",
-      "verified_at": "2026-12-24T23:28:13.514462+00:00"
+      "verified_at": "2026-12-24T23:38:18.216196+00:00"
     },
     {
       "id": "PA:TVN Noticias",
