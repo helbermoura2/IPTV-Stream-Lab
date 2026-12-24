@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:58:30.919109+00:00",
+  "generated_at": "2026-12-24T22:08:20.828445+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -115,6 +115,13 @@
       "verified_at": "2026-12-24T21:58:22.740108+00:00"
     },
     {
+      "id": "BR:TV Brasil",
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "video_id": "esBWrfbHgD4",
+      "verified_at": "2026-12-24T22:08:19.070688+00:00"
+    },
+    {
       "id": "AR:Canal 26",
       "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
@@ -148,6 +155,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "Lb9vDyB2Fxc",
       "verified_at": "2026-12-24T21:58:24.460712+00:00"
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "video_id": "kqQddRrx-nQ",
+      "verified_at": "2026-12-24T22:08:18.520788+00:00"
     },
     {
       "id": "CL:TVN",
@@ -267,6 +281,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "CeKYft42mPM",
       "verified_at": "2026-12-24T21:58:25.011032+00:00"
+    },
+    {
+      "id": "GT:Canal 3 Guatemala",
+      "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+      "video_id": "diefbr0LKC0",
+      "verified_at": "2026-12-24T22:08:19.321010+00:00"
     },
     {
       "id": "HN:HCH",
