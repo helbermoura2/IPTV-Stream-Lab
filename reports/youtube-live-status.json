@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:28:25.664508+00:00",
+  "generated_at": "2026-12-24T18:38:22.495781+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "HMeqYDmTmtY",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.136651+00:00"
     },
     {
       "id": "EC:TC Televisión",
@@ -112,7 +112,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "ibb4P8rIC08",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.041832+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -161,7 +161,7 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "aPWsP8cVui4",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.265142+00:00"
     },
     {
       "id": "PE:Willax",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "IMlX0JCdQBQ",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.582149+00:00"
     },
     {
       "id": "HN:HCH",
@@ -294,21 +294,21 @@
       "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "GQWlGyHIxvw",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.672704+00:00"
     },
     {
       "id": "HN:GO TV",
       "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
       "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
       "video_id": "0BtFIIgaYt0",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.475353+00:00"
     },
     {
       "id": "NI:TN8",
       "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "4pSQeoTUUoY",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.764381+00:00"
     },
     {
       "id": "CR:SINART",
@@ -329,7 +329,7 @@
       "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "tJh5fMqvBMU",
-      "verified_at": "2026-12-24T18:28:13.915539+00:00"
+      "verified_at": "2026-12-24T18:38:19.376048+00:00"
     },
     {
       "id": "PT:Euronews Português",
