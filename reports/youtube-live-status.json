@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:48:30.322775+00:00",
+  "generated_at": "2026-12-24T00:58:22.248773+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -57,6 +57,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "video_id": "5eZGpwZyJB8",
       "verified_at": "2026-12-24T00:48:23.036358+00:00"
+    },
+    {
+      "id": "CL:Meganoticias Ahora",
+      "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
+      "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
+      "video_id": "XFFIzwN-YAk",
+      "verified_at": "2026-12-24T00:58:19.624329+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -323,6 +330,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-24T00:48:25.887536+00:00"
+    },
+    {
+      "id": "CR:Noticias Repretel",
+      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+      "video_id": "GXUa1WEVm3I",
+      "verified_at": "2026-12-24T00:58:20.112671+00:00"
     },
     {
       "id": "PA:Telemetro",
