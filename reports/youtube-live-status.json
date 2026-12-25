@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T16:28:34.254665+00:00",
+  "generated_at": "2026-12-25T16:38:22.327728+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "ckIIk50TaHU",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:19.888237+00:00"
     },
     {
       "id": "CL:T13",
@@ -98,21 +98,21 @@
       "youtube_channel_id": "UCR3TOnFWDeAlT-Ho6LueDmg",
       "youtube_live_url": "https://www.youtube.com/channel/UCR3TOnFWDeAlT-Ho6LueDmg/live",
       "video_id": "VwWqQhXR1hY",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:19.987847+00:00"
     },
     {
       "id": "BR:TV Gazeta",
       "youtube_channel_id": "UCwQ6N3gJGWFG8bXgaxkedIw",
       "youtube_live_url": "https://www.youtube.com/channel/UCwQ6N3gJGWFG8bXgaxkedIw/live",
       "video_id": "Nr9muBR6v9Y",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:20.079429+00:00"
     },
     {
       "id": "BR:TV Brasil",
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "jJOY0q6aDM8",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:20.168452+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -238,14 +238,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "-MWjjSV2qS4",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:19.804394+00:00"
     },
     {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "m11b5iaDauQ",
-      "verified_at": "2026-12-25T16:28:19.105059+00:00"
+      "verified_at": "2026-12-25T16:38:19.724749+00:00"
     },
     {
       "id": "CR:SINART",
