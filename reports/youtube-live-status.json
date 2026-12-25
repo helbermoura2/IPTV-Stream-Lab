@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:01:49.994567+00:00",
+  "generated_at": "2026-12-25T00:08:24.675954+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -157,6 +157,13 @@
       "verified_at": "2026-12-24T23:58:25.873465+00:00"
     },
     {
+      "id": "PE:Exitosa",
+      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+      "video_id": "Jk1aJX60JNA",
+      "verified_at": "2026-12-25T00:08:22.183983+00:00"
+    },
+    {
       "id": "BO:Cadena A",
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
@@ -183,6 +190,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-24T23:58:25.873465+00:00"
+    },
+    {
+      "id": "CO:RTVC Noticias",
+      "youtube_channel_id": "UCykAfJIwT4VSQDFdRrZ1DXA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCykAfJIwT4VSQDFdRrZ1DXA/live",
+      "video_id": "PYMQK0UTJmw",
+      "verified_at": "2026-12-25T00:08:23.048335+00:00"
     },
     {
       "id": "CO:Canal Capital",
@@ -276,11 +290,25 @@
       "verified_at": "2026-12-24T23:58:25.873465+00:00"
     },
     {
+      "id": "GT:Canal 3 Guatemala",
+      "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+      "video_id": "fDp1Tkek3F4",
+      "verified_at": "2026-12-25T00:08:22.080799+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "WCOBi2AMZaM",
       "verified_at": "2026-12-25T00:01:49.522710+00:00"
+    },
+    {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "l3TfaZNJlkI",
+      "verified_at": "2026-12-25T00:08:22.013296+00:00"
     },
     {
       "id": "CR:SINART",
