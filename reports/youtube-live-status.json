@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T03:28:29.840085+00:00",
+  "generated_at": "2026-12-25T03:38:21.160223+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "txxEBibLUO0",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:18.959028+00:00"
     },
     {
       "id": "CL:T13",
@@ -77,7 +77,7 @@
       "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
       "video_id": "j4v58SRuiqI",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:19.063594+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -161,7 +161,7 @@
       "youtube_channel_id": "UCKzo7oVJPgzN7FVRHo0WC-Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q/live",
       "video_id": "B1nDMZgEB_k",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:19.132814+00:00"
     },
     {
       "id": "BR:Canal Gov",
@@ -238,21 +238,21 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "CeKYft42mPM",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:18.831341+00:00"
     },
     {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "4WJDi4Cv06E",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:19.197613+00:00"
     },
     {
       "id": "CR:SINART",
       "youtube_channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
       "youtube_live_url": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
       "video_id": "H63In4CVJME",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:18.742794+00:00"
     },
     {
       "id": "CR:Multimedios Canal 8",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
       "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
       "video_id": "PFwNkP0dh3c",
-      "verified_at": "2026-12-25T03:28:13.501648+00:00"
+      "verified_at": "2026-12-25T03:38:18.889750+00:00"
     }
   ]
 }
