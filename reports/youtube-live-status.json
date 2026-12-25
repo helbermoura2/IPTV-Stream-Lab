@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:30:09.496308+00:00",
+  "generated_at": "2026-12-25T14:35:26.611606+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -98,14 +98,14 @@
       "youtube_channel_id": "UCR3TOnFWDeAlT-Ho6LueDmg",
       "youtube_live_url": "https://www.youtube.com/channel/UCR3TOnFWDeAlT-Ho6LueDmg/live",
       "video_id": "VwWqQhXR1hY",
-      "verified_at": "2026-12-25T14:30:08.663722+00:00"
+      "verified_at": "2026-12-25T14:35:24.776672+00:00"
     },
     {
       "id": "BR:TV Gazeta",
       "youtube_channel_id": "UCwQ6N3gJGWFG8bXgaxkedIw",
       "youtube_live_url": "https://www.youtube.com/channel/UCwQ6N3gJGWFG8bXgaxkedIw/live",
       "video_id": "Nr9muBR6v9Y",
-      "verified_at": "2026-12-25T14:30:08.898594+00:00"
+      "verified_at": "2026-12-25T14:35:24.938139+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -196,7 +196,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "2saalQ6KW_U",
-      "verified_at": "2026-12-25T14:30:07.060273+00:00"
+      "verified_at": "2026-12-25T14:35:17.432680+00:00"
     },
     {
       "id": "MX:Milenio",
