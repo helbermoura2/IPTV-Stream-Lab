@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:28:28.993338+00:00",
+  "generated_at": "2026-12-25T00:38:24.564493+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -154,7 +154,7 @@
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "Jk1aJX60JNA",
-      "verified_at": "2026-12-25T00:18:27.826011+00:00"
+      "verified_at": "2026-12-25T00:38:13.940852+00:00"
     },
     {
       "id": "BO:Cadena A",
@@ -185,18 +185,11 @@
       "verified_at": "2026-12-25T00:28:24.313468+00:00"
     },
     {
-      "id": "CO:RTVC Noticias",
-      "youtube_channel_id": "UCykAfJIwT4VSQDFdRrZ1DXA",
-      "youtube_live_url": "https://www.youtube.com/channel/UCykAfJIwT4VSQDFdRrZ1DXA/live",
-      "video_id": "PYMQK0UTJmw",
-      "verified_at": "2026-12-25T00:18:27.937000+00:00"
-    },
-    {
       "id": "CO:Canal Capital",
       "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
       "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
       "video_id": "H-srMrhySrs",
-      "verified_at": "2026-12-25T00:18:26.439069+00:00"
+      "verified_at": "2026-12-25T00:38:13.940852+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -280,7 +273,7 @@
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "fDp1Tkek3F4",
-      "verified_at": "2026-12-25T00:18:27.721184+00:00"
+      "verified_at": "2026-12-25T00:38:13.940852+00:00"
     },
     {
       "id": "HN:HCH",
@@ -290,11 +283,18 @@
       "verified_at": "2026-12-25T00:28:25.303016+00:00"
     },
     {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "Uw6OgVI-CEQ",
+      "verified_at": "2026-12-25T00:38:22.074782+00:00"
+    },
+    {
       "id": "NI:TN8",
       "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "l3TfaZNJlkI",
-      "verified_at": "2026-12-25T00:18:27.626975+00:00"
+      "verified_at": "2026-12-25T00:38:13.940852+00:00"
     },
     {
       "id": "CR:SINART",
