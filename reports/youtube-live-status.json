@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:58:25.955524+00:00",
+  "generated_at": "2026-12-25T01:08:19.408765+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -262,6 +262,13 @@
       "verified_at": "2026-12-25T00:58:22.770143+00:00"
     },
     {
+      "id": "MX:Canal 22",
+      "youtube_channel_id": "UCwFaHK7ir817prgY5Y-qemw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCwFaHK7ir817prgY5Y-qemw/live",
+      "video_id": "KpTqH1ux84o",
+      "verified_at": "2026-12-25T01:08:18.317930+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
@@ -273,7 +280,7 @@
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "Uw6OgVI-CEQ",
-      "verified_at": "2026-12-25T00:58:13.462522+00:00"
+      "verified_at": "2026-12-25T01:08:17.454419+00:00"
     },
     {
       "id": "NI:TN8",
