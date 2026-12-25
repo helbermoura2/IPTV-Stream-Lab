@@ -1811,16 +1811,16 @@
       "author": "Unknown author"
     },
     "youtube": {
-      "channel_url": "https://www.youtube.com/channel/UCb40meUp8tmOohWKaBWvs9w/live",
-      "channel_id": "UCb40meUp8tmOohWKaBWvs9w",
+      "channel_url": "https://www.youtube.com/channel/UCd7VVhgnd2eCv9JEghvR_1w/live",
+      "channel_id": "UCd7VVhgnd2eCv9JEghvR_1w",
       "identity_verified": true,
       "official_review_status": "approved",
       "br_playback_verified": false,
       "embed_verified": false,
-      "identity_reference": "https://www.youtube.com/channel/UCb40meUp8tmOohWKaBWvs9w",
+      "identity_reference": "https://www.youtube.com/channel/UCd7VVhgnd2eCv9JEghvR_1w",
       "catalog_trial": {
         "enabled": true,
-        "verification_note": "Notícias RedeTV oficial (@noticiasredetv): jornalismo/esporte ao vivo por programa; sem live, player oficial redetv.uol.com.br/aovivo na quadra. TV Aberta 2026-12-25 (Helber: transmissões dentro dos quadrantes do mosaico, busca exaustiva oficial): live oficial do YouTube da emissora quando houver, resolvida pelo snapshot; sem live, player oficial da emissora na quadra. Trial até o veredito dele na TV. Nenhum restream/HLS de terceiros."
+        "verification_note": "RedeTV! oficial principal (@redetv): lives de jornalismo/esporte/eventos quando houver, não linear 24h comprovado; sem live, player oficial redetv.uol.com.br/aovivo na quadra. Notícias RedeTV (@noticiasredetv) é o canal de jornalismo separado. TV Aberta 2026-12-25 (Helber: transmissões dentro dos quadrantes do mosaico, busca exaustiva oficial): live oficial resolvida pelo snapshot; sem live, player oficial da emissora na quadra. Trial até o veredito dele na TV. Nenhum restream/HLS de terceiros."
       }
     }
   },
