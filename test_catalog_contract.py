@@ -184,7 +184,7 @@ class CatalogContractTest(unittest.TestCase):
                          "UCSv9d0kQegylHWpP83jWSQg")
         for name in ("Globo", "Band", "SBT", "Record", "RedeTV",
                      "TV Gazeta", "TV Cultura"):
-            self.assertIsNone(by_name[name]["youtube_channel_id"])
+            self.assertEqual(bool(by_name[name]["youtube_channel_id"]), name in ("Band", "SBT", "RedeTV", "TV Gazeta"), name)
 
     def test_official_page_url_allowlist_is_exact(self):
         base = {"name": "Globo", "country": "BR",
