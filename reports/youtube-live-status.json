@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:28:35.195046+00:00",
+  "generated_at": "2026-12-26T02:38:24.769900+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -189,7 +189,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "3-0HIx1nzWo",
-      "verified_at": "2026-12-26T02:28:14.753877+00:00"
+      "verified_at": "2026-12-26T02:38:22.132270+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -238,14 +238,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "xKacbxAhGws",
-      "verified_at": "2026-12-26T02:28:14.753877+00:00"
+      "verified_at": "2026-12-26T02:38:22.218433+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "4kCfY1qFBjM",
-      "verified_at": "2026-12-26T02:28:14.753877+00:00"
+      "verified_at": "2026-12-26T02:38:22.323210+00:00"
     },
     {
       "id": "HN:HCH",
