@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T21:58:41.870350+00:00",
+  "generated_at": "2026-12-26T22:08:24.844836+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -80,6 +80,13 @@
       "verified_at": "2026-12-26T21:58:26.614943+00:00"
     },
     {
+      "id": "UY:Canal 5",
+      "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
+      "video_id": "mGzwegaTgb0",
+      "verified_at": "2026-12-26T22:08:23.236116+00:00"
+    },
+    {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
@@ -127,6 +134,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
       "video_id": "71D28tOwxoE",
       "verified_at": "2026-12-26T21:58:26.614943+00:00"
+    },
+    {
+      "id": "PE:TVPerú Noticias",
+      "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
+      "video_id": "IpwlwID04vg",
+      "verified_at": "2026-12-26T22:08:22.400250+00:00"
     },
     {
       "id": "PE:Willax",
@@ -225,6 +239,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw/live",
       "video_id": "SM864ZgPpG8",
       "verified_at": "2026-12-26T21:58:26.614943+00:00"
+    },
+    {
+      "id": "NI:Viva Nicaragua",
+      "youtube_channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
+      "video_id": "7oExNImqZjs",
+      "verified_at": "2026-12-26T22:08:23.485516+00:00"
     },
     {
       "id": "CR:SINART",
