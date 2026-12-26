@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T00:18:31.400397+00:00",
+  "generated_at": "2026-12-26T00:28:22.263117+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "JTloxrncGxA",
-      "verified_at": "2026-12-26T00:08:34.810104+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -168,7 +168,7 @@
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
       "video_id": "FCv4fZeJXeM",
-      "verified_at": "2026-12-26T00:08:32.278824+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "BR:Canal Gov",
@@ -238,14 +238,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "uQW2sOt04hs",
-      "verified_at": "2026-12-26T00:08:33.602193+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "NIUZPW5JobM",
-      "verified_at": "2026-12-26T00:08:34.748787+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "HN:HCH",
@@ -259,14 +259,14 @@
       "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "MxTOjko9A34",
-      "verified_at": "2026-12-26T00:08:34.992023+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "NI:100 Noticias",
       "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
       "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
       "video_id": "mM0yJM1VQ2A",
-      "verified_at": "2026-12-26T00:08:35.670413+00:00"
+      "verified_at": "2026-12-26T00:28:13.933447+00:00"
     },
     {
       "id": "CR:SINART",
