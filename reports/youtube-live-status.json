@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:58:25.659446+00:00",
+  "generated_at": "2026-12-27T18:08:23.398223+00:00",
   "lives": [
     {
       "id": "AR:TN",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "youtube_live_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
       "video_id": "cb12KmMMDJA",
-      "verified_at": "2026-12-27T17:48:25.043341+00:00"
+      "verified_at": "2026-12-27T18:08:11.732413+00:00"
     },
     {
       "id": "AR:C5N",
@@ -227,6 +227,13 @@
       "verified_at": "2026-12-27T17:58:23.527530+00:00"
     },
     {
+      "id": "NI:La Prensa Nicaragua",
+      "youtube_channel_id": "UCc3cBMPnUvyP4-pz_nYuXGg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCc3cBMPnUvyP4-pz_nYuXGg/live",
+      "video_id": "3BfGZ9esQTw",
+      "verified_at": "2026-12-27T18:08:22.634463+00:00"
+    },
+    {
       "id": "CR:SINART",
       "youtube_channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
       "youtube_live_url": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
@@ -239,20 +246,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-27T17:58:22.741678+00:00"
-    },
-    {
-      "id": "CR:Noticias Repretel",
-      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
-      "video_id": "hAlTRD5FB0A",
-      "verified_at": "2026-12-27T17:48:25.101821+00:00"
-    },
-    {
-      "id": "PA:TVN Noticias",
-      "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
-      "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
-      "video_id": "NGT45jRM1Nc",
-      "verified_at": "2026-12-27T17:48:25.210243+00:00"
     },
     {
       "id": "PT:Euronews Português",
