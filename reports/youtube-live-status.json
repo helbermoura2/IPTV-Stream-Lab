@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T01:28:33.445438+00:00",
+  "generated_at": "2026-12-27T01:38:29.145098+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "CUsEZXXEtHI",
-      "verified_at": "2026-12-27T01:18:33.131300+00:00"
+      "verified_at": "2026-12-27T01:38:14.582113+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -136,18 +136,18 @@
       "verified_at": "2026-12-27T01:28:29.651829+00:00"
     },
     {
-      "id": "PE:TVPerú Noticias",
-      "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
-      "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
-      "video_id": "y0lbFRtx1kw",
-      "verified_at": "2026-12-27T01:18:32.969152+00:00"
-    },
-    {
       "id": "PE:Willax",
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "hEhaqcq5KuM",
       "verified_at": "2026-12-27T01:28:30.508623+00:00"
+    },
+    {
+      "id": "BO:ATB",
+      "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
+      "video_id": "srHsZDCf1IY",
+      "verified_at": "2026-12-27T01:38:27.390106+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -245,14 +245,7 @@
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "l0M1KrchJaw",
-      "verified_at": "2026-12-27T01:18:33.031151+00:00"
-    },
-    {
-      "id": "NI:TN8",
-      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
-      "video_id": "0d5wXoEbVlo",
-      "verified_at": "2026-12-27T01:18:33.235049+00:00"
+      "verified_at": "2026-12-27T01:38:14.582113+00:00"
     },
     {
       "id": "CR:SINART",
@@ -267,13 +260,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-27T01:28:29.481646+00:00"
-    },
-    {
-      "id": "CR:Noticias Repretel",
-      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
-      "video_id": "P4v4HJ3r80A",
-      "verified_at": "2026-12-27T01:18:33.464201+00:00"
     },
     {
       "id": "PT:Euronews Português",
