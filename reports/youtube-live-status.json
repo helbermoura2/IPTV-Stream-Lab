@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T21:58:34.544217+00:00",
+  "generated_at": "2026-12-27T22:08:24.451237+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -71,6 +71,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "4goyIJW3Yb0",
       "verified_at": "2026-12-27T21:58:22.604340+00:00"
+    },
+    {
+      "id": "UY:Canal 5",
+      "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
+      "video_id": "05Z3OSbgWc8",
+      "verified_at": "2026-12-27T22:08:22.123633+00:00"
     },
     {
       "id": "BR:Gaules",
