@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:58:26.635611+00:00",
+  "generated_at": "2026-12-27T13:08:22.785310+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -80,13 +80,6 @@
       "verified_at": "2026-12-27T12:58:20.766055+00:00"
     },
     {
-      "id": "EC:Teleamazonas",
-      "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
-      "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
-      "video_id": "D9x2cwo2EE0",
-      "verified_at": "2026-12-27T12:58:13.288349+00:00"
-    },
-    {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
@@ -98,7 +91,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "TJV2PFhSeHo",
-      "verified_at": "2026-12-27T12:58:13.288349+00:00"
+      "verified_at": "2026-12-27T13:08:19.461877+00:00"
     },
     {
       "id": "BR:SBT",
@@ -147,7 +140,7 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "KSYhVZMMg38",
-      "verified_at": "2026-12-27T12:58:13.288349+00:00"
+      "verified_at": "2026-12-27T13:08:19.546059+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
