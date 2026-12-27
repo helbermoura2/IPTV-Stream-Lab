@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:28:29.570540+00:00",
+  "generated_at": "2026-12-27T17:38:24.346160+00:00",
   "lives": [
     {
       "id": "AR:TN",
       "youtube_channel_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
       "youtube_live_url": "https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live",
       "video_id": "cb12KmMMDJA",
-      "verified_at": "2026-12-27T17:28:22.185053+00:00"
+      "verified_at": "2026-12-27T17:38:22.209725+00:00"
     },
     {
       "id": "AR:C5N",
@@ -91,7 +91,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "lhv3wPdlf34",
-      "verified_at": "2026-12-27T17:28:13.088500+00:00"
+      "verified_at": "2026-12-27T17:38:14.290895+00:00"
     },
     {
       "id": "BR:SBT",
@@ -224,7 +224,7 @@
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "k0Hgt1U8wAM",
-      "verified_at": "2026-12-27T17:28:13.088500+00:00"
+      "verified_at": "2026-12-27T17:38:14.290895+00:00"
     },
     {
       "id": "CR:SINART",
@@ -239,6 +239,20 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-27T17:28:24.420750+00:00"
+    },
+    {
+      "id": "CR:Noticias Repretel",
+      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+      "video_id": "hAlTRD5FB0A",
+      "verified_at": "2026-12-27T17:38:22.293539+00:00"
+    },
+    {
+      "id": "PA:TVN Noticias",
+      "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
+      "video_id": "NGT45jRM1Nc",
+      "verified_at": "2026-12-27T17:38:22.517111+00:00"
     },
     {
       "id": "PT:Euronews Português",
