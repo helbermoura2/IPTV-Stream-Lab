@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:28:24.606253+00:00",
+  "generated_at": "2026-12-27T20:38:29.167097+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -191,7 +191,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=41f90b1bc79055d595e5461d46b3f8a30d2af63b191aa01fc303c9caa3096e55&exp=1798403304"
+        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=bc57fb23ac704736c1bdb58c529c819e2ce4871ade7930ae080c028675441854&exp=1798403908"
       ],
       "live_only": true
     },
