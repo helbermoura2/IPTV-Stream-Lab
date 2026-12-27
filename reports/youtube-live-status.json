@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T06:18:31.042937+00:00",
+  "generated_at": "2026-12-27T06:28:24.045397+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -204,6 +204,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCUP6qv-_EIL0hwTsJaKYnvw/live",
       "video_id": "0j-UwUPyJO4",
       "verified_at": "2026-12-27T06:18:26.741718+00:00"
+    },
+    {
+      "id": "MX:Canal Once",
+      "youtube_channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
+      "youtube_live_url": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
+      "video_id": "dBqtm2Y9Rb0",
+      "verified_at": "2026-12-27T06:28:21.754341+00:00"
     },
     {
       "id": "MX:Multimedios",
