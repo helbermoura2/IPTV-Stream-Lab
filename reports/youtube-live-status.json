@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:28:28.402568+00:00",
+  "generated_at": "2026-12-27T15:38:22.232479+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
       "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
       "video_id": "O79x_EITKK0",
-      "verified_at": "2026-12-27T15:18:29.483858+00:00"
+      "verified_at": "2026-12-27T15:38:13.834733+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -133,7 +133,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "7P_Lwt7xCqU",
-      "verified_at": "2026-12-27T15:18:27.304704+00:00"
+      "verified_at": "2026-12-27T15:38:13.834733+00:00"
     },
     {
       "id": "CL:TVN",
@@ -147,14 +147,14 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "zKg2SltPeRQ",
-      "verified_at": "2026-12-27T15:18:27.223891+00:00"
+      "verified_at": "2026-12-27T15:38:13.834733+00:00"
     },
     {
       "id": "PE:Exitosa",
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "gomXcXzaa7k",
-      "verified_at": "2026-12-27T15:18:27.404694+00:00"
+      "verified_at": "2026-12-27T15:38:13.834733+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -252,7 +252,7 @@
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "d74AbK4a590",
-      "verified_at": "2026-12-27T15:18:27.140321+00:00"
+      "verified_at": "2026-12-27T15:38:13.834733+00:00"
     },
     {
       "id": "CR:SINART",
