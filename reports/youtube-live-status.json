@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T19:38:35.564675+00:00",
+  "generated_at": "2026-12-27T19:48:24.273406+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -225,6 +225,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-27T19:38:30.646145+00:00"
+    },
+    {
+      "id": "PA:TVN Panamá",
+      "youtube_channel_id": "UCYMbMvWq4RvJ9QysJqpAuew",
+      "youtube_live_url": "https://www.youtube.com/channel/UCYMbMvWq4RvJ9QysJqpAuew/live",
+      "video_id": "1sZ-MoyM9Z4",
+      "verified_at": "2026-12-27T19:48:23.322838+00:00"
     },
     {
       "id": "PT:Euronews Português",
