@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:08:26.149842+00:00",
+  "generated_at": "2026-12-28T21:18:27.637395+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -77,7 +77,7 @@
       "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
       "video_id": "ZUvYDHlxw14",
-      "verified_at": "2026-12-28T20:58:28.926094+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -105,7 +105,7 @@
       "youtube_channel_id": "UCd7VVhgnd2eCv9JEghvR_1w",
       "youtube_live_url": "https://www.youtube.com/channel/UCd7VVhgnd2eCv9JEghvR_1w/live",
       "video_id": "xxa8cIjiMMQ",
-      "verified_at": "2026-12-28T20:58:29.010176+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "BR:TV Gazeta",
@@ -133,21 +133,21 @@
       "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
       "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
       "video_id": "t_NoQWZlCCA",
-      "verified_at": "2026-12-28T20:58:27.089234+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "CL:Bío-Bío TV",
       "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "FgZ9bavPwyY",
-      "verified_at": "2026-12-28T20:58:25.373724+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "CL:Agricultura TV",
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "4PC4Q2lkWSk",
-      "verified_at": "2026-12-28T21:08:23.992871+00:00"
+      "verified_at": "2026-12-28T21:18:26.099056+00:00"
     },
     {
       "id": "CL:TVN",
@@ -160,36 +160,29 @@
       "id": "PE:TVPerú Noticias",
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
-      "video_id": "xDiS5xiFopY",
-      "verified_at": "2026-12-28T20:58:25.640433+00:00"
+      "video_id": "8napIj6bMCM",
+      "verified_at": "2026-12-28T21:18:22.063838+00:00"
     },
     {
       "id": "PE:Willax",
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "HXon9suIpA0",
-      "verified_at": "2026-12-28T20:58:27.007143+00:00"
-    },
-    {
-      "id": "PE:Exitosa",
-      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
-      "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
-      "video_id": "nBizXHVZ7m4",
-      "verified_at": "2026-12-28T20:58:26.940749+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "PY:ABC TV",
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
-      "video_id": "zGfitqe44fs",
-      "verified_at": "2026-12-28T20:58:25.570400+00:00"
+      "video_id": "5oV_p6BFnoI",
+      "verified_at": "2026-12-28T21:18:20.992694+00:00"
     },
     {
       "id": "BO:ATB",
       "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
       "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
-      "video_id": "NMZyr9r0c2A",
-      "verified_at": "2026-12-28T20:58:29.356216+00:00"
+      "video_id": "3owuCtE64fQ",
+      "verified_at": "2026-12-28T21:18:25.521482+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -217,14 +210,14 @@
       "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
       "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
       "video_id": "jiYs1ZzxYhk",
-      "verified_at": "2026-12-28T20:58:30.601991+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "UY:El Observador",
       "youtube_channel_id": "UCLvbVJDsVX4-qoyladIiVaQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ/live",
       "video_id": "GcErh6s9PvY",
-      "verified_at": "2026-12-28T20:58:30.150060+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -269,13 +262,6 @@
       "verified_at": "2026-12-28T21:08:23.771407+00:00"
     },
     {
-      "id": "MX:Imagen Noticias",
-      "youtube_channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
-      "youtube_live_url": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
-      "video_id": "FxOeteRkDFA",
-      "verified_at": "2026-12-28T20:58:29.188263+00:00"
-    },
-    {
       "id": "MX:N+",
       "youtube_channel_id": "UCUsm-fannqOY02PNN67C0KA",
       "youtube_live_url": "https://www.youtube.com/channel/UCUsm-fannqOY02PNN67C0KA/live",
@@ -294,7 +280,7 @@
       "youtube_channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
       "youtube_live_url": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
       "video_id": "dBqtm2Y9Rb0",
-      "verified_at": "2026-12-28T20:58:25.294416+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "MX:Multimedios",
@@ -304,18 +290,11 @@
       "verified_at": "2026-12-28T21:08:23.000747+00:00"
     },
     {
-      "id": "MX:UnoTV",
-      "youtube_channel_id": "UC-bk3CDvTwt2TqPHykduhcQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ/live",
-      "video_id": "tyHrOt8kNLg",
-      "verified_at": "2026-12-28T20:58:28.858781+00:00"
-    },
-    {
       "id": "GT:Guatevisión",
       "youtube_channel_id": "UCDaIW3kDab95q7iCSeVAnbQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCDaIW3kDab95q7iCSeVAnbQ/live",
       "video_id": "8znakEqK9TY",
-      "verified_at": "2026-12-28T20:58:30.081974+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "HN:HCH",
@@ -329,7 +308,7 @@
       "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
       "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
       "video_id": "dve3H4M3Ljg",
-      "verified_at": "2026-12-28T20:58:29.085051+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "CR:SINART",
@@ -350,14 +329,14 @@
       "youtube_channel_id": "UCOC6n5gbktagxIUrQrp42yw",
       "youtube_live_url": "https://www.youtube.com/channel/UCOC6n5gbktagxIUrQrp42yw/live",
       "video_id": "uh2aCrR0txs",
-      "verified_at": "2026-12-28T21:08:24.975586+00:00"
+      "verified_at": "2026-12-28T21:18:26.160795+00:00"
     },
     {
       "id": "PA:Telemetro",
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "E-Qk-_huwDU",
-      "verified_at": "2026-12-28T20:58:29.252293+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     },
     {
       "id": "PT:Euronews Português",
@@ -371,7 +350,7 @@
       "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
       "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
       "video_id": "nBIC9htiHuE",
-      "verified_at": "2026-12-28T20:58:25.455786+00:00"
+      "verified_at": "2026-12-28T21:18:15.148690+00:00"
     }
   ]
 }
