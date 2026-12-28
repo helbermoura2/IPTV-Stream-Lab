@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:08:36.596712+00:00",
+  "generated_at": "2026-12-28T15:18:22.114965+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -77,7 +77,7 @@
       "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
       "video_id": "L7S8WWXF2B4",
-      "verified_at": "2026-12-28T15:08:15.921184+00:00"
+      "verified_at": "2026-12-28T15:18:20.326128+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -91,7 +91,7 @@
       "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "Jlc6rBzaVuk",
-      "verified_at": "2026-12-28T15:08:15.921184+00:00"
+      "verified_at": "2026-12-28T15:18:20.242503+00:00"
     },
     {
       "id": "UY:Canal 5",
@@ -196,7 +196,7 @@
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "N5QwV-5eV9M",
-      "verified_at": "2026-12-28T15:08:15.921184+00:00"
+      "verified_at": "2026-12-28T15:18:20.168169+00:00"
     },
     {
       "id": "BO:ATB",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UC7k--FhnJzhPTrbtldMSoQQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7k--FhnJzhPTrbtldMSoQQ/live",
       "video_id": "6EDxM6A8A10",
-      "verified_at": "2026-12-28T15:08:15.921184+00:00"
+      "verified_at": "2026-12-28T15:18:19.307840+00:00"
     },
     {
       "id": "MX:N+",
@@ -337,13 +337,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "EwiB_RJTPUo",
       "verified_at": "2026-12-28T15:08:26.355763+00:00"
-    },
-    {
-      "id": "NI:TN8",
-      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
-      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
-      "video_id": "43GCmzE-6GM",
-      "verified_at": "2026-12-28T15:08:15.921184+00:00"
     },
     {
       "id": "NI:100 Noticias",
