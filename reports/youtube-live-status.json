@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:38:29.350537+00:00",
+  "generated_at": "2026-12-28T00:48:23.881422+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -231,7 +231,7 @@
       "youtube_channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
       "youtube_live_url": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
       "video_id": "jI60E8Vufek",
-      "verified_at": "2026-12-28T00:38:14.286453+00:00"
+      "verified_at": "2026-12-28T00:48:14.716642+00:00"
     },
     {
       "id": "MX:Multimedios",
@@ -252,7 +252,7 @@
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "kyjj85KP3Es",
-      "verified_at": "2026-12-28T00:38:14.286453+00:00"
+      "verified_at": "2026-12-28T00:48:14.716642+00:00"
     },
     {
       "id": "NI:Viva Nicaragua",
@@ -260,6 +260,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
       "video_id": "3fkGi7QpncY",
       "verified_at": "2026-12-28T00:38:24.489038+00:00"
+    },
+    {
+      "id": "NI:Canal 6 Nicaragua",
+      "youtube_channel_id": "UCYkBambSVkM7MMI3RB-_GOg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCYkBambSVkM7MMI3RB-_GOg/live",
+      "video_id": "r0TMi4sC2TU",
+      "verified_at": "2026-12-28T00:48:23.170022+00:00"
     },
     {
       "id": "CR:SINART",
