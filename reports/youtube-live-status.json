@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:58:38.621427+00:00",
+  "generated_at": "2026-12-28T16:08:23.206248+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -129,6 +129,13 @@
       "verified_at": "2026-12-28T15:58:28.967188+00:00"
     },
     {
+      "id": "BR:TV Brasil",
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "video_id": "KDUz9XyV2RY",
+      "verified_at": "2026-12-28T16:08:21.013971+00:00"
+    },
+    {
       "id": "AR:Canal 26",
       "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
@@ -143,11 +150,25 @@
       "verified_at": "2026-12-28T15:58:28.967188+00:00"
     },
     {
+      "id": "AR:Infobae",
+      "youtube_channel_id": "UCvsU0EGXN7Su7MfNqcTGNHg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg/live",
+      "video_id": "RjAylfWeGHQ",
+      "verified_at": "2026-12-28T16:08:20.135394+00:00"
+    },
+    {
       "id": "CL:Bío-Bío TV",
       "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "FgZ9bavPwyY",
       "verified_at": "2026-12-28T15:58:28.967188+00:00"
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "video_id": "bqhn-6X4tbM",
+      "verified_at": "2026-12-28T16:08:19.952144+00:00"
     },
     {
       "id": "CL:TVN",
@@ -183,6 +204,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "N5QwV-5eV9M",
       "verified_at": "2026-12-28T15:58:28.967188+00:00"
+    },
+    {
+      "id": "BO:Cadena A",
+      "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
+      "video_id": "sHd3IYnIdAg",
+      "verified_at": "2026-12-28T16:08:20.963095+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
