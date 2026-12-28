@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:28:29.225284+00:00",
+  "generated_at": "2026-12-28T16:38:21.742430+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -98,7 +98,7 @@
       "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
       "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
       "video_id": "nc-UFXUMWnM",
-      "verified_at": "2026-12-28T16:18:27.924012+00:00"
+      "verified_at": "2026-12-28T16:38:12.546098+00:00"
     },
     {
       "id": "UY:Canal 5",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "KDUz9XyV2RY",
-      "verified_at": "2026-12-28T16:18:27.579840+00:00"
+      "verified_at": "2026-12-28T16:38:12.546098+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -161,7 +161,7 @@
       "youtube_channel_id": "UCvsU0EGXN7Su7MfNqcTGNHg",
       "youtube_live_url": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg/live",
       "video_id": "RjAylfWeGHQ",
-      "verified_at": "2026-12-28T16:18:27.404171+00:00"
+      "verified_at": "2026-12-28T16:38:12.546098+00:00"
     },
     {
       "id": "CL:Bío-Bío TV",
@@ -175,7 +175,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "bqhn-6X4tbM",
-      "verified_at": "2026-12-28T16:18:27.318429+00:00"
+      "verified_at": "2026-12-28T16:38:12.546098+00:00"
     },
     {
       "id": "CL:TVN",
@@ -199,6 +199,13 @@
       "verified_at": "2026-12-28T16:28:26.097872+00:00"
     },
     {
+      "id": "PY:La Tele",
+      "youtube_channel_id": "UCtM4N3FWZ9DhKxx8D4fCNUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA/live",
+      "video_id": "Rgk6HXFp-1Y",
+      "verified_at": "2026-12-28T16:38:20.765233+00:00"
+    },
+    {
       "id": "BO:ATB",
       "youtube_channel_id": "UCcu4ZiMr5kd64try7ZQQZdw",
       "youtube_live_url": "https://www.youtube.com/channel/UCcu4ZiMr5kd64try7ZQQZdw/live",
@@ -210,7 +217,7 @@
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "sHd3IYnIdAg",
-      "verified_at": "2026-12-28T16:18:27.487456+00:00"
+      "verified_at": "2026-12-28T16:38:12.546098+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
