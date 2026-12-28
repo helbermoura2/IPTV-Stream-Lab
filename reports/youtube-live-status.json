@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T17:08:35.686250+00:00",
+  "generated_at": "2026-12-28T17:18:21.192851+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -178,6 +178,13 @@
       "verified_at": "2026-12-28T17:08:32.347236+00:00"
     },
     {
+      "id": "PY:GEN",
+      "youtube_channel_id": "UC9FQShRxvepLNn6lLfvBhyA",
+      "youtube_live_url": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA/live",
+      "video_id": "5F56-Erz7U8",
+      "verified_at": "2026-12-28T17:18:20.389214+00:00"
+    },
+    {
       "id": "BO:Cadena A",
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
@@ -231,7 +238,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "h9qXkfNAaFE",
-      "verified_at": "2026-12-28T17:08:13.916049+00:00"
+      "verified_at": "2026-12-28T17:18:19.126619+00:00"
     },
     {
       "id": "MX:Milenio",
