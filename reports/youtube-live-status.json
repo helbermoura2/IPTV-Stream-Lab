@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T20:08:43.701376+00:00",
+  "generated_at": "2026-12-28T20:18:23.084896+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -302,6 +302,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "rhFVsWjbnHs",
       "verified_at": "2026-12-28T20:08:36.326554+00:00"
+    },
+    {
+      "id": "NI:100 Noticias",
+      "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
+      "video_id": "dve3H4M3Ljg",
+      "verified_at": "2026-12-28T20:18:21.353101+00:00"
     },
     {
       "id": "CR:SINART",
