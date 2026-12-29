@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:58:31.585206+00:00",
+  "generated_at": "2026-12-29T13:08:21.472600+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -318,6 +318,13 @@
       "verified_at": "2026-12-29T12:58:24.875190+00:00"
     },
     {
+      "id": "MX:El Heraldo",
+      "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
+      "video_id": "dvnQ7m76Kgs",
+      "verified_at": "2026-12-29T13:08:19.898437+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
@@ -339,6 +346,13 @@
       "verified_at": "2026-12-29T12:58:27.558724+00:00"
     },
     {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "38qACcIzuwg",
+      "verified_at": "2026-12-29T13:08:20.284089+00:00"
+    },
+    {
       "id": "CR:SINART",
       "youtube_channel_id": "UCT_hL7ZTRy9J3nSa9XC5H5w",
       "youtube_live_url": "https://www.youtube.com/channel/UCT_hL7ZTRy9J3nSa9XC5H5w/live",
@@ -358,6 +372,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "oyXmX-9L9kM",
       "verified_at": "2026-12-29T12:58:27.660690+00:00"
+    },
+    {
+      "id": "PA:Telemetro",
+      "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
+      "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
+      "video_id": "FuVn7VVrNzs",
+      "verified_at": "2026-12-29T13:08:20.122547+00:00"
     },
     {
       "id": "PA:TVN Noticias",
