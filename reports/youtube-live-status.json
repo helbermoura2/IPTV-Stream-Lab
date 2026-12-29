@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:18:31.402052+00:00",
+  "generated_at": "2026-12-29T15:28:20.533640+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -70,7 +70,7 @@
       "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
       "video_id": "OEnlOlj4nUc",
-      "verified_at": "2026-12-29T15:08:28.836536+00:00"
+      "verified_at": "2026-12-29T15:28:12.467493+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -91,7 +91,7 @@
       "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
       "video_id": "y52uvRIm6bg",
-      "verified_at": "2026-12-29T15:08:26.708010+00:00"
+      "verified_at": "2026-12-29T15:28:12.467493+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -105,7 +105,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "NDAYTJ9O52w",
-      "verified_at": "2026-12-29T15:08:20.569061+00:00"
+      "verified_at": "2026-12-29T15:28:12.467493+00:00"
     },
     {
       "id": "BR:SBT",
@@ -336,7 +336,7 @@
       "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "nbPiX1P2IXE",
-      "verified_at": "2026-12-29T15:08:24.870941+00:00"
+      "verified_at": "2026-12-29T15:28:12.467493+00:00"
     },
     {
       "id": "PA:Telemetro",
