@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T02:48:45.149316+00:00",
+  "generated_at": "2026-12-29T02:58:26.757288+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -260,6 +260,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "D023rQhxk98",
       "verified_at": "2026-12-29T02:48:30.713435+00:00"
+    },
+    {
+      "id": "HN:Canal 11",
+      "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
+      "video_id": "7cKjPXze2Wo",
+      "verified_at": "2026-12-29T02:58:24.604307+00:00"
     },
     {
       "id": "SV:Canal 12",
