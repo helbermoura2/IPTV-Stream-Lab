@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T02:18:31.079008+00:00",
+  "generated_at": "2026-12-29T02:28:25.758072+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "EIjPsrUEGjs",
-      "verified_at": "2026-12-29T02:08:28.092891+00:00"
+      "verified_at": "2026-12-29T02:28:15.029425+00:00"
     },
     {
       "id": "CL:T13",
@@ -70,7 +70,7 @@
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "lW6EQi3CkV0",
-      "verified_at": "2026-12-29T02:08:29.118676+00:00"
+      "verified_at": "2026-12-29T02:28:15.029425+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
@@ -161,7 +161,7 @@
       "youtube_channel_id": "UC9FQShRxvepLNn6lLfvBhyA",
       "youtube_live_url": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA/live",
       "video_id": "EQFeZkS5DM0",
-      "verified_at": "2026-12-29T02:08:29.514890+00:00"
+      "verified_at": "2026-12-29T02:28:15.029425+00:00"
     },
     {
       "id": "BO:Cadena A",
@@ -266,14 +266,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "QjCUKvmhqXU",
-      "verified_at": "2026-12-29T02:08:29.174906+00:00"
+      "verified_at": "2026-12-29T02:28:15.029425+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "UBs_I93w430",
-      "verified_at": "2026-12-29T02:08:29.292179+00:00"
+      "verified_at": "2026-12-29T02:28:15.029425+00:00"
     },
     {
       "id": "HN:HCH",
