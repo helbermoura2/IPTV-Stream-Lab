@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:28:43.877006+00:00",
+  "generated_at": "2026-12-29T00:33:08.956725+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -1783,6 +1783,18 @@
       "youtube_channel_id": null,
       "fallbacks": [
         "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8"
+      ],
+      "live_only": true
+    },
+    {
+      "id": "CU:Cubavisión Internacional",
+      "name": "Cubavisión Internacional",
+      "country": "CU",
+      "collection": "mundo-2",
+      "logo_url": null,
+      "youtube_channel_id": null,
+      "fallbacks": [
+        "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8"
       ],
       "live_only": true
     }
