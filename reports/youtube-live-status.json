@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:28:34.580681+00:00",
+  "generated_at": "2026-12-29T18:38:25.078348+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "WOty0-y64pY",
-      "verified_at": "2026-12-29T18:28:15.327367+00:00"
+      "verified_at": "2026-12-29T18:38:15.375748+00:00"
     },
     {
       "id": "HN:HCH",
@@ -294,28 +294,28 @@
       "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "B5mCDDrfDko",
-      "verified_at": "2026-12-29T18:28:15.327367+00:00"
+      "verified_at": "2026-12-29T18:38:15.375748+00:00"
     },
     {
       "id": "HN:GO TV",
       "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
       "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
       "video_id": "nSxUrqcduZ4",
-      "verified_at": "2026-12-29T18:28:15.327367+00:00"
+      "verified_at": "2026-12-29T18:38:15.375748+00:00"
     },
     {
       "id": "NI:TN8",
       "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "RhO9LBT4PPI",
-      "verified_at": "2026-12-29T18:28:15.327367+00:00"
+      "verified_at": "2026-12-29T18:38:15.375748+00:00"
     },
     {
       "id": "NI:Viva Nicaragua",
       "youtube_channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
       "youtube_live_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
       "video_id": "842FvF7WWss",
-      "verified_at": "2026-12-29T18:28:15.327367+00:00"
+      "verified_at": "2026-12-29T18:38:15.375748+00:00"
     },
     {
       "id": "CR:SINART",
