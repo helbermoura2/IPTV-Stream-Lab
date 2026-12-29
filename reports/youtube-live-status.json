@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:58:25.901412+00:00",
+  "generated_at": "2026-12-29T16:08:21.638901+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -122,6 +122,13 @@
       "verified_at": "2026-12-29T15:58:21.763406+00:00"
     },
     {
+      "id": "BR:TV Brasil",
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "video_id": "QUyi6jV03Uk",
+      "verified_at": "2026-12-29T16:08:20.601353+00:00"
+    },
+    {
       "id": "AR:Canal 26",
       "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
@@ -148,6 +155,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "6GRYXC08KfA",
       "verified_at": "2026-12-29T15:58:22.362919+00:00"
+    },
+    {
+      "id": "CL:Agricultura TV",
+      "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
+      "video_id": "nuC6BdXIiow",
+      "verified_at": "2026-12-29T16:08:19.687917+00:00"
     },
     {
       "id": "CL:TVN",
@@ -185,6 +199,13 @@
       "verified_at": "2026-12-29T15:58:23.859335+00:00"
     },
     {
+      "id": "BO:Cadena A",
+      "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
+      "video_id": "HZikfvArgVw",
+      "verified_at": "2026-12-29T16:08:20.167928+00:00"
+    },
+    {
       "id": "CO:Noticias Caracol",
       "youtube_channel_id": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ/live",
@@ -204,13 +225,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-29T15:58:21.385996+00:00"
-    },
-    {
-      "id": "CO:Canal Capital",
-      "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
-      "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
-      "video_id": "1Dnsn2rs1DY",
-      "verified_at": "2026-12-29T15:58:14.373556+00:00"
     },
     {
       "id": "UY:TV Ciudad",
