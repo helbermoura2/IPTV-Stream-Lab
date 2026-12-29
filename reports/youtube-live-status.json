@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:28:28.790834+00:00",
+  "generated_at": "2026-12-29T13:38:21.962860+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -94,6 +94,13 @@
       "verified_at": "2026-12-29T13:28:23.346720+00:00"
     },
     {
+      "id": "UY:Canal 5",
+      "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
+      "video_id": "77KWK6XLqnI",
+      "verified_at": "2026-12-29T13:38:20.775746+00:00"
+    },
+    {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
@@ -161,7 +168,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "Ldecmwgbwv0",
-      "verified_at": "2026-12-29T13:18:26.629531+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "CL:TVN",
@@ -329,7 +336,7 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "dvnQ7m76Kgs",
-      "verified_at": "2026-12-29T13:18:26.425701+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "HN:HCH",
@@ -343,28 +350,21 @@
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "sKuylRg8fVU",
-      "verified_at": "2026-12-29T13:18:25.351706+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "HN:Canal 11",
       "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "fNdNfETpc08",
-      "verified_at": "2026-12-29T13:18:24.120284+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "NI:TN8",
       "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
       "video_id": "38qACcIzuwg",
-      "verified_at": "2026-12-29T13:18:26.551616+00:00"
-    },
-    {
-      "id": "NI:Canal 10 Nicaragua",
-      "youtube_channel_id": "UC9JT_t5m3dq-uUyb5hfG17w",
-      "youtube_live_url": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w/live",
-      "video_id": "YGmGNfGGP-8",
-      "verified_at": "2026-12-29T13:18:27.313050+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "CR:SINART",
@@ -392,7 +392,7 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "FuVn7VVrNzs",
-      "verified_at": "2026-12-29T13:18:26.501481+00:00"
+      "verified_at": "2026-12-29T13:38:14.983876+00:00"
     },
     {
       "id": "PA:TVN Panamá",
