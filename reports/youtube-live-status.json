@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:28:27.269529+00:00",
+  "generated_at": "2026-12-29T16:38:05.189625+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -87,13 +87,6 @@
       "verified_at": "2026-12-29T16:28:15.969237+00:00"
     },
     {
-      "id": "EC:TC Televisión",
-      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
-      "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
-      "video_id": "g8K4MpZMnYU",
-      "verified_at": "2026-12-29T16:18:25.429045+00:00"
-    },
-    {
       "id": "UY:Canal 5",
       "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
       "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
@@ -126,7 +119,7 @@
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "QUyi6jV03Uk",
-      "verified_at": "2026-12-29T16:18:26.623558+00:00"
+      "verified_at": "2026-12-29T16:37:49.054667+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -161,7 +154,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "nuC6BdXIiow",
-      "verified_at": "2026-12-29T16:18:26.495870+00:00"
+      "verified_at": "2026-12-29T16:37:49.054667+00:00"
     },
     {
       "id": "CL:TVN",
@@ -185,11 +178,18 @@
       "verified_at": "2026-12-29T16:28:15.969237+00:00"
     },
     {
+      "id": "PY:La Tele",
+      "youtube_channel_id": "UCtM4N3FWZ9DhKxx8D4fCNUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA/live",
+      "video_id": "pllAGBGXMD8",
+      "verified_at": "2026-12-29T16:38:03.980843+00:00"
+    },
+    {
       "id": "BO:Cadena A",
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "HZikfvArgVw",
-      "verified_at": "2026-12-29T16:18:26.566801+00:00"
+      "verified_at": "2026-12-29T16:37:49.054667+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -308,7 +308,7 @@
       "youtube_channel_id": "UCDaIW3kDab95q7iCSeVAnbQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCDaIW3kDab95q7iCSeVAnbQ/live",
       "video_id": "NEFZzAIYy6o",
-      "verified_at": "2026-12-29T16:18:27.731332+00:00"
+      "verified_at": "2026-12-29T16:37:49.054667+00:00"
     },
     {
       "id": "HN:HCH",
