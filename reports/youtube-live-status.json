@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:48:23.987880+00:00",
+  "generated_at": "2026-12-29T22:58:19.364945+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -169,6 +169,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC9FQShRxvepLNn6lLfvBhyA/live",
       "video_id": "lZfK2Wk8zqo",
       "verified_at": "2026-12-29T22:48:21.998965+00:00"
+    },
+    {
+      "id": "BO:Cadena A",
+      "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
+      "video_id": "hQ8ObSILiFw",
+      "verified_at": "2026-12-29T22:58:18.186547+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
