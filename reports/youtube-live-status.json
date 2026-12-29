@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:48:43.907656+00:00",
+  "generated_at": "2026-12-29T00:58:25.246730+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -78,6 +78,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "4goyIJW3Yb0",
       "verified_at": "2026-12-29T00:48:32.161280+00:00"
+    },
+    {
+      "id": "EC:Teleamazonas",
+      "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
+      "video_id": "FxYlQ9LJG9U",
+      "verified_at": "2026-12-29T00:58:22.744999+00:00"
     },
     {
       "id": "EC:TC Televisión",
@@ -365,6 +372,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-29T00:48:32.161280+00:00"
+    },
+    {
+      "id": "CR:Noticias Repretel",
+      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+      "video_id": "7KIXmNLN12c",
+      "verified_at": "2026-12-29T00:58:22.531879+00:00"
     },
     {
       "id": "PA:Telemetro",
