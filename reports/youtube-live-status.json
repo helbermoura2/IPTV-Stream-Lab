@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:48:35.588887+00:00",
+  "generated_at": "2026-12-29T20:58:24.086876+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -197,6 +197,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "MVZp9ptxvCQ",
       "verified_at": "2026-12-29T20:48:32.050306+00:00"
+    },
+    {
+      "id": "UY:TV Ciudad",
+      "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+      "video_id": "dUkwMGQXGck",
+      "verified_at": "2026-12-29T20:58:22.613783+00:00"
     },
     {
       "id": "UY:El Observador",
