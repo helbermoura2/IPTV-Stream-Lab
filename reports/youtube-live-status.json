@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:28:42.729351+00:00",
+  "generated_at": "2026-12-29T00:38:19.864004+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -99,6 +99,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "a0rT0MRyro4",
       "verified_at": "2026-12-29T00:28:31.884212+00:00"
+    },
+    {
+      "id": "BR:Band",
+      "youtube_channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+      "video_id": "a70IghXCzgw",
+      "verified_at": "2026-12-29T00:38:19.162279+00:00"
     },
     {
       "id": "BR:SBT",
@@ -255,6 +262,13 @@
       "verified_at": "2026-12-29T00:28:31.884212+00:00"
     },
     {
+      "id": "BR:Band Jornalismo",
+      "youtube_channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+      "video_id": "a70IghXCzgw",
+      "verified_at": "2026-12-29T00:38:19.162279+00:00"
+    },
+    {
       "id": "MX:Milenio",
       "youtube_channel_id": "UCFxHplbcoJK9m70c4VyTIxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCFxHplbcoJK9m70c4VyTIxg/live",
@@ -316,6 +330,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "D023rQhxk98",
       "verified_at": "2026-12-29T00:28:31.884212+00:00"
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "S6EauEf8Mpg",
+      "verified_at": "2026-12-29T00:38:18.431915+00:00"
     },
     {
       "id": "HN:GO TV",
