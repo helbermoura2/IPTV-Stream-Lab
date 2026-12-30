@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T18:48:27.726393+00:00",
+  "generated_at": "2026-12-30T18:58:21.302929+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -98,7 +98,7 @@
       "youtube_channel_id": "UCvdwhh_fDyWccR42-rReZLw",
       "youtube_live_url": "https://www.youtube.com/channel/UCvdwhh_fDyWccR42-rReZLw/live",
       "video_id": "ozCnKM0KGBo",
-      "verified_at": "2026-12-30T18:38:23.725162+00:00"
+      "verified_at": "2026-12-30T18:58:12.717883+00:00"
     },
     {
       "id": "BR:SBT",
@@ -274,6 +274,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
       "video_id": "RKX7fYN1VXM",
       "verified_at": "2026-12-30T18:48:24.608867+00:00"
+    },
+    {
+      "id": "SV:Canal 12",
+      "youtube_channel_id": "UC4rvyYYuqGGti3-u6VjN4SA",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA/live",
+      "video_id": "yqQI78oLH8I",
+      "verified_at": "2026-12-30T18:58:20.019028+00:00"
     },
     {
       "id": "NI:TN8",
