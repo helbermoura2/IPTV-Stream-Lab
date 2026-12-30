@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:48:35.196101+00:00",
+  "generated_at": "2026-12-30T15:58:23.105974+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -204,6 +204,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
       "video_id": "NcdolQzMenA",
       "verified_at": "2026-12-30T15:48:25.454952+00:00"
+    },
+    {
+      "id": "UY:TV Ciudad",
+      "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+      "video_id": "lDnSKGzZtms",
+      "verified_at": "2026-12-30T15:58:21.111126+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
