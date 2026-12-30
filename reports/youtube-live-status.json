@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:48:34.328344+00:00",
+  "generated_at": "2026-12-30T16:58:19.062554+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -309,6 +309,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-30T16:48:23.532852+00:00"
+    },
+    {
+      "id": "PA:Telemetro",
+      "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
+      "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
+      "video_id": "eGn7tOniB9I",
+      "verified_at": "2026-12-30T16:58:17.138394+00:00"
     },
     {
       "id": "PA:TVN Noticias",
