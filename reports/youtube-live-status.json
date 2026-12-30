@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T10:58:30.650497+00:00",
+  "generated_at": "2026-12-30T11:08:24.686187+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -150,6 +150,13 @@
       "verified_at": "2026-12-30T10:58:24.348208+00:00"
     },
     {
+      "id": "PE:TVPerú Noticias",
+      "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
+      "video_id": "dKVNKfJ6f-Y",
+      "verified_at": "2026-12-30T11:08:22.225574+00:00"
+    },
+    {
       "id": "PE:Willax",
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
@@ -189,7 +196,7 @@
       "youtube_channel_id": "UCbJlOuKPXNgdSk4CjEgqvjA",
       "youtube_live_url": "https://www.youtube.com/channel/UCbJlOuKPXNgdSk4CjEgqvjA/live",
       "video_id": "xgKx53JzwTI",
-      "verified_at": "2026-12-30T10:58:15.734032+00:00"
+      "verified_at": "2026-12-30T11:08:21.555110+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -204,6 +211,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCjaWLFTNqLkq3ZY2BJ4NYRg/live",
       "video_id": "N_mB1gg8uGY",
       "verified_at": "2026-12-30T10:58:23.713202+00:00"
+    },
+    {
+      "id": "BR:TV Senado",
+      "youtube_channel_id": "UCLgti7NuK0RuW9wty-fxPjQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCLgti7NuK0RuW9wty-fxPjQ/live",
+      "video_id": "Zqcxng9_538",
+      "verified_at": "2026-12-30T11:08:23.265228+00:00"
     },
     {
       "id": "BR:Record News",
