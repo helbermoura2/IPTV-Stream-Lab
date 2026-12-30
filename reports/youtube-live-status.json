@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:58:41.389505+00:00",
+  "generated_at": "2026-12-30T00:08:20.567439+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -73,6 +73,13 @@
       "verified_at": "2026-12-29T23:58:33.761514+00:00"
     },
     {
+      "id": "EC:TC Televisión",
+      "youtube_channel_id": "UCMDsWeFwRQ5BRzNLFzpc-ew",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMDsWeFwRQ5BRzNLFzpc-ew/live",
+      "video_id": "acAYg9xcrwM",
+      "verified_at": "2026-12-30T00:08:18.785412+00:00"
+    },
+    {
       "id": "BR:Gaules",
       "youtube_channel_id": "UC5ZTRH1zclthyc6b_D3m2Pw",
       "youtube_live_url": "https://www.youtube.com/channel/UC5ZTRH1zclthyc6b_D3m2Pw/live",
@@ -129,11 +136,25 @@
       "verified_at": "2026-12-29T23:58:23.654038+00:00"
     },
     {
+      "id": "PE:TVPerú Noticias",
+      "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
+      "video_id": "QCN8XgWHclY",
+      "verified_at": "2026-12-30T00:08:17.999073+00:00"
+    },
+    {
       "id": "PE:Willax",
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "6sMMdHH8qPI",
       "verified_at": "2026-12-29T23:58:38.653449+00:00"
+    },
+    {
+      "id": "PE:Exitosa",
+      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+      "video_id": "Hfyq67QCLyY",
+      "verified_at": "2026-12-30T00:08:18.398156+00:00"
     },
     {
       "id": "PY:La Tele",
@@ -183,6 +204,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
       "video_id": "ihRsaG5tu2s",
       "verified_at": "2026-12-29T23:58:23.654038+00:00"
+    },
+    {
+      "id": "EC:Ecuador TV",
+      "youtube_channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+      "video_id": "9aK_sEMzmV4",
+      "verified_at": "2026-12-30T00:08:19.072429+00:00"
     },
     {
       "id": "UY:El Observador",
@@ -276,6 +304,13 @@
       "verified_at": "2026-12-29T23:58:35.100277+00:00"
     },
     {
+      "id": "GT:Canal 3 Guatemala",
+      "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+      "video_id": "yCYWp8uT8TE",
+      "verified_at": "2026-12-30T00:08:18.171645+00:00"
+    },
+    {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
@@ -288,6 +323,34 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "7XMyfNyvJRQ",
       "verified_at": "2026-12-29T23:58:37.904911+00:00"
+    },
+    {
+      "id": "HN:GO TV",
+      "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
+      "video_id": "pcGLtiqwyA4",
+      "verified_at": "2026-12-30T00:08:18.322464+00:00"
+    },
+    {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "2BamAbdeTms",
+      "verified_at": "2026-12-30T00:08:19.015689+00:00"
+    },
+    {
+      "id": "NI:Viva Nicaragua",
+      "youtube_channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
+      "video_id": "hpma98M8zdg",
+      "verified_at": "2026-12-30T00:08:17.751865+00:00"
+    },
+    {
+      "id": "NI:100 Noticias",
+      "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
+      "video_id": "flocfFoRPv4",
+      "verified_at": "2026-12-30T00:08:18.680384+00:00"
     },
     {
       "id": "CR:SINART",
