@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:58:40.411637+00:00",
+  "generated_at": "2026-12-30T18:08:24.437589+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -295,6 +295,34 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
       "video_id": "UOGJhBLWkkE",
       "verified_at": "2026-12-30T17:58:27.642740+00:00"
+    },
+    {
+      "id": "HN:Diario La Prensa",
+      "youtube_channel_id": "UCPmer9XlwEE3QaoRyL-XBpQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCPmer9XlwEE3QaoRyL-XBpQ/live",
+      "video_id": "mtMgBasO90s",
+      "verified_at": "2026-12-30T18:08:22.859937+00:00"
+    },
+    {
+      "id": "HN:GO TV",
+      "youtube_channel_id": "UCmiDzMekVti-VN6rFvZK_iw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCmiDzMekVti-VN6rFvZK_iw/live",
+      "video_id": "RKX7fYN1VXM",
+      "verified_at": "2026-12-30T18:08:21.386095+00:00"
+    },
+    {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "QBabI6Cqgsg",
+      "verified_at": "2026-12-30T18:08:22.680454+00:00"
+    },
+    {
+      "id": "NI:Viva Nicaragua",
+      "youtube_channel_id": "UCAWB76NUxj1OWEE_yaOfBLg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCAWB76NUxj1OWEE_yaOfBLg/live",
+      "video_id": "0U_qqTdxUhg",
+      "verified_at": "2026-12-30T18:08:22.569080+00:00"
     },
     {
       "id": "CR:SINART",
