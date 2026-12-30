@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:58:28.567649+00:00",
+  "generated_at": "2026-12-30T13:08:21.622051+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -318,6 +318,13 @@
       "verified_at": "2026-12-30T12:58:20.057432+00:00"
     },
     {
+      "id": "MX:El Heraldo",
+      "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
+      "video_id": "BsPrnpCQdLk",
+      "verified_at": "2026-12-30T13:08:19.938565+00:00"
+    },
+    {
       "id": "HN:Televicentro Noticias",
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
@@ -325,11 +332,25 @@
       "verified_at": "2026-12-30T12:58:25.993401+00:00"
     },
     {
+      "id": "HN:Canal 11",
+      "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
+      "video_id": "lMmQqzUHI3A",
+      "verified_at": "2026-12-30T13:08:19.716591+00:00"
+    },
+    {
       "id": "SV:Canal 12",
       "youtube_channel_id": "UC4rvyYYuqGGti3-u6VjN4SA",
       "youtube_live_url": "https://www.youtube.com/channel/UC4rvyYYuqGGti3-u6VjN4SA/live",
       "video_id": "Wqhi7XjKSzY",
       "verified_at": "2026-12-30T12:58:26.225740+00:00"
+    },
+    {
+      "id": "NI:Canal 10 Nicaragua",
+      "youtube_channel_id": "UC9JT_t5m3dq-uUyb5hfG17w",
+      "youtube_live_url": "https://www.youtube.com/channel/UC9JT_t5m3dq-uUyb5hfG17w/live",
+      "video_id": "rLw9G2CLvRg",
+      "verified_at": "2026-12-30T13:08:20.549583+00:00"
     },
     {
       "id": "CR:SINART",
