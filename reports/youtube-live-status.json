@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:48:33.092006+00:00",
+  "generated_at": "2026-12-30T20:58:27.666409+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -199,6 +199,20 @@
       "verified_at": "2026-12-30T20:48:27.055923+00:00"
     },
     {
+      "id": "UY:TV Ciudad",
+      "youtube_channel_id": "UCcEFFCUo9fD5DK1FcclyKUA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcEFFCUo9fD5DK1FcclyKUA/live",
+      "video_id": "ozo5_6FkanI",
+      "verified_at": "2026-12-30T20:58:25.749853+00:00"
+    },
+    {
+      "id": "UY:El Observador",
+      "youtube_channel_id": "UCLvbVJDsVX4-qoyladIiVaQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCLvbVJDsVX4-qoyladIiVaQ/live",
+      "video_id": "akFnfzM7WKQ",
+      "verified_at": "2026-12-30T20:58:26.283942+00:00"
+    },
+    {
       "id": "VE:VTV Canal 8",
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
@@ -245,7 +259,7 @@
       "youtube_channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
       "youtube_live_url": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
       "video_id": "RW2b6XuY-T0",
-      "verified_at": "2026-12-30T20:38:30.305373+00:00"
+      "verified_at": "2026-12-30T20:58:15.168610+00:00"
     },
     {
       "id": "MX:N+",
@@ -316,6 +330,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "uDEoMeGsWBA",
       "verified_at": "2026-12-30T20:48:28.750007+00:00"
+    },
+    {
+      "id": "PA:Telemetro",
+      "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
+      "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
+      "video_id": "WRYleL8E7o8",
+      "verified_at": "2026-12-30T20:58:25.173881+00:00"
     },
     {
       "id": "PT:Euronews Português",
