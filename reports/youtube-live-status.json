@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:48:28.697255+00:00",
+  "generated_at": "2026-12-30T23:58:24.302300+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -129,18 +129,25 @@
       "verified_at": "2026-12-30T23:48:23.690949+00:00"
     },
     {
+      "id": "PE:Willax",
+      "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
+      "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
+      "video_id": "i5Xd5v4va6M",
+      "verified_at": "2026-12-30T23:58:21.791896+00:00"
+    },
+    {
       "id": "PY:ABC TV",
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "d274dwIljv8",
-      "verified_at": "2026-12-30T23:38:28.978001+00:00"
+      "verified_at": "2026-12-30T23:58:14.128870+00:00"
     },
     {
       "id": "PY:La Tele",
       "youtube_channel_id": "UCtM4N3FWZ9DhKxx8D4fCNUA",
       "youtube_live_url": "https://www.youtube.com/channel/UCtM4N3FWZ9DhKxx8D4fCNUA/live",
       "video_id": "88sxGLWwp4E",
-      "verified_at": "2026-12-30T23:38:31.058867+00:00"
+      "verified_at": "2026-12-30T23:58:14.128870+00:00"
     },
     {
       "id": "BO:Cadena A",
@@ -175,7 +182,7 @@
       "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
       "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
       "video_id": "NN_cJZl_QQc",
-      "verified_at": "2026-12-30T23:38:30.803953+00:00"
+      "verified_at": "2026-12-30T23:58:14.128870+00:00"
     },
     {
       "id": "UY:El Observador",
@@ -217,7 +224,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "cTiYS0sQTRM",
-      "verified_at": "2026-12-30T23:38:27.640766+00:00"
+      "verified_at": "2026-12-30T23:58:14.128870+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -294,7 +301,7 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "meeptplnyek",
-      "verified_at": "2026-12-30T23:38:29.095071+00:00"
+      "verified_at": "2026-12-30T23:58:14.128870+00:00"
     },
     {
       "id": "PA:TVN Noticias",
