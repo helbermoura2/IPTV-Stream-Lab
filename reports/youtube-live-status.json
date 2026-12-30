@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:08:46.861028+00:00",
+  "generated_at": "2026-12-30T23:18:19.930274+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "W5YfLAf7GKA",
-      "verified_at": "2026-12-30T22:59:03.920378+00:00"
+      "verified_at": "2026-12-30T23:18:11.468818+00:00"
     },
     {
       "id": "NI:TN8",
@@ -315,7 +315,7 @@
       "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
       "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
       "video_id": "ZZF8uMDV41Y",
-      "verified_at": "2026-12-30T22:59:03.920378+00:00"
+      "verified_at": "2026-12-30T23:18:11.468818+00:00"
     },
     {
       "id": "PT:Euronews Português",
