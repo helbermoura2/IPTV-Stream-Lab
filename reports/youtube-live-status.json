@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:08:43.521884+00:00",
+  "generated_at": "2026-12-30T02:18:20.828805+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -57,6 +57,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCRsUoZYC1ULUspipMRnMhwg/live",
       "video_id": "5eZGpwZyJB8",
       "verified_at": "2026-12-30T02:08:30.050412+00:00"
+    },
+    {
+      "id": "CL:Meganoticias Ahora",
+      "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
+      "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
+      "video_id": "mYNDnyZa33M",
+      "verified_at": "2026-12-30T02:18:18.979446+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
