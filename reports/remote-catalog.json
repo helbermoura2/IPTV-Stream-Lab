@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:58:24.771085+00:00",
+  "generated_at": "2026-12-31T04:08:24.566688+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -182,7 +182,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=7a77bfbd6c0ecce9bc52f3b57083b461db808f6f8bd09b7040330357f3512f88&exp=1798689504"
+        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=44b3b9ef004d997e601f5b7a4f561e3e6afd04614a8f4d17d418f9edd1eade22&exp=1798690104"
       ],
       "live_only": true
     },
