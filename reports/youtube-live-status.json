@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:48:20.854915+00:00",
+  "generated_at": "2026-12-31T19:58:16.188957+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -122,6 +122,13 @@
       "verified_at": "2026-12-31T19:48:17.231176+00:00"
     },
     {
+      "id": "BR:RedeTV",
+      "youtube_channel_id": "UCd7VVhgnd2eCv9JEghvR_1w",
+      "youtube_live_url": "https://www.youtube.com/channel/UCd7VVhgnd2eCv9JEghvR_1w/live",
+      "video_id": "K7SwTgB5_10",
+      "verified_at": "2026-12-31T19:58:14.971307+00:00"
+    },
+    {
       "id": "AR:Canal 26",
       "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
@@ -182,7 +189,7 @@
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "Eqw8aXu7y_8",
-      "verified_at": "2026-12-31T19:38:20.417109+00:00"
+      "verified_at": "2026-12-31T19:58:08.650617+00:00"
     },
     {
       "id": "PE:Exitosa",
@@ -308,7 +315,7 @@
       "youtube_channel_id": "UCOsDpCQ9uCIEsejWDWOP-Hg",
       "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
       "video_id": "3SaH7ZWWi8c",
-      "verified_at": "2026-12-31T19:38:20.483872+00:00"
+      "verified_at": "2026-12-31T19:58:08.650617+00:00"
     },
     {
       "id": "CR:SINART",
