@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:38:27.560282+00:00",
+  "generated_at": "2026-12-31T02:48:24.489986+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -147,7 +147,7 @@
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
       "video_id": "lDnnCcnsBhM",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:21.226100+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -189,14 +189,14 @@
       "youtube_channel_id": "UCuiLR4p6wQ3xLEm15pEn1Xw",
       "youtube_live_url": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw/live",
       "video_id": "_j8PjqKqgfs",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:20.688672+00:00"
     },
     {
       "id": "BR:SBT News",
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "QXH__xUHj1c",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:20.798250+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -245,14 +245,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "UKlJMGKE8iU",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:21.005303+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "MsrODBcq6sw",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:21.106277+00:00"
     },
     {
       "id": "HN:HCH",
@@ -266,7 +266,7 @@
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "3cXOfAVX2b8",
-      "verified_at": "2026-12-31T02:38:14.767829+00:00"
+      "verified_at": "2026-12-31T02:48:20.903341+00:00"
     },
     {
       "id": "SV:Canal 12",
