@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T11:58:26.708388+00:00",
+  "generated_at": "2026-12-31T12:08:22.081370+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -220,6 +220,13 @@
       "verified_at": "2026-12-31T11:58:23.430868+00:00"
     },
     {
+      "id": "EC:Ecuador TV",
+      "youtube_channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+      "video_id": "UZhGlvAiswY",
+      "verified_at": "2026-12-31T12:08:19.602970+00:00"
+    },
+    {
       "id": "VE:VTV Canal 8",
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
@@ -245,7 +252,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "2XLLghRp_nk",
-      "verified_at": "2026-12-31T11:48:22.891738+00:00"
+      "verified_at": "2026-12-31T12:08:12.260998+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -260,6 +267,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC7k--FhnJzhPTrbtldMSoQQ/live",
       "video_id": "6EDxM6A8A10",
       "verified_at": "2026-12-31T11:58:22.560121+00:00"
+    },
+    {
+      "id": "MX:Imagen Noticias",
+      "youtube_channel_id": "UCcHtke0raf8vNYLM1Hbq3Jw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCcHtke0raf8vNYLM1Hbq3Jw/live",
+      "video_id": "qIC1TBTNy4g",
+      "verified_at": "2026-12-31T12:08:19.186269+00:00"
     },
     {
       "id": "MX:N+",
@@ -295,6 +309,20 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "zCdPKVKfnAE",
       "verified_at": "2026-12-31T11:58:23.849404+00:00"
+    },
+    {
+      "id": "HN:Televicentro Noticias",
+      "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
+      "video_id": "jcZRMAJxTN8",
+      "verified_at": "2026-12-31T12:08:19.298856+00:00"
+    },
+    {
+      "id": "HN:Canal 11",
+      "youtube_channel_id": "UCTLv_0G8sjnwDZ7sL_U_rsw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCTLv_0G8sjnwDZ7sL_U_rsw/live",
+      "video_id": "QozF2G5Uwis",
+      "verified_at": "2026-12-31T12:08:19.497378+00:00"
     },
     {
       "id": "CR:SINART",
@@ -337,6 +365,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw/live",
       "video_id": "XuZAl-ZPEcA",
       "verified_at": "2026-12-31T11:58:22.336865+00:00"
+    },
+    {
+      "id": "AO:TV Girassol",
+      "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
+      "video_id": "Tqnf61zSe7M",
+      "verified_at": "2026-12-31T12:08:20.421081+00:00"
     }
   ]
 }
