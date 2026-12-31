@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:28:32.976142+00:00",
+  "generated_at": "2026-12-31T21:38:24.016236+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -85,6 +85,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "HRGYgdnSeHk",
       "verified_at": "2026-12-31T21:28:30.589611+00:00"
+    },
+    {
+      "id": "UY:Canal 5",
+      "youtube_channel_id": "UCMHQqhtbpxfcnPPYpryapHA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCMHQqhtbpxfcnPPYpryapHA/live",
+      "video_id": "IAeirNbs7XE",
+      "verified_at": "2026-12-31T21:38:22.481354+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -302,6 +309,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCUmEPYxmnyQDeRUcFkslmQw/live",
       "video_id": "XuZAl-ZPEcA",
       "verified_at": "2026-12-31T21:28:29.847466+00:00"
+    },
+    {
+      "id": "AO:TV Girassol",
+      "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
+      "video_id": "nYe7WtXbPxg",
+      "verified_at": "2026-12-31T21:38:22.153694+00:00"
     }
   ]
 }
