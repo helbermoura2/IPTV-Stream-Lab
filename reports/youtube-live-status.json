@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T11:18:27.570300+00:00",
+  "generated_at": "2026-12-31T11:25:27.430214+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -147,7 +147,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "_O6H0rCqThs",
-      "verified_at": "2026-12-31T11:08:31.827422+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "CL:TVN",
@@ -161,14 +161,14 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "VIKUPuysHkw",
-      "verified_at": "2026-12-31T11:08:34.502774+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "PE:Willax",
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "aAQJJPxkT3g",
-      "verified_at": "2026-12-31T11:08:33.959476+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "PE:Exitosa",
@@ -182,7 +182,7 @@
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "9Wask1F5n3g",
-      "verified_at": "2026-12-31T11:08:29.140954+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -203,7 +203,7 @@
       "youtube_channel_id": "UCe5-b0fCK3eQCpwS6MT0aNw",
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "9g-J6glY0Ns",
-      "verified_at": "2026-12-31T11:08:27.983375+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "EC:RTS",
@@ -238,7 +238,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "HEf4mSKe4IY",
-      "verified_at": "2026-12-31T11:08:26.882563+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -301,7 +301,7 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "_GjwgCTrP8I",
-      "verified_at": "2026-12-31T11:08:34.024886+00:00"
+      "verified_at": "2026-12-31T11:25:18.125021+00:00"
     },
     {
       "id": "PT:Euronews Português",
