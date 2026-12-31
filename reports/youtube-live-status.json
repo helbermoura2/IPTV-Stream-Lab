@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:28:26.148864+00:00",
+  "generated_at": "2026-12-31T09:38:22.816391+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -63,7 +63,7 @@
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "Qu8JJS9BzFI",
-      "verified_at": "2026-12-31T09:18:24.019486+00:00"
+      "verified_at": "2026-12-31T09:38:14.262834+00:00"
     },
     {
       "id": "CO:Cablenoticias",
@@ -119,7 +119,7 @@
       "youtube_channel_id": "UCuvM3c8rmdApmk-g22shZ7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCuvM3c8rmdApmk-g22shZ7w/live",
       "video_id": "hP-uNNzqGBk",
-      "verified_at": "2026-12-31T09:28:13.892880+00:00"
+      "verified_at": "2026-12-31T09:38:14.262834+00:00"
     },
     {
       "id": "CL:TVN",
