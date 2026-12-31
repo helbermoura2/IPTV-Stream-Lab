@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T22:18:24.489388+00:00",
+  "generated_at": "2026-12-31T22:28:16.924675+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -126,7 +126,7 @@
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "bm6IR5ZmnzA",
-      "verified_at": "2026-12-31T22:08:25.656199+00:00"
+      "verified_at": "2026-12-31T22:28:08.960037+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -168,7 +168,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "kcHgdd5XuxI",
-      "verified_at": "2026-12-31T22:08:23.595410+00:00"
+      "verified_at": "2026-12-31T22:28:08.960037+00:00"
     },
     {
       "id": "CL:TVN",
@@ -182,7 +182,7 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "K2KyXajIdRg",
-      "verified_at": "2026-12-31T22:08:22.595647+00:00"
+      "verified_at": "2026-12-31T22:28:08.960037+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -280,14 +280,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "yKrPdivCClU",
-      "verified_at": "2026-12-31T22:08:25.091435+00:00"
+      "verified_at": "2026-12-31T22:28:08.960037+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "D90_Ef1h23s",
-      "verified_at": "2026-12-31T22:08:25.998919+00:00"
+      "verified_at": "2026-12-31T22:28:08.960037+00:00"
     },
     {
       "id": "HN:HCH",
