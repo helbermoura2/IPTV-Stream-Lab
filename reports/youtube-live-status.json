@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:58:27.244389+00:00",
+  "generated_at": "2026-12-31T15:08:21.947584+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -84,7 +84,7 @@
       "youtube_channel_id": "UCCwRtme3lumNRQXMO2EvCvw",
       "youtube_live_url": "https://www.youtube.com/channel/UCCwRtme3lumNRQXMO2EvCvw/live",
       "video_id": "lUaF51eQGrw",
-      "verified_at": "2026-12-31T14:58:14.219156+00:00"
+      "verified_at": "2026-12-31T15:08:18.662214+00:00"
     },
     {
       "id": "EC:TC Televisión",
@@ -140,7 +140,7 @@
       "youtube_channel_id": "UCvsU0EGXN7Su7MfNqcTGNHg",
       "youtube_live_url": "https://www.youtube.com/channel/UCvsU0EGXN7Su7MfNqcTGNHg/live",
       "video_id": "PcOqiOJnLy4",
-      "verified_at": "2026-12-31T14:58:14.219156+00:00"
+      "verified_at": "2026-12-31T15:08:18.876127+00:00"
     },
     {
       "id": "CL:Bío-Bío TV",
@@ -175,7 +175,7 @@
       "youtube_channel_id": "UCort3mldTtMErPqprSlSfng",
       "youtube_live_url": "https://www.youtube.com/channel/UCort3mldTtMErPqprSlSfng/live",
       "video_id": "fF9aHiWvqS0",
-      "verified_at": "2026-12-31T14:58:14.219156+00:00"
+      "verified_at": "2026-12-31T15:08:18.770635+00:00"
     },
     {
       "id": "PE:Exitosa",
@@ -189,7 +189,7 @@
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "AjkxlZ-OE7U",
-      "verified_at": "2026-12-31T14:58:14.219156+00:00"
+      "verified_at": "2026-12-31T15:08:18.563654+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -302,6 +302,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCo1nfa1JKNqtcUyLjLwTiIw/live",
       "video_id": "SM864ZgPpG8",
       "verified_at": "2026-12-31T14:58:20.773005+00:00"
+    },
+    {
+      "id": "MX:UnoTV",
+      "youtube_channel_id": "UC-bk3CDvTwt2TqPHykduhcQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UC-bk3CDvTwt2TqPHykduhcQ/live",
+      "video_id": "IFqwsLPOqEU",
+      "verified_at": "2026-12-31T15:08:19.323066+00:00"
     },
     {
       "id": "HN:HCH",
