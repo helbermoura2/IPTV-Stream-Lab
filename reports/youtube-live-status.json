@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:48:37.407995+00:00",
+  "generated_at": "2026-12-31T15:58:25.976996+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -115,6 +115,13 @@
       "verified_at": "2026-12-31T15:48:26.133855+00:00"
     },
     {
+      "id": "BR:TV Brasil",
+      "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
+      "video_id": "U0JoB0dz844",
+      "verified_at": "2026-12-31T15:58:24.415048+00:00"
+    },
+    {
       "id": "AR:Canal 26",
       "youtube_channel_id": "UCrpMfcQNog595v5gAS-oUsQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live",
@@ -190,6 +197,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "AjkxlZ-OE7U",
       "verified_at": "2026-12-31T15:48:26.133855+00:00"
+    },
+    {
+      "id": "PY:América Paraguay",
+      "youtube_channel_id": "UC_JrKD7FADkMz34BvN33vaA",
+      "youtube_live_url": "https://www.youtube.com/channel/UC_JrKD7FADkMz34BvN33vaA/live",
+      "video_id": "LJIGvwYLDi4",
+      "verified_at": "2026-12-31T15:58:24.687858+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
