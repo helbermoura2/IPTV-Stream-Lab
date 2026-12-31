@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:38:28.135599+00:00",
+  "generated_at": "2026-12-31T16:48:17.178441+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -330,6 +330,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2026-12-31T16:38:20.523616+00:00"
+    },
+    {
+      "id": "PA:TVN Noticias",
+      "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
+      "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
+      "video_id": "2d4ghI09Z88",
+      "verified_at": "2026-12-31T16:48:15.590471+00:00"
     },
     {
       "id": "PT:Euronews Português",
