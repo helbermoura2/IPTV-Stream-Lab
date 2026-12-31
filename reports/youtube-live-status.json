@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:28:37.271092+00:00",
+  "generated_at": "2026-12-31T23:38:21.061154+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -150,6 +150,13 @@
       "verified_at": "2026-12-31T23:28:26.614166+00:00"
     },
     {
+      "id": "PE:Exitosa",
+      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+      "video_id": "s5v83W0ur60",
+      "verified_at": "2026-12-31T23:38:18.819176+00:00"
+    },
+    {
       "id": "BO:Cadena A",
       "youtube_channel_id": "UCIJOvXBJ134YKzohZqpQBEA",
       "youtube_live_url": "https://www.youtube.com/channel/UCIJOvXBJ134YKzohZqpQBEA/live",
@@ -176,6 +183,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCe5-b0fCK3eQCpwS6MT0aNw/live",
       "video_id": "IwrP0ucH0_A",
       "verified_at": "2026-12-31T23:28:26.614166+00:00"
+    },
+    {
+      "id": "CO:Canal Capital",
+      "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
+      "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
+      "video_id": "ILtfdXIWr5k",
+      "verified_at": "2026-12-31T23:38:19.111869+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
