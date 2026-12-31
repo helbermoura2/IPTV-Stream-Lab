@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:08:30.977397+00:00",
+  "generated_at": "2026-12-31T10:18:21.656654+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -155,6 +155,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
       "video_id": "qyrKE-MMoOQ",
       "verified_at": "2026-12-31T10:08:22.341458+00:00"
+    },
+    {
+      "id": "PE:Exitosa",
+      "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
+      "video_id": "U-lN0nYrBx4",
+      "verified_at": "2026-12-31T10:18:18.824655+00:00"
     },
     {
       "id": "PY:ABC TV",
