@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:18:28.365184+00:00",
+  "generated_at": "2026-12-31T00:28:21.239555+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -330,6 +330,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCOsDpCQ9uCIEsejWDWOP-Hg/live",
       "video_id": "s88YdGO-IrM",
       "verified_at": "2026-12-31T00:18:24.947918+00:00"
+    },
+    {
+      "id": "NI:Canal 6 Nicaragua",
+      "youtube_channel_id": "UCYkBambSVkM7MMI3RB-_GOg",
+      "youtube_live_url": "https://www.youtube.com/channel/UCYkBambSVkM7MMI3RB-_GOg/live",
+      "video_id": "4bCieb2SuDc",
+      "verified_at": "2026-12-31T00:28:20.359867+00:00"
     },
     {
       "id": "CR:SINART",
