@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:58:36.291546+00:00",
+  "generated_at": "2027-01-01T18:08:22.574405+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -211,6 +211,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "_HSIHnE8V3k",
       "verified_at": "2027-01-01T17:58:23.881417+00:00"
+    },
+    {
+      "id": "NI:TN8",
+      "youtube_channel_id": "UCvYKEdThn5Ui7m5xntkukHQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCvYKEdThn5Ui7m5xntkukHQ/live",
+      "video_id": "1G4ah3AhpQM",
+      "verified_at": "2027-01-01T18:08:20.483828+00:00"
     },
     {
       "id": "CR:SINART",
