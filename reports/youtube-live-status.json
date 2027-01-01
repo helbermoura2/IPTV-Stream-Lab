@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:18:21.736508+00:00",
+  "generated_at": "2027-01-01T22:28:18.593549+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -105,7 +105,7 @@
       "youtube_channel_id": "UCSv9d0kQegylHWpP83jWSQg",
       "youtube_live_url": "https://www.youtube.com/channel/UCSv9d0kQegylHWpP83jWSQg/live",
       "video_id": "9IjsOj7BaqY",
-      "verified_at": "2027-01-01T22:08:21.266147+00:00"
+      "verified_at": "2027-01-01T22:28:08.903029+00:00"
     },
     {
       "id": "AR:Canal 26",
@@ -168,7 +168,7 @@
       "youtube_channel_id": "UCuiLR4p6wQ3xLEm15pEn1Xw",
       "youtube_live_url": "https://www.youtube.com/channel/UCuiLR4p6wQ3xLEm15pEn1Xw/live",
       "video_id": "pOFrXekjav4",
-      "verified_at": "2027-01-01T22:08:19.730666+00:00"
+      "verified_at": "2027-01-01T22:28:08.903029+00:00"
     },
     {
       "id": "BR:SBT News",
@@ -224,14 +224,14 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "k1379-rZG4w",
-      "verified_at": "2027-01-01T22:08:21.131731+00:00"
+      "verified_at": "2027-01-01T22:28:08.903029+00:00"
     },
     {
       "id": "GT:Canal 3 Guatemala",
       "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
       "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
       "video_id": "ucDsrv95Fh4",
-      "verified_at": "2027-01-01T22:08:21.491976+00:00"
+      "verified_at": "2027-01-01T22:28:08.903029+00:00"
     },
     {
       "id": "HN:HCH",
