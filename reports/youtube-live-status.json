@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:38:24.841300+00:00",
+  "generated_at": "2027-01-01T03:48:21.173731+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -176,6 +176,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q/live",
       "video_id": "VYg6ohp_xfE",
       "verified_at": "2027-01-01T03:38:22.065270+00:00"
+    },
+    {
+      "id": "GY:DPI Guyana",
+      "youtube_channel_id": "UCGA8-rFam5zwrBs7GZ1tRpw",
+      "youtube_live_url": "https://www.youtube.com/channel/UCGA8-rFam5zwrBs7GZ1tRpw/live",
+      "video_id": "WWJR-_az-_M",
+      "verified_at": "2027-01-01T03:48:19.929214+00:00"
     },
     {
       "id": "BR:Canal Gov",
