@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:28:20.457649+00:00",
+  "generated_at": "2027-01-01T04:38:20.980288+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -49,7 +49,7 @@
       "youtube_channel_id": "UCpOAcjJNAp0Y0fhznRrXIJQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCpOAcjJNAp0Y0fhznRrXIJQ/live",
       "video_id": "01XnoO4rRGs",
-      "verified_at": "2027-01-01T04:18:19.101312+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CL:T13",
@@ -70,21 +70,21 @@
       "youtube_channel_id": "UCkccyEbqhhM3uKOI6Shm-4Q",
       "youtube_live_url": "https://www.youtube.com/channel/UCkccyEbqhhM3uKOI6Shm-4Q/live",
       "video_id": "88TVFI85NjM",
-      "verified_at": "2027-01-01T04:18:19.177523+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CO:Cablenoticias",
       "youtube_channel_id": "UCtqVli8UvwRsRoNo0BCLR7w",
       "youtube_live_url": "https://www.youtube.com/channel/UCtqVli8UvwRsRoNo0BCLR7w/live",
       "video_id": "AarK9W0Aahk",
-      "verified_at": "2027-01-01T04:18:18.865692+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CO:Citytv Bogotá",
       "youtube_channel_id": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCv5Oy_TJFvGKXjeNzzJE_PQ/live",
       "video_id": "HRGYgdnSeHk",
-      "verified_at": "2027-01-01T04:18:18.961229+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "BR:Gaules",
@@ -126,14 +126,14 @@
       "youtube_channel_id": "UCs231K71Bnu5295_x0MB5Pg",
       "youtube_live_url": "https://www.youtube.com/channel/UCs231K71Bnu5295_x0MB5Pg/live",
       "video_id": "t_NoQWZlCCA",
-      "verified_at": "2027-01-01T04:18:18.745782+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CL:TVN",
       "youtube_channel_id": "UCaVaCaiG6qRzDiJDuEGKOhQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCaVaCaiG6qRzDiJDuEGKOhQ/live",
       "video_id": "qyrKE-MMoOQ",
-      "verified_at": "2027-01-01T04:18:18.904952+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -162,20 +162,6 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
       "video_id": "FCv4fZeJXeM",
       "verified_at": "2027-01-01T04:28:17.145694+00:00"
-    },
-    {
-      "id": "VE:Venevisión",
-      "youtube_channel_id": "UCKzo7oVJPgzN7FVRHo0WC-Q",
-      "youtube_live_url": "https://www.youtube.com/channel/UCKzo7oVJPgzN7FVRHo0WC-Q/live",
-      "video_id": "VYg6ohp_xfE",
-      "verified_at": "2027-01-01T04:18:19.278843+00:00"
-    },
-    {
-      "id": "GY:DPI Guyana",
-      "youtube_channel_id": "UCGA8-rFam5zwrBs7GZ1tRpw",
-      "youtube_live_url": "https://www.youtube.com/channel/UCGA8-rFam5zwrBs7GZ1tRpw/live",
-      "video_id": "WWJR-_az-_M",
-      "verified_at": "2027-01-01T04:18:20.177649+00:00"
     },
     {
       "id": "BR:Canal Gov",
@@ -231,7 +217,7 @@
       "youtube_channel_id": "UCqaOSuXiGdnuoqXBda-XD2A",
       "youtube_live_url": "https://www.youtube.com/channel/UCqaOSuXiGdnuoqXBda-XD2A/live",
       "video_id": "dBqtm2Y9Rb0",
-      "verified_at": "2027-01-01T04:18:18.640563+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "MX:Multimedios",
@@ -244,15 +230,15 @@
       "id": "MX:El Heraldo",
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
-      "video_id": "DUZYXo9v8KU",
-      "verified_at": "2027-01-01T04:18:19.213957+00:00"
+      "video_id": "b5NmdovOCwM",
+      "verified_at": "2027-01-01T04:38:15.680810+00:00"
     },
     {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "ZWaTVw8ohgw",
-      "verified_at": "2027-01-01T04:18:19.027938+00:00"
+      "verified_at": "2027-01-01T04:38:08.550544+00:00"
     },
     {
       "id": "CR:SINART",
