@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:58:37.777715+00:00",
+  "generated_at": "2027-01-01T02:08:19.676617+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -171,6 +171,13 @@
       "verified_at": "2027-01-01T01:58:23.541175+00:00"
     },
     {
+      "id": "EC:Ecuador TV",
+      "youtube_channel_id": "UCfXVS_zw_XmAx8iIiia1IkA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCfXVS_zw_XmAx8iIiia1IkA/live",
+      "video_id": "k-rt9AwIYik",
+      "verified_at": "2027-01-01T02:08:18.021939+00:00"
+    },
+    {
       "id": "VE:VTV Canal 8",
       "youtube_channel_id": "UC_8sCVycu3FXidPNoZwOHqA",
       "youtube_live_url": "https://www.youtube.com/channel/UC_8sCVycu3FXidPNoZwOHqA/live",
@@ -253,6 +260,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "viXwcdiBDPk",
       "verified_at": "2027-01-01T01:58:33.304658+00:00"
+    },
+    {
+      "id": "GT:Canal 3 Guatemala",
+      "youtube_channel_id": "UCJcN367ge_Yo1p7b20_KSaA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCJcN367ge_Yo1p7b20_KSaA/live",
+      "video_id": "eLqTp-qM3ro",
+      "verified_at": "2027-01-01T02:08:17.358124+00:00"
     },
     {
       "id": "HN:HCH",
