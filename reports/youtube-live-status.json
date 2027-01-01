@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T00:08:34.289636+00:00",
+  "generated_at": "2027-01-01T00:18:23.130864+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -153,8 +153,8 @@
       "id": "PE:Exitosa",
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
-      "video_id": "s5v83W0ur60",
-      "verified_at": "2026-12-31T23:58:39.536504+00:00"
+      "video_id": "Q8w7D2xLlko",
+      "verified_at": "2027-01-01T00:18:18.097645+00:00"
     },
     {
       "id": "BO:Cadena A",
@@ -188,8 +188,8 @@
       "id": "CO:Canal Capital",
       "youtube_channel_id": "UCeSx6aU8UGIIHxGCQPbYY_A",
       "youtube_live_url": "https://www.youtube.com/channel/UCeSx6aU8UGIIHxGCQPbYY_A/live",
-      "video_id": "ILtfdXIWr5k",
-      "verified_at": "2026-12-31T23:58:39.536504+00:00"
+      "video_id": "WXg4KFCbPMU",
+      "verified_at": "2027-01-01T00:18:19.385524+00:00"
     },
     {
       "id": "VE:VTV Canal 8",
@@ -217,7 +217,7 @@
       "youtube_channel_id": "UC376n347Ob5Lwzq2WGzF1AA",
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "Cd08tLxg_K8",
-      "verified_at": "2026-12-31T23:58:39.536504+00:00"
+      "verified_at": "2027-01-01T00:18:09.917623+00:00"
     },
     {
       "id": "MX:Milenio",
@@ -302,6 +302,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCILU2ghO8GrOeB-zo93eYdA/live",
       "video_id": "m7iZfhD4iKY",
       "verified_at": "2027-01-01T00:08:25.824360+00:00"
+    },
+    {
+      "id": "CR:Noticias Repretel",
+      "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
+      "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
+      "video_id": "j24TWXfUKzM",
+      "verified_at": "2027-01-01T00:18:20.939489+00:00"
     },
     {
       "id": "PA:Telemetro",
