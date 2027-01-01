@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T11:28:37.724020+00:00",
+  "generated_at": "2027-01-01T11:38:17.529309+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -106,6 +106,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UCR3TOnFWDeAlT-Ho6LueDmg/live",
       "video_id": "VwWqQhXR1hY",
       "verified_at": "2027-01-01T11:28:27.018288+00:00"
+    },
+    {
+      "id": "BR:RedeTV",
+      "youtube_channel_id": "UCd7VVhgnd2eCv9JEghvR_1w",
+      "youtube_live_url": "https://www.youtube.com/channel/UCd7VVhgnd2eCv9JEghvR_1w/live",
+      "video_id": "j2TheDIImJc",
+      "verified_at": "2027-01-01T11:38:15.879207+00:00"
     },
     {
       "id": "AR:Canal 26",
