@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:48:22.354335+00:00",
+  "generated_at": "2027-01-01T13:52:58.929123+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -175,7 +175,7 @@
       "youtube_channel_id": "UC-wcdrzucnlKGBjyEUaEWaQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC-wcdrzucnlKGBjyEUaEWaQ/live",
       "video_id": "jK9B6kMIJ-A",
-      "verified_at": "2027-01-01T13:38:20.782336+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     },
     {
       "id": "BR:Record News",
@@ -238,21 +238,21 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "8xmlR0yX_Ic",
-      "verified_at": "2027-01-01T13:38:20.706871+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     },
     {
       "id": "HN:HCH",
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "_HSIHnE8V3k",
-      "verified_at": "2027-01-01T13:38:20.246140+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     },
     {
       "id": "HN:Televicentro Noticias",
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "bX6OaGF9QFI",
-      "verified_at": "2027-01-01T13:38:20.956432+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     },
     {
       "id": "CR:SINART",
@@ -273,7 +273,7 @@
       "youtube_channel_id": "UCr6TeVofbyCvtCdxV_niQKQ",
       "youtube_live_url": "https://www.youtube.com/channel/UCr6TeVofbyCvtCdxV_niQKQ/live",
       "video_id": "9yEijdQnfr0",
-      "verified_at": "2027-01-01T13:38:21.063041+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     },
     {
       "id": "PT:Euronews Português",
@@ -287,7 +287,7 @@
       "youtube_channel_id": "UCfeBpTILNdcVP-PrHjzmC-g",
       "youtube_live_url": "https://www.youtube.com/channel/UCfeBpTILNdcVP-PrHjzmC-g/live",
       "video_id": "WlPnzYJ2wMg",
-      "verified_at": "2027-01-01T13:38:20.871600+00:00"
+      "verified_at": "2027-01-01T13:52:49.815344+00:00"
     }
   ]
 }
