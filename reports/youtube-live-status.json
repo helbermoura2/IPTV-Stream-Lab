@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:38:24.639530+00:00",
+  "generated_at": "2027-01-01T19:48:20.796147+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -126,7 +126,7 @@
       "youtube_channel_id": "UCxgO_rak_BKZP8VNVmYqbWg",
       "youtube_live_url": "https://www.youtube.com/channel/UCxgO_rak_BKZP8VNVmYqbWg/live",
       "video_id": "AG5fUkH4dhY",
-      "verified_at": "2027-01-01T19:38:10.790226+00:00"
+      "verified_at": "2027-01-01T19:48:17.907710+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -217,7 +217,7 @@
       "youtube_channel_id": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
       "youtube_live_url": "https://www.youtube.com/channel/UC7E9Dj_lmrJdDrH2Bg7rNqQ/live",
       "video_id": "yrYzvhduMog",
-      "verified_at": "2027-01-01T19:38:10.790226+00:00"
+      "verified_at": "2027-01-01T19:48:17.801522+00:00"
     },
     {
       "id": "HN:HCH",
