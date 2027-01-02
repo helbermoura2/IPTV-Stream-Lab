@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T13:38:24.521441+00:00",
+  "generated_at": "2027-01-02T13:48:21.013281+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -119,7 +119,7 @@
       "youtube_channel_id": "UCBkkqRIsRTbio4W7MwAZiEw",
       "youtube_live_url": "https://www.youtube.com/channel/UCBkkqRIsRTbio4W7MwAZiEw/live",
       "video_id": "-BpVc03AWP8",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.622445+00:00"
     },
     {
       "id": "CL:TVN",
@@ -133,14 +133,14 @@
       "youtube_channel_id": "UCkZCoc42IipR1ucqJmIehsA",
       "youtube_live_url": "https://www.youtube.com/channel/UCkZCoc42IipR1ucqJmIehsA/live",
       "video_id": "GCSb0fJ9n84",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.304977+00:00"
     },
     {
       "id": "PY:ABC TV",
       "youtube_channel_id": "UCEklbFbPoMaV1ciEb-0mAxg",
       "youtube_live_url": "https://www.youtube.com/channel/UCEklbFbPoMaV1ciEb-0mAxg/live",
       "video_id": "FV-jngnHVp0",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.212019+00:00"
     },
     {
       "id": "CO:Noticias Caracol",
@@ -231,14 +231,14 @@
       "youtube_channel_id": "UCIs6fmAXOI1K2jgkoBdWveg",
       "youtube_live_url": "https://www.youtube.com/channel/UCIs6fmAXOI1K2jgkoBdWveg/live",
       "video_id": "ds0UWn3vEr4",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.121749+00:00"
     },
     {
       "id": "HN:Televicentro Noticias",
       "youtube_channel_id": "UC4wqQp9kiRRIT7yOKtg11hg",
       "youtube_live_url": "https://www.youtube.com/channel/UC4wqQp9kiRRIT7yOKtg11hg/live",
       "video_id": "0hc6AcKzEVg",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.370454+00:00"
     },
     {
       "id": "CR:SINART",
@@ -259,14 +259,14 @@
       "youtube_channel_id": "UCm-EJjdw2bKskUFF5YyWYog",
       "youtube_live_url": "https://www.youtube.com/channel/UCm-EJjdw2bKskUFF5YyWYog/live",
       "video_id": "uRoKoejEnPQ",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.525060+00:00"
     },
     {
       "id": "PA:TVN Noticias",
       "youtube_channel_id": "UC_r4iEfF8Nx6IAIZydux7yg",
       "youtube_live_url": "https://www.youtube.com/channel/UC_r4iEfF8Nx6IAIZydux7yg/live",
       "video_id": "TU6eXLKd_kc",
-      "verified_at": "2027-01-02T13:38:11.400275+00:00"
+      "verified_at": "2027-01-02T13:48:17.446085+00:00"
     },
     {
       "id": "PT:Euronews Português",
