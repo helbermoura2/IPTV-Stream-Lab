@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:48:44.559623+00:00",
+  "generated_at": "2027-01-02T00:58:17.749690+00:00",
   "lives": [
     {
       "id": "AR:TN",
@@ -87,6 +87,13 @@
       "verified_at": "2027-01-02T00:48:28.196829+00:00"
     },
     {
+      "id": "BR:Band",
+      "youtube_channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+      "video_id": "NewNf6Fl1D0",
+      "verified_at": "2027-01-02T00:58:16.717122+00:00"
+    },
+    {
       "id": "BR:SBT",
       "youtube_channel_id": "UCR3TOnFWDeAlT-Ho6LueDmg",
       "youtube_live_url": "https://www.youtube.com/channel/UCR3TOnFWDeAlT-Ho6LueDmg/live",
@@ -169,6 +176,13 @@
       "youtube_live_url": "https://www.youtube.com/channel/UC376n347Ob5Lwzq2WGzF1AA/live",
       "video_id": "Xk4XVM8gO7w",
       "verified_at": "2027-01-02T00:48:28.196829+00:00"
+    },
+    {
+      "id": "BR:Band Jornalismo",
+      "youtube_channel_id": "UCoa-D_VfMkFrCYodrOC9-mA",
+      "youtube_live_url": "https://www.youtube.com/channel/UCoa-D_VfMkFrCYodrOC9-mA/live",
+      "video_id": "NewNf6Fl1D0",
+      "verified_at": "2027-01-02T00:58:16.717122+00:00"
     },
     {
       "id": "MX:Milenio",
