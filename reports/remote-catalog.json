@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T06:48:33.413358+00:00",
+  "generated_at": "2027-01-02T06:58:23.039829+00:00",
   "channels": [
     {
       "id": "AR:TN",
@@ -182,7 +182,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=517e70bcfa1f46ac97a545bfbe89e67581eca138ee43fec13885c5dc011feabd&exp=1798872513"
+        "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?k=7814537194501660923253be9426dc62f45a7b566db0696f4c543b32ff2be115&exp=1798873102"
       ],
       "live_only": true
     },
@@ -193,7 +193,7 @@
       "logo_url": null,
       "youtube_channel_id": null,
       "fallbacks": [
-        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=517e70bcfa1f46ac97a545bfbe89e67581eca138ee43fec13885c5dc011feabd&exp=1798872513"
+        "https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_int_alta/playlist.m3u8?k=7814537194501660923253be9426dc62f45a7b566db0696f4c543b32ff2be115&exp=1798873102"
       ],
       "live_only": true
     },
